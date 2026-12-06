@@ -44,12 +44,38 @@ nhom08-66httt1/
 ## 4. Hướng Dẫn Mở Tài Liệu Và Thực Thi Mã Nguồn (Nếu Có)
 
 ### 4.1. Công cụ và môi trường yêu cầu
-- Công cụ quản lý dự án: [Ví dụ: Microsoft Project, Excel, Jira, Trello, Draw.io]
-- Hệ điều hành (nếu có mã nguồn): [Ví dụ: Windows 10/11, Ubuntu 22.04]
-- Nền tảng thực thi (nếu có mã nguồn): [Ví dụ: Node.js >= 18.x, Python >= 3.10, JDK >= 17]
-- Cơ sở dữ liệu (nếu có mã nguồn): [Ví dụ: PostgreSQL 15, MySQL 8.0, MongoDB 6.0]
+- Công cụ quản lý mã nguồn và phối hợp: **Git** và **GitHub**; nhóm theo dõi công việc bằng GitHub Issues/Projects, trao đổi thay đổi qua Pull Request và làm việc trên nhánh `nhom08-66httt1`.
+- Hệ điều hành: **Windows 10/11 64-bit** (có thể dùng hệ điều hành khác nếu cài được các công cụ tương ứng).
+- Frontend dự kiến: **React + TypeScript + Vite**, yêu cầu **Node.js 24 LTS** và npm đi kèm.
+- Backend dự kiến: **Python 3.12 trở lên** với **FastAPI**.
+- Cơ sở dữ liệu dự kiến: **PostgreSQL 16 trở lên**.
+- Tích hợp AI: gọi API của nhà cung cấp mô hình AI do nhóm thống nhất; địa chỉ API, tên model và khóa truy cập được cấu hình ở môi trường cục bộ. Không commit API key, mật khẩu hoặc tệp `.env` lên GitHub.
+- **Trạng thái công nghệ:** đây là bộ công nghệ đề xuất cho prototype; nhóm cần xác nhận trước khi triển khai và cập nhật phiên bản thực tế trong README nếu có thay đổi.
 
 ### 4.2. Các bước cài đặt và khởi chạy
-1. Bước 1: Thiết lập cấu hình môi trường (sao chép tệp cấu hình mẫu và điền tham số).
-2. Bước 2: Cài đặt các gói phụ thuộc.
-3. Bước 3: Khởi chạy ứng dụng hoặc mở tệp kế hoạch dự án tương ứng.
+Các lệnh dưới đây là hướng dẫn dự kiến; chúng chỉ chạy được sau khi nhóm bổ sung mã nguồn và các tệp cấu hình phụ thuộc.
+
+1. Clone repo nếu chưa có bản local, sau đó chuyển sang nhánh nhóm và cập nhật mã mới nhất:
+   ```powershell
+   git clone https://github.com/ThuHoai10/nhom08-66httt1.git
+   cd nhom08-66httt1
+   git checkout nhom08-66httt1
+   git pull origin nhom08-66httt1
+   ```
+2. Cài Node.js 24 LTS, Python 3.12 trở lên và PostgreSQL 16 trở lên; tạo database theo cấu hình mẫu của dự án.
+3. Tạo cấu hình cục bộ từ `.env.example` nếu nhóm cung cấp tệp này. Điền thông tin kết nối database và API AI vào `.env` theo hướng dẫn; không đưa `.env` lên Git.
+4. Khởi chạy backend trong một cửa sổ PowerShell (sau khi nhóm tạo `requirements.txt` và ứng dụng FastAPI):
+   ```powershell
+   cd src/backend
+   py -3.12 -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   pip install -r requirements.txt
+   uvicorn app.main:app --reload
+   ```
+5. Khởi chạy frontend trong cửa sổ PowerShell khác (sau khi nhóm tạo `package.json`):
+   ```powershell
+   cd src/frontend
+   npm install
+   npm run dev
+   ```
+6. Mở địa chỉ local do Vite hiển thị trong terminal, dùng dữ liệu demo của nhóm và kiểm tra các luồng soạn kế hoạch bài dạy, bài giảng, hoạt động chuyên môn. Nếu cấu trúc hoặc lệnh chạy thực tế khác, làm theo README của mã nguồn.
