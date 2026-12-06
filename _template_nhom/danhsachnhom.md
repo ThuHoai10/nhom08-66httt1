@@ -2,21 +2,20 @@
 
 ## 1. Thông Tin Chung
 
-- **Tên nhóm:** nhom08-66httt1
-- **Tên lớp học phần:** Quản lý dự án công nghệ thông tin
-- **Tên đề tài / dự án:** Nghiên cứu và xây dựng nền tảng Web tích hợp AI hỗ trợ giáo viên phổ thông soạn kế hoạch bài dạy, bài giảng và hoạt động chuyên môn
-- **Giảng viên hướng dẫn:** Đỗ Oanh Cường
+- **Tên nhóm:** [Điền tên nhóm theo định dạng: `<ten-nhom>-<ten-lop>`, ví dụ: `nhom01-65cntt1`]
+- **Tên lớp học phần:** [Điền mã hoặc tên lớp học phần Quản Lý Dự Án CNTT]
+- **Tên đề tài / dự án:** [Điền tên đề tài đồ án / dự án CNTT]
+- **Giảng viên hướng dẫn:** [Điền tên giảng viên]
+
 ---
 
 ## 2. Danh Sách Thành Viên
 
 | STT | Họ và Tên | Mã Sinh Viên | Lớp Sinh Hoạt | Vai Trò Trong Dự Án | Nhiệm Vụ Phân Công | Tỷ Lệ Đóng Góp (%) | Email |
 | :-: | :--- | :-: | :-: | :--- | :--- | :-: | :--- |
-| 1 | Nguyễn Thị Thu Hoài | 2351170594 | 65KTPM | Nhóm trưởng (PM) |  Task 01: `01_tong_quan_va_muc_tieu.md` | 100% | hoaiarmy2005@gmail.com |
-| 2 | Nguyễn Hải Nam | 2151170574 | 63KTPM2 | Thành viên (BA) | Task 01: `02_tuyen_bo_pham_vi.md`  | 100% |nguyenhnam241003@gmail.com  |
-| 3 | Dương Việt Anh | 2451160742 | 66HTTT1 | Thành viên (Tech Lead) | Task 01: `03_wbs_phan_ra_cong_viec.md` | 100% | anh519624@gmail.com |
-| 4 | Nguyễn Cẩm Vân | 2451160850 | 66HTTT1  | Thành viên (QA/Risk) | Task 01: `04_raci_va_kiem_soat_pham_vi.md`  | 100% | nvan61111@gmail.com  |
-| 5 | Nguyễn Lê Anh Vũ | 2451160853 | 66HTTT1  | Thành viên (Dev/Docs) | Task 01:  `05_kiem_soat_thay_doi_pham_vi.md` | 100% |  zenom3224@gmail.com |
+| 1 | [Nguyễn Văn A] | [20210001] | [65CNTT1] | Nhóm trưởng (PM) | Lập Project Charter, WBS, quản lý tiến độ và điều phối nhóm | 100% | a@student.edu.vn |
+| 2 | [Trần Thị B] | [20210002] | [65CNTT1] | Thành viên (BA) | Phân tích yêu cầu, quản lý phạm vi, xây dựng tài liệu đặc tả | 100% | b@student.edu.vn |
+| 3 | [Lê Văn C] | [20210003] | [65CNTT1] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
 
 ---
 
@@ -25,12 +24,12 @@
 Toàn bộ hồ sơ quản lý dự án và mã nguồn (nếu có) phải được đặt trong thư mục nhóm theo cấu trúc khuyến nghị:
 
 ```text
-nhom08-66httt1/
-├── danhsachnhom.md              # Thông tin nhóm và phân công nhiệm vụ
+<ten-nhom>-<ten-lop>/
+├── danhsachnhom.md              # Tệp tin thông tin nhóm này
 ├── README.md                    # (Tùy chọn) Tổng quan dự án và hướng dẫn xem tài liệu/chạy demo
 ├── docs/                        # Hồ sơ quản lý dự án và báo cáo đồ án
 │   ├── 01_project_charter/      # Tôn chỉ dự án, tuyên bố phạm vi
-│   ├── 02_ke_hoach/             # WBS, biểu đồ Gantt, kế hoạch chi phí và nhân lực
+│   ├── 02_ke_hoach/             # WBS, biểu đồ Gantt (.mpp/.xlsx), kế hoạch chi phí và nhân lực
 │   ├── 03_giam_sat_rui_ro/      # Sổ đăng ký rủi ro, biên bản họp, báo cáo tiến độ
 │   └── baocao_doan.pdf          # Báo cáo tổng kết đồ án
 └── src/                         # (Nếu có) Mã nguồn sản phẩm / prototype minh họa
