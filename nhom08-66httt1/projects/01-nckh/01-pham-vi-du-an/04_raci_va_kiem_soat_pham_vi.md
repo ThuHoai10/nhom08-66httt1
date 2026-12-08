@@ -3,38 +3,119 @@
 ## 1. Quy ước RACI
 
 - **R (Responsible):** trực tiếp thực hiện công việc.
-- **A (Accountable):** chịu trách nhiệm cuối cùng và phê duyệt kết quả; mỗi công việc nên có một A.
-- **C (Consulted):** được tham vấn hai chiều.
-- **I (Informed):** được thông báo về tiến độ/kết quả.
+- **A (Accountable):** chịu trách nhiệm cuối cùng, phê duyệt đầu ra và quyết định hoàn thành; mỗi gói công việc chỉ có một A.
+- **C (Consulted):** được tham vấn hai chiều trước khi chốt phương án.
+- **I (Informed):** được thông báo về tiến độ, quyết định và kết quả.
+
+**Vai trò thành viên:**
+
+| Thành viên | Vai trò trong dự án | Trách nhiệm chính trong RACI |
+|---|---|---|
+| Nguyễn Thị Thu Hoài | Nhóm trưởng (PM) | Điều phối, phê duyệt quản lý, theo dõi tiến độ và tổng hợp dự án |
+| Nguyễn Hải Nam | Business Analyst (BA) | Phân tích yêu cầu, khảo sát, phạm vi, deliverables và tài liệu nghiên cứu |
+| Dương Việt Anh | Tech Lead | Kiến trúc, công nghệ, thiết kế kỹ thuật và tích hợp hệ thống |
+| Nguyễn Cẩm Vân | QA/Risk | Kiểm thử, đánh giá rủi ro, nghiệm thu và ghi nhận cải tiến |
+| Nguyễn Lê Anh Vũ | Dev/Docs | Phát triển, hoàn thiện tài liệu, báo cáo, hướng dẫn và demo |
 
 ## 2. Ma trận RACI
 
-Điền tên thành viên theo `danhsachnhom.md`. Mỗi gói công việc WBS cần có người thực hiện (R) và người chịu trách nhiệm cuối cùng (A).
+Ma trận dưới đây ánh xạ với các gói công việc trong `03_wbs_phan_ra_cong_viec.md`.
 
 | Mã WBS / công việc | Nguyễn Thị Thu Hoài | Nguyễn Hải Nam | Dương Việt Anh | Nguyễn Cẩm Vân | Nguyễn Lê Anh Vũ |
 |---|---|---|---|---|---|
-| [WBS 1.1.1] | [R/A/C/I] | [R/A/C/I] | [R/A/C/I] | [R/A/C/I] | [R/A/C/I] |
-| [WBS 1.1.2] | [R/A/C/I] | [R/A/C/I] | [R/A/C/I] | [R/A/C/I] | [R/A/C/I] |
-| [WBS 1.2.1] | [R/A/C/I] | [R/A/C/I] | [R/A/C/I] | [R/A/C/I] | [R/A/C/I] |
-| [WBS 1.2.2] | [R/A/C/I] | [R/A/C/I] | [R/A/C/I] | [R/A/C/I] | [R/A/C/I] |
+| 1.1.1 Xác định mục tiêu và các bên liên quan | A | R | C | C | I |
+| 1.1.2 Lập kế hoạch và phân công công việc | A/R | C | C | C | C |
+| 1.1.3 Theo dõi tiến độ và quản lý dự án | A/R | C | C | C | C |
+| 1.2.1 Tìm hiểu tài liệu và giải pháp hiện có | C | A/R | C | C | C |
+| 1.2.2 Khảo sát nhu cầu giáo viên | I | A/R | C | C | C |
+| 1.2.3 Phân tích yêu cầu chức năng và phi chức năng | I | A/R | C | C | C |
+| 1.2.4 Xác định phạm vi và yêu cầu sản phẩm | A | R | C | C | C |
+| 1.3.1 Phân tích quy trình sử dụng | I | R | A | C | C |
+| 1.3.2 Xây dựng sơ đồ chức năng | I | R | A | C | C |
+| 1.3.3 Thiết kế giao diện người dùng | I | C | A | C | R |
+| 1.3.4 Thiết kế kiến trúc tổng thể | I | C | A/R | C | C |
+| 1.4.1 Xây dựng giao diện Web | I | C | A | C | R |
+| 1.4.2 Xây dựng xử lý phía máy chủ | I | C | A/R | C | R |
+| 1.4.3 Tích hợp AI hỗ trợ soạn kế hoạch bài dạy | I | C | A | C | R |
+| 1.4.4 Tích hợp AI hỗ trợ xây dựng nội dung bài giảng | I | C | A | C | R |
+| 1.4.5 Tích hợp AI gợi ý hoạt động chuyên môn | I | C | A | C | R |
+| 1.4.6 Hoàn thiện bản mẫu Web | I | C | A/R | C | R |
+| 1.5.1 Xây dựng bộ trường hợp kiểm thử | I | C | C | A/R | C |
+| 1.5.2 Kiểm thử các chức năng chính | I | C | C | A/R | R |
+| 1.5.3 Đánh giá kết quả đầu ra của AI | C | C | C | A/R | R |
+| 1.5.4 Ghi nhận lỗi và đề xuất cải tiến | I | C | R | A | R |
+| 1.6.1 Hoàn thiện tài liệu dự án | A | R | C | C | R |
+| 1.6.2 Tổng hợp kết quả kiểm thử và đánh giá | C | C | C | A/R | R |
+| 1.6.3 Chuẩn bị báo cáo và hướng dẫn sử dụng | C | C | C | C | A/R |
+| 1.6.4 Chuẩn bị nội dung trình bày và demo | C | C | R | C | A/R |
+| 1.6.5 Bàn giao sản phẩm và tài liệu | A/R | C | C | C | R |
+
+> Tất cả thành viên được **I** đối với các đầu ra ngoài công việc trực tiếp của họ khi cần theo dõi kết quả chung. Có thể thay đổi vai trò bằng Change Request nhưng không được bỏ người thực hiện hoặc người chịu trách nhiệm cuối cùng cho gói công việc.
 
 ## 3. Quy trình kiểm soát phạm vi
 
-1. **Gửi yêu cầu thay đổi:** thành viên mô tả nội dung, lý do và kết quả mong muốn trong Change Request.
-2. **Ghi nhận:** nhóm trưởng ghi mã yêu cầu, người đề xuất, ngày gửi và trạng thái.
-3. **Đánh giá tác động:** nhóm xem xét ảnh hưởng tới mục tiêu, deliverables, WBS, thời gian, nhân lực, công nghệ, chi phí và rủi ro.
-4. **Quyết định:** nhóm trưởng tổng hợp ý kiến và trình người có thẩm quyền (nhóm/giảng viên theo yêu cầu học phần) phê duyệt hoặc từ chối.
-5. **Cập nhật đường cơ sở:** chỉ sau khi được duyệt mới cập nhật tuyên bố phạm vi, WBS, RACI, kế hoạch và tài liệu liên quan.
-6. **Thông báo và lưu vết:** thông báo quyết định cho thành viên; lưu yêu cầu, quyết định và phiên bản tài liệu.
+### 3.1. Nguyên tắc
+
+- Phạm vi đã chốt gồm các deliverables, in-scope, out-of-scope, WBS và tiêu chí nghiệm thu tương ứng.
+- Chỉ thay đổi phạm vi sau khi có đề xuất bằng văn bản và được phê duyệt.
+- Không tự bổ sung chức năng, công nghệ hoặc deliverables mới trong quá trình triển khai.
+- Thay đổi khẩn cấp vẫn phải được ghi nhận và đánh giá tác động, sau đó có quyết định theo quy trình.
+
+### 3.2. Quy trình đề xuất và phê duyệt
+
+| Bước | Thực hiện | Người phụ trách | Kết quả |
+|---|---|---|---|
+| 1. Ghi nhận yêu cầu | Thành viên mô tả thay đổi, lý do, đầu ra mong muốn và phạm vi ảnh hưởng | Người đề xuất; Nguyễn Thị Thu Hoài (PM) ghi mã CR | Phiếu Change Request ở trạng thái **Đang ghi nhận** |
+| 2. Phân loại và đánh giá ban đầu | Xác định thay đổi thuộc nội dung, công nghệ, thời gian, nhân lực, tài nguyên hay rủi ro | Nguyễn Thị Thu Hoài (A); Nguyễn Hải Nam (BA) hỗ trợ phân tích | Phạm vi và deliverables bị ảnh hưởng được xác định |
+| 3. Đánh giá tác động | Phân tích mục tiêu, WBS, deliverables, thời gian, nhân lực, công nghệ, chi phí, rủi ro, phụ thuộc và tiêu chí nghiệm thu | PM tổng hợp; Dương Việt Anh đánh giá kỹ thuật; Nguyễn Cẩm Vân đánh giá rủi ro/QA | Báo cáo tác động có phương án thay thế và đề xuất xử lý |
+| 4. Rà soát | Nhóm đối chiếu tác động với mục tiêu SMART, tiêu chí, ngân sách thời gian và khả năng hoàn thành | Nguyễn Thị Thu Hoài (PM) chủ trì; toàn nhóm tham gia | Ý kiến đồng thuận hoặc phương án điều chỉnh |
+| 5. Phê duyệt | Nhóm trình giảng viên hướng dẫn nếu thay đổi làm thay đổi mục tiêu, phạm vi cốt lõi, deliverables bắt buộc hoặc yêu cầu học phần; nếu không thuộc nhóm này, PM có thể tổng hợp quyết định theo ý kiến thống nhất của nhóm | Giảng viên hướng dẫn hoặc Nhóm trưởng theo thẩm quyền được giao | Trạng thái **Đã duyệt**, **Từ chối** hoặc **Hoãn** |
+| 6. Cập nhật đường cơ sở | Chỉ khi được duyệt, cập nhật tuyên bố phạm vi, WBS, RACI, kế hoạch, nguồn lực và tài liệu liên quan; ghi phiên bản và ngày hiệu lực | Thành viên phụ trách tài liệu tương ứng; PM kiểm tra | Đường cơ sở mới và danh sách tài liệu liên quan |
+| 7. Triển khai và thông báo | Giao task mới, cập nhật tiến độ, thông báo quyết định cho các bên liên quan và ghi nhận kết quả | PM điều phối; thành viên R thực hiện; QA kiểm tra đầu ra | Công việc được triển khai và nghiệm thu |
+| 8. Lưu vết | Lưu phiếu CR, đánh giá tác động, quyết định, tài liệu trước/sau thay đổi và bằng chứng nghiệm thu | PM, nhóm trưởng lưu trong thư mục dự án hoặc Issue/Pull Request | Hồ sơ kiểm soát thay đổi đầy đủ |
+
+### 3.3. Trạng thái và quyền phê duyệt
+
+- **Đang ghi nhận:** yêu cầu đã được ghi lại nhưng chưa đánh giá.
+- **Đang đánh giá:** tác động đang được phân tích.
+- **Hoãn:** cần thêm dữ liệu hoặc chờ thẩm quyền quyết định.
+- **Đã duyệt:** thay đổi được phép triển khai và cập nhật cơ sở phạm vi.
+- **Từ chối:** không thực hiện thay đổi; lý do và phản hồi được ghi rõ.
+- **Hoàn thành:** thay đổi đã triển khai và được nghiệm thu.
+
+**Quy tắc phê duyệt:** nhóm trưởng là người chịu trách nhiệm tổng hợp và theo dõi CR; giảng viên hướng dẫn là thẩm quyền đối với thay đổi ảnh hưởng mục tiêu, yêu cầu học phần hoặc deliverables bắt buộc; thay đổi kỹ thuật nằm trong phạm vi đã duyệt cần được Tech Lead đánh giá và nhóm trưởng phê duyệt để cập nhật kế hoạch.
 
 ## 4. Biểu mẫu Change Request
 
 | Trường thông tin | Nội dung |
 |---|---|
-| Mã yêu cầu / ngày đề xuất | [Bổ sung] |
-| Người đề xuất | [Bổ sung] |
-| Mô tả thay đổi và lý do | [Bổ sung] |
-| Tác động tới phạm vi/WBS/deliverables | [Bổ sung] |
-| Tác động tới thời gian/nhân lực/công nghệ/rủi ro | [Bổ sung] |
-| Quyết định và người phê duyệt | [Bổ sung] |
-| Ngày quyết định / trạng thái | [Bổ sung] |
+| Mã CR / ngày đề xuất | Ví dụ: CR-01 / 08-12-2026 |
+| Người đề xuất | Họ tên và vai trò |
+| Trạng thái | Đang ghi nhận / Đang đánh giá / Hoãn / Đã duyệt / Từ chối / Hoàn thành |
+| Mô tả thay đổi | Nội dung cần thêm, bớt hoặc điều chỉnh |
+| Lý do và đầu ra mong muốn | Tính cấp thiết, lợi ích, tiêu chuẩn hoặc vấn đề cần giải quyết |
+| Mã WBS / deliverable liên quan | Liệt kê công việc và sản phẩm bị ảnh hưởng |
+| Tác động tới mục tiêu và phạm vi | Phân tích ảnh hưởng tới mục tiêu SMART, in-scope/out-of-scope |
+| Tác động tới thời gian và nhân lực | Thời gian tăng/giảm, người phụ trách, phụ thuộc và mốc giao mới |
+| Tác động tới công nghệ và chi phí | Công cụ/API mới, dữ liệu, thiết bị, chi phí hoặc ràng buộc tài nguyên |
+| Tác động tới rủi ro và QA | Rủi ro mới, rủi ro gia tăng, giải pháp giảm thiểu và trường hợp kiểm thử |
+| Phương án thay thế | Cách xử lý thay thế và lý do đề xuất phương án chính |
+| Quyết định | Duyệt / Từ chối / Hoãn và lý do |
+| Người phê duyệt | Giảng viên hướng dẫn hoặc Nguyễn Thị Thu Hoài |
+| Ngày quyết định / ngày hiệu lực | Ngày chốt quyết định và phiên bản tài liệu được cập nhật |
+| Kết quả triển khai và nghiệm thu | Người thực hiện, bằng chứng hoàn thành, ngày hoàn thành và người xác nhận |
+
+## 5. Sổ theo dõi thay đổi phạm vi
+
+| Mã CR | Ngày | Người đề xuất | Nội dung thay đổi | Ảnh hưởng | Quyết định | Người phê duyệt | Trạng thái |
+|---|---|---|---|---|---|---|---|
+| CR-01 | [Ngày] | [Tên] | [Thay đổi] | [Thời gian/chi phí/phạm vi/rủi ro] | [Duyệt/Từ chối/Hoãn] | [Tên] | [Trạng thái] |
+
+## 6. Tiêu chí kiểm soát và lưu vết
+
+- Mỗi thay đổi có mã CR, người đề xuất, ngày ghi nhận, đánh giá tác động và quyết định.
+- Tài liệu cơ sở chỉ được cập nhật sau khi có quyết định duyệt.
+- Phiếu CR, báo cáo tác động và bằng chứng phê duyệt được lưu trong Issue/Pull Request hoặc thư mục tài liệu dự án.
+- Mỗi cập nhật cơ sở ghi rõ phiên bản hoặc ngày hiệu lực và đối chiếu thay đổi giữa tài liệu cũ/mới.
+- Thành viên không được khởi tạo công việc nằm ngoài WBS nếu chưa cập nhật cơ sở phạm vi qua CR.
+- PM chịu trách nhiệm bảo đảm thay đổi được thông báo tới toàn nhóm và các bên liên quan có ảnh hưởng.
