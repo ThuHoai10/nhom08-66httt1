@@ -4,6 +4,8 @@
 
 **Người phụ trách:** Nguyễn Hải Nam – Thành viên (BA)
 
+> **Trạng thái:** Đây là baseline phạm vi dự kiến để lập kế hoạch TASK01; các mục tiêu sản phẩm, công nghệ và tiêu chí cần được nhóm xác nhận theo nguồn lực và lịch học phần. Nội dung mô tả prototype là kế hoạch, không khẳng định sản phẩm đã được triển khai.
+
 ## 1. Mô tả phạm vi
 
 Dự án thực hiện trọn vòng đời một dự án CNTT ở quy mô học phần: nghiên cứu nhu cầu của giáo viên phổ thông, phân tích yêu cầu, lập hồ sơ quản lý dự án, thiết kế và xây dựng **prototype nền tảng Web tích hợp AI**, kiểm tra và đánh giá kết quả, sau đó tổng kết bằng báo cáo và buổi demo.
@@ -78,13 +80,28 @@ Mọi yêu cầu thuộc danh sách trên chỉ được đưa vào dự án th�
 - 5 thành viên duy trì tham gia đầy đủ đến hết học phần; mỗi thành viên dành khoảng 6–8 giờ/tuần cho dự án.
 - Các thành viên có máy tính cá nhân cài được Node.js, Python, PostgreSQL và có tài khoản GitHub.
 - Giảng viên chấp nhận sản phẩm ở mức prototype minh họa, không yêu cầu triển khai thực tế.
-- Bộ công nghệ đề xuất trong `danhsachnhom.md` (React + TypeScript + Vite, FastAPI, PostgreSQL) được nhóm thống nhất áp dụng.
+- Bộ công nghệ trong `danhsachnhom.md` (React + TypeScript + Vite, FastAPI, PostgreSQL) hiện là phương án đề xuất; Tech Lead và nhóm cần xác nhận phiên bản/công nghệ trước khi triển khai. Không xem công nghệ đề xuất là cam kết nếu chưa được thống nhất.
 
 ## 6. Ràng buộc (Constraints)
 
 - **Thời gian:** Dự án thực hiện trong khuôn khổ một học kỳ của học phần QLDACNTT; các mốc nộp từng nhiệm vụ và hạn nộp đồ án cuối kỳ theo lịch giảng viên công bố. Không gia hạn ngoài lịch học phần.
 - **Nhân lực:** Nhóm gồm 5 thành viên (1 PM, 1 BA, 1 Tech Lead, 1 QA/Risk, 1 Dev/Docs); phân công theo tài liệu `danhsachnhom.md`. Thành viên đồng thời học các học phần khác nên thời gian dành cho dự án có hạn.
-- **Công nghệ:** Frontend React + TypeScript + Vite (Node.js 24 LTS); backend Python 3.12+ với FastAPI; cơ sở dữ liệu PostgreSQL 16+; quản lý mã nguồn bằng Git/GitHub trên nhánh `nhom08-66httt1` của kho Fork; AI tích hợp qua API của nhà cung cấp bên ngoài. Không commit API key, mật khẩu, tệp `.env` và tệp rác lên kho; chỉ thao tác trong thư mục `nhom08-66httt1/`.
+- **Công nghệ:** Frontend dự kiến React + TypeScript + Vite; backend dự kiến Python 3.12+ với FastAPI; cơ sở dữ liệu dự kiến PostgreSQL 16+; AI dự kiến tích hợp qua API bên ngoài. Các lựa chọn và phiên bản phải được Tech Lead/nhóm xác nhận trước khi triển khai. Quản lý mã nguồn bằng Git/GitHub trên nhánh `nhom08-66httt1` của kho Fork. Không commit API key, mật khẩu, tệp `.env` và tệp rác; chỉ thao tác trong thư mục `nhom08-66httt1/`.
 - **Ngân sách:** Không có ngân sách chính thức; ưu tiên công cụ miễn phí, gói miễn phí của dịch vụ AI. Chi phí phát sinh (nếu có) phải được cả nhóm thống nhất trước.
 - **Dữ liệu và pháp lý:** Không thu thập dữ liệu cá nhân học sinh; thông tin giáo viên tham gia khảo sát chỉ dùng cho mục đích học tập và được ẩn danh khi báo cáo. Tuân thủ điều khoản sử dụng của nhà cung cấp AI.
 - **Chất lượng:** Chất lượng gợi ý phụ thuộc vào mô hình AI bên ngoài; nhóm chỉ kiểm soát được thông qua thiết kế prompt và bước kiểm tra, chỉnh sửa của giáo viên.
+
+
+## 7. Truy vết mục tiêu, sản phẩm bàn giao và WBS
+
+Bảng dưới đây nối mục tiêu SMART tại `01`, sản phẩm bàn giao tại Mục 2 và các gói công việc tại `03`. Mã WBS được dùng để lập kế hoạch; tiêu chí ở cột cuối là điều kiện nghiệm thu dự kiến, không phải tuyên bố đã hoàn thành.
+
+| Mục tiêu (`01`) | Deliverable | Gói WBS liên quan (`03`) | Điều kiện nghiệm thu trọng tâm |
+|---|---|---|---|
+| **OBJ-01** | **D1 – Hồ sơ xác định phạm vi** | `1.1.1`–`1.1.3`, `1.2.4`, `1.6.1` | Đủ 5 tài liệu TASK01; WBS/RACI nhất quán; thông tin nhóm và commit được đối chiếu với kho. |
+| **OBJ-02** | **D2 – Hồ sơ nghiên cứu và yêu cầu** | `1.2.1`–`1.2.3` | Có nguồn tham khảo, phương pháp/giới hạn thu thập ý kiến và danh sách yêu cầu có mức ưu tiên. |
+| **OBJ-03** | **D4 – Tài liệu thiết kế; D5 – Prototype** | `1.3.1`–`1.3.4`, `1.4.1`–`1.4.6` | Thể hiện đủ 3 luồng; mỗi luồng có đầu vào, gợi ý AI và bước giáo viên rà soát/chỉnh sửa. |
+| **OBJ-04** | **D6 – Kiểm tra/đánh giá; D7 – Báo cáo/hướng dẫn/demo** | `1.5.1`–`1.5.4`, `1.6.2`–`1.6.5` | Có ít nhất 10 tình huống kiểm tra, ghi kết quả thực tế và giới hạn; tài liệu bàn giao khớp sản phẩm demo. |
+| **OBJ-01, OBJ-04** | **D3 – Hồ sơ quản lý dự án** | `1.1.2`, `1.1.3`, `1.6.1`–`1.6.2` | Kế hoạch, phân công, tiến độ và rủi ro được rà soát, đối chiếu với WBS trước khi nộp. |
+
+**Thứ tự ưu tiên thực hiện:** trước hết hoàn thiện hồ sơ TASK01 và xác minh nhu cầu/yêu cầu; tiếp theo thiết kế và xây dựng ba luồng cốt lõi; sau đó kiểm thử, tổng hợp giới hạn và bàn giao. Mọi phần mở rộng ngoài phạm vi đã duyệt cần có Change Request trước khi đưa vào kế hoạch.

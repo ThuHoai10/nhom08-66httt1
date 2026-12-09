@@ -4,7 +4,13 @@
 
 **Người phụ trách:** Dương Việt Anh – Tech Lead  
 
-## 1. Sơ đồ WBS
+## 1. Mục đích và nguyên tắc phân rã
+
+WBS phân rã phạm vi dự án thành các gói công việc có mã, mô tả và đầu ra dự kiến để lập kế hoạch, phân công RACI và theo dõi thay đổi. Cấu trúc gồm **3 cấp**: cấp 1 là dự án (`1.0`), cấp 2 là 6 hạng mục/giai đoạn (`1.1`–`1.6`), cấp 3 là các gói công việc có thể giao và theo dõi (`1.x.x`). WBS được giới hạn theo phạm vi dự kiến ở `02`; phần ngoài phạm vi không được tạo gói công việc nếu chưa có CR được duyệt.
+
+**Quy tắc hoàn thành gói công việc:** có đầu ra kiểm tra được; không nhầm lẫn đầu ra dự kiến với sản phẩm đã hoàn tất; gói công việc ảnh hưởng phạm vi phải được đồng bộ với tiêu chí nghiệm thu và RACI.
+
+## 2. Sơ đồ WBS
 
 ```text
 1.0 DỰ ÁN: NỀN TẢNG WEB TÍCH HỢP AI HỖ TRỢ GIÁO VIÊN PHỔ THÔNG
@@ -48,7 +54,7 @@
         1.6.5. Bàn giao sản phẩm và tài liệu
 ```
 
-## 2. Từ điển WBS (WBS Dictionary)
+## 3. Từ điển WBS (WBS Dictionary)
 
 | Mã WBS | Tên gói công việc | Mô tả công việc | Đầu ra dự kiến |
 |---|---|---|---|
@@ -79,16 +85,30 @@
 | 1.6.4 | Chuẩn bị demo | Chuẩn bị dữ liệu, kịch bản và nội dung trình diễn sản phẩm. | Kịch bản demo |
 | 1.6.5 | Bàn giao dự án | Tổng hợp và bàn giao sản phẩm cùng các tài liệu liên quan. | Sản phẩm và bộ tài liệu bàn giao |
 
-## 3. Các sản phẩm bàn giao chính
+## 4. Đối chiếu sản phẩm bàn giao với WBS
 
-| Mã | Sản phẩm bàn giao | Nội dung |
+Mã sản phẩm và tiêu chí dưới đây đồng bộ với `02_tuyen_bo_pham_vi.md`.
+
+| Deliverable | Các gói WBS liên quan | Đầu ra/điểm kiểm tra |
 |---|---|---|
-| D1 | Tài liệu nghiên cứu và yêu cầu | Nghiên cứu, khảo sát, mục tiêu và yêu cầu dự án |
-| D2 | Bộ tài liệu quản lý dự án | Project Charter, phạm vi, WBS, WBS Dictionary, RACI và kiểm soát thay đổi |
-| D3 | Bản mẫu nền tảng Web tích hợp AI | Bản mẫu thể hiện các chức năng hỗ trợ giáo viên |
-| D4 | Tài liệu kiểm thử và báo cáo | Kết quả kiểm thử, đánh giá, báo cáo và hướng dẫn demo |
+| **D1 – Hồ sơ xác định phạm vi** | `1.1.1`–`1.1.3`, `1.2.4`, `1.6.1` | Bộ 5 tài liệu TASK01 và danh sách nhóm; nội dung nhất quán. |
+| **D2 – Hồ sơ nghiên cứu và yêu cầu** | `1.2.1`–`1.2.3` | Nguồn tham khảo, kết quả thu thập ý kiến (nếu có), danh sách yêu cầu ưu tiên. |
+| **D3 – Hồ sơ quản lý dự án** | `1.1.2`–`1.1.3`, `1.6.1`–`1.6.2` | Kế hoạch, phân công, theo dõi tiến độ và rủi ro theo yêu cầu học phần. |
+| **D4 – Tài liệu thiết kế** | `1.3.1`–`1.3.4` | Quy trình, sơ đồ chức năng, giao diện và kiến trúc dự kiến cho ba luồng. |
+| **D5 – Prototype Web tích hợp AI** | `1.4.1`–`1.4.6` | Demo ba luồng: soạn kế hoạch bài dạy, bài giảng và hoạt động chuyên môn. |
+| **D6 – Tài liệu kiểm tra và đánh giá** | `1.5.1`–`1.5.4`, `1.6.2` | Bộ tình huống, kết quả đạt/chưa đạt, lỗi và giới hạn được ghi nhận. |
+| **D7 – Báo cáo, hướng dẫn và demo** | `1.6.3`–`1.6.5` | Báo cáo, hướng dẫn và nội dung trình bày/demo theo tiêu chí `02`. |
 
-## 4. Tiêu chí hoàn thành WBS
+### 4.1. Liên kết các luồng chức năng cốt lõi
+
+| Luồng | Gói WBS xây dựng | Kiểm thử/đánh giá |
+|---|---|---|
+| Kế hoạch bài dạy | `1.4.3` | `1.5.2`–`1.5.3` |
+| Nội dung bài giảng | `1.4.4` | `1.5.2`–`1.5.3` |
+| Hoạt động chuyên môn | `1.4.5` | `1.5.2`–`1.5.3` |
+| Tích hợp, rà soát và bản mẫu chung | `1.4.1`, `1.4.2`, `1.4.6` | `1.5.1`–`1.5.4` |
+
+## 5. Tiêu chí hoàn thành WBS
 
 - Các công việc chính của dự án được phân chia thành các giai đoạn rõ ràng.
 - Mỗi gói công việc có mã WBS riêng.
@@ -97,7 +117,7 @@
 - Các sản phẩm bàn giao được liên kết với các nhóm công việc tương ứng.
 - Nội dung WBS được đối chiếu với tài liệu phạm vi dự án trước khi thống nhất chính thức.
 
-## 5. Giả định và lưu ý
+## 6. Giả định và lưu ý
 
 - Dự án hướng đến xây dựng bản mẫu nền tảng Web tích hợp AI phục vụ mục đích nghiên cứu, minh họa và đánh giá trong khuôn khổ học phần.
 - AI tạo nội dung dự thảo và gợi ý; giáo viên là người xem xét, chỉnh sửa và quyết định sử dụng.
@@ -109,4 +129,4 @@
 ---
 
 **Người phụ trách xây dựng WBS:** Dương Việt Anh – Tech Lead  
-**Trạng thái:** Dự thảo chờ rà soát và thống nhất phạm vi.
+**Trạng thái:** Bản phân rã phục vụ TASK01; cần được rà soát cùng tuyên bố phạm vi và RACI trước khi chốt baseline.

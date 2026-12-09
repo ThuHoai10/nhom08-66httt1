@@ -30,25 +30,28 @@ Người dùng có thể xem lại, chỉnh sửa và sử dụng hoặc loại 
 
 Trong phạm vi đề tài học phần, sản phẩm hướng đến việc nghiên cứu nhu cầu, lập hồ sơ quản lý dự án và xây dựng prototype để minh họa các luồng chính. Dự án chưa mặc định là hệ thống hoàn chỉnh đã được triển khai tại trường học hoặc được cơ quan giáo dục thẩm định.
 
-## 4. Mục tiêu SMART
+## 4. Mục tiêu dự án (SMART)
 
-> Các chỉ số dưới đây là **mục tiêu kế hoạch đề xuất** để nhóm có cơ sở lập phạm vi và WBS. Nhóm cần xác nhận khả năng tiếp cận giáo viên, thời gian học phần và nguồn lực trước khi chốt các chỉ số này. Thời hạn cụ thể được tính theo lịch và hạn nộp do giảng viên công bố.
+> Các chỉ số dưới đây là mục tiêu kế hoạch đề xuất để lập phạm vi và WBS, chưa phải kết quả khảo sát hay nghiệm thu. Nhóm cần xác nhận khả năng tiếp cận giáo viên, nguồn lực và lịch học phần trước khi chốt; thời hạn cụ thể căn cứ lịch do giảng viên công bố.
 
-| Mục tiêu | Cụ thể (Specific) | Đo lường (Measurable) | Khả thi (Achievable) | Liên quan (Relevant) | Thời hạn (Time-bound) |
-|---|---|---|---|---|---|
-| **1. Xác định nhu cầu và yêu cầu người dùng** | Tìm hiểu cách giáo viên chuẩn bị kế hoạch bài dạy, bài giảng và hoạt động chuyên môn; xác định người dùng, khó khăn, nhu cầu và yêu cầu ưu tiên cho prototype. | Tổng hợp tối thiểu 5 tài liệu tham khảo phù hợp và ý kiến của tối thiểu 3 giáo viên phổ thông; lập danh sách yêu cầu chức năng và phi chức năng có mức ưu tiên. Nếu không tiếp cận đủ giáo viên, nhóm ghi rõ giới hạn và phương pháp thay thế được giảng viên chấp thuận. | Chia việc tìm tài liệu, chuẩn bị câu hỏi và tổng hợp kết quả cho 5 thành viên; sử dụng phỏng vấn ngắn hoặc bảng hỏi phù hợp điều kiện tiếp cận. | Bảo đảm giải pháp xuất phát từ nhu cầu thực tế thay vì chỉ dựa trên giả định của nhóm. | Hoàn thành trước khi nhóm chốt tuyên bố phạm vi và thiết kế prototype. |
-| **2. Xây dựng prototype nền tảng Web tích hợp AI** | Xây dựng luồng Web minh họa việc nhập ngữ cảnh và nhận gợi ý cho kế hoạch bài dạy, bài giảng và hoạt động chuyên môn, kèm khả năng xem và chỉnh sửa bản nháp. | Prototype thể hiện được tối thiểu 3 luồng nghiệp vụ chính nêu trên; mỗi luồng có đầu vào, kết quả đầu ra và bước để giáo viên xem xét/chỉnh sửa. | Giới hạn ở prototype phù hợp năng lực, thời gian và công nghệ của nhóm; có thể dùng dữ liệu minh họa và dịch vụ AI phù hợp nếu được nhóm thống nhất. | Trực tiếp hiện thực hóa mục tiêu hỗ trợ giáo viên bằng nền tảng Web và AI. | Hoàn thành bản demo trước hạn nghiệm thu/nộp đồ án theo lịch học phần. |
-| **3. Kiểm tra prototype và hoàn thiện hồ sơ dự án** | Đánh giá các luồng chính, ghi nhận vấn đề và hoàn thiện tài liệu quản lý dự án cùng báo cáo. | Kiểm tra tối thiểu 10 tình huống đầu vào/đầu ra; ghi nhận kết quả đạt/chưa đạt và vấn đề phát hiện; hoàn thành các tài liệu và báo cáo được yêu cầu trong phạm vi đã duyệt. | Nhóm phân công kiểm tra chéo giữa các thành viên; dùng bộ tình huống kiểm tra do nhóm xây dựng và phản hồi người dùng nếu có thể tiếp cận. | Giúp nhóm phát hiện lỗi, giới hạn của gợi ý AI và chứng minh kết quả dự án bằng hồ sơ, tiêu chí rõ ràng. | Hoàn thành sau khi có prototype và trước hạn nộp cuối cùng của học phần. |
+| Mã | Mục tiêu cụ thể (Specific / Relevant) | Chỉ số đo lường (Measurable) | Cách thực hiện và minh chứng (Achievable) | Thời hạn (Time-bound) |
+|---|---|---|---|---|
+| **OBJ-01** | Hoàn thiện hồ sơ xác định phạm vi dự án theo yêu cầu TASK01. | Có đủ 5 tài liệu `01`–`05`; WBS có tối thiểu 3 cấp; RACI bao quát 5 thành viên; mỗi thành viên có ít nhất 1 commit hợp lệ gắn `[task01]` trên nhánh nhóm. | Chia phần việc theo `danhsachnhom.md`; rà soát chéo sự thống nhất giữa mục tiêu, phạm vi, WBS, RACI và quy trình thay đổi. Minh chứng là các tệp trong thư mục dự án và lịch sử Git. | Trước hạn nộp TASK01 do giảng viên công bố. |
+| **OBJ-02** | Xác định nhu cầu và yêu cầu ưu tiên của giáo viên phổ thông đối với việc soạn học liệu có AI hỗ trợ. | Tổng hợp tối thiểu 5 tài liệu tham khảo và ý kiến tối thiểu 3 giáo viên; lập danh sách yêu cầu chức năng/phi chức năng có mức ưu tiên. | Thành viên phụ trách thu thập nguồn, phỏng vấn ngắn hoặc bảng hỏi; lưu nguồn và phương pháp. Nếu không tiếp cận đủ người dùng, ghi rõ giới hạn và phương án thay thế được giảng viên chấp thuận. | Trước khi chốt yêu cầu và thiết kế prototype. |
+| **OBJ-03** | Xây dựng prototype Web minh họa ba luồng hỗ trợ giáo viên tạo bản nháp. | Có 3 luồng: kế hoạch bài dạy, nội dung bài giảng và hoạt động chuyên môn; mỗi luồng có đầu vào, kết quả gợi ý và bước để giáo viên xem xét/chỉnh sửa. | Giới hạn giải pháp theo thời gian, nhân lực và công nghệ được nhóm xác nhận; có thể dùng dữ liệu minh họa. Minh chứng dự kiến là bản demo và hướng dẫn sử dụng. | Trước mốc demo/nghiệm thu cuối kỳ theo lịch học phần. |
+| **OBJ-04** | Đánh giá prototype và hoàn thiện hồ sơ bàn giao. | Kiểm tra tối thiểu 10 tình huống; ghi đầu vào, kết quả mong đợi, kết quả thực tế và kết luận đạt/chưa đạt; tổng hợp giới hạn và đề xuất cải tiến. | QA/Risk điều phối kiểm thử, các thành viên rà soát chéo kết quả; lưu bộ test, báo cáo và tài liệu hướng dẫn/demo. | Sau khi có prototype và trước hạn nộp cuối kỳ. |
 
 ## 5. Sản phẩm cốt lõi dự kiến
 
-1. **Hồ sơ nghiên cứu và xác định yêu cầu:** tổng hợp bối cảnh, bài toán, nhóm người dùng, nhu cầu và yêu cầu ưu tiên; nguồn tham khảo và kết quả thu thập ý kiến được ghi rõ.
-2. **Hồ sơ quản lý dự án:** Project Charter/tổng quan và mục tiêu, tuyên bố phạm vi, WBS, từ điển WBS, ma trận RACI, quy trình kiểm soát phạm vi và thay đổi; các kế hoạch khác theo yêu cầu học phần.
-3. **Prototype nền tảng Web tích hợp AI:** minh họa các luồng hỗ trợ tạo bản nháp kế hoạch bài dạy, bài giảng và hoạt động chuyên môn; cho phép giáo viên xem và chỉnh sửa nội dung được đề xuất.
-4. **Tài liệu kiểm tra và đánh giá:** bộ tình huống kiểm tra, kết quả, vấn đề/giới hạn đã ghi nhận và đề xuất cải tiến.
-5. **Báo cáo tổng kết và hướng dẫn demo:** mô tả quá trình thực hiện, kết quả, giới hạn, công nghệ sử dụng và cách xem hoặc chạy prototype (nếu có).
+Danh mục dưới đây là đầu ra dự kiến của dự án; mã và tiêu chí nghiệm thu chi tiết được quy định tại `02_tuyen_bo_pham_vi.md`.
 
-Danh sách trên là sản phẩm dự kiến; tiêu chí nghiệm thu chính thức và nội dung trong/ngoài phạm vi sẽ được xác định tại `02_tuyen_bo_pham_vi.md`.
+1. **D1 – Hồ sơ xác định phạm vi:** bộ 5 tài liệu TASK01 và thông tin nhóm.
+2. **D2 – Hồ sơ nghiên cứu và yêu cầu:** tài liệu tham khảo, kết quả tìm hiểu nhu cầu và danh sách yêu cầu ưu tiên.
+3. **D3 – Hồ sơ quản lý dự án:** kế hoạch, phân công, tiến độ, rủi ro và biên bản/báo cáo theo yêu cầu học phần.
+4. **D4 – Tài liệu thiết kế:** sơ đồ chức năng, luồng sử dụng, giao diện và kiến trúc dự kiến.
+5. **D5 – Prototype nền tảng Web tích hợp AI:** minh họa ba luồng tạo bản nháp cho kế hoạch bài dạy, bài giảng và hoạt động chuyên môn; giáo viên xem và chỉnh sửa nội dung gợi ý.
+6. **D6 – Tài liệu kiểm tra và đánh giá:** tình huống kiểm tra, kết quả, giới hạn AI và đề xuất cải tiến.
+7. **D7 – Báo cáo, hướng dẫn và demo:** báo cáo tổng kết, hướng dẫn sử dụng/chạy prototype nếu có và nội dung trình bày.
 
 ## 6. Các bên liên quan chính (Stakeholders)
 

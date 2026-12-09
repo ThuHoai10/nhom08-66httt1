@@ -19,7 +19,9 @@
 
 ## 2. Ma trận RACI
 
-Ma trận dưới đây ánh xạ với các gói công việc trong `03_wbs_phan_ra_cong_viec.md`.
+Ma trận dưới đây ánh xạ với các gói công việc cấp cuối trong `03_wbs_phan_ra_cong_viec.md`.
+
+**Quy tắc rà soát ma trận:** mỗi gói WBS phải có ít nhất một `R` và đúng một người chịu trách nhiệm cuối cùng `A` (ký hiệu `A/R` nghĩa là cùng một người vừa chịu trách nhiệm cuối cùng vừa trực tiếp thực hiện). Các vai trò `C` và `I` được gán theo nhu cầu phối hợp; mọi thành viên được thông tin về quyết định ảnh hưởng đến phạm vi chung.
 
 | Mã WBS / công việc | Nguyễn Thị Thu Hoài | Nguyễn Hải Nam | Dương Việt Anh | Nguyễn Cẩm Vân | Nguyễn Lê Anh Vũ |
 |---|---|---|---|---|---|
@@ -52,6 +54,23 @@ Ma trận dưới đây ánh xạ với các gói công việc trong `03_wbs_pha
 
 > Tất cả thành viên được **I** đối với các đầu ra ngoài công việc trực tiếp của họ khi cần theo dõi kết quả chung. Có thể thay đổi vai trò bằng Change Request nhưng không được bỏ người thực hiện hoặc người chịu trách nhiệm cuối cùng cho gói công việc.
 
+### 2.1. Phân công trách nhiệm trong xử lý Change Request
+
+Bảng này bổ sung vai trò theo từng bước CR; nội dung cần thống nhất với quy trình 8 bước tại Mục 3 và tài liệu `05`.
+
+| Bước CR | Nguyễn Thị Thu Hoài (PM) | Nguyễn Hải Nam (BA) | Dương Việt Anh (Tech Lead) | Nguyễn Cẩm Vân (QA/Risk) | Nguyễn Lê Anh Vũ (Dev/Docs) |
+|---|---|---|---|---|---|
+| Ghi nhận và cấp mã CR | A/R | C | I | I | I |
+| Phân loại và xác định phần bị ảnh hưởng | A | R | C | C | I |
+| Đánh giá tác động kỹ thuật, nguồn lực và rủi ro | A | C | R | R | C |
+| Rà soát phương án với mục tiêu, phạm vi và tiêu chí | A/R | C | C | C | I |
+| Phê duyệt nội bộ / trình giảng viên khi thuộc cấp cốt lõi | A/R* | C | C | C | I |
+| Cập nhật baseline sau khi được duyệt | A | R** | R** | C | R** |
+| Triển khai, kiểm tra và thông báo | A | C | R | R | R |
+| Lưu hồ sơ CR và đóng yêu cầu | A | I | C | C | R |
+
+`*` PM xử lý thay đổi nội bộ sau khi lấy ý kiến nhóm; thay đổi mục tiêu, yêu cầu học phần hoặc deliverable bắt buộc phải trình GVHD Đỗ Oanh Cường phê duyệt. `**` Người thực hiện cụ thể phụ thuộc tài liệu bị ảnh hưởng và phân công WBS; PM rà soát tính đồng bộ.
+
 ## 3. Quy trình kiểm soát phạm vi
 
 ### 3.1. Nguyên tắc
@@ -83,7 +102,7 @@ Ma trận dưới đây ánh xạ với các gói công việc trong `03_wbs_pha
 - **Từ chối:** không thực hiện thay đổi; lý do và phản hồi được ghi rõ.
 - **Hoàn thành:** thay đổi đã triển khai và được nghiệm thu.
 
-**Quy tắc phê duyệt:** nhóm trưởng là người chịu trách nhiệm tổng hợp và theo dõi CR; giảng viên hướng dẫn là thẩm quyền đối với thay đổi ảnh hưởng mục tiêu, yêu cầu học phần hoặc deliverables bắt buộc; thay đổi kỹ thuật nằm trong phạm vi đã duyệt cần được Tech Lead đánh giá và nhóm trưởng phê duyệt để cập nhật kế hoạch.
+**Quy tắc phê duyệt:** nhóm trưởng là đầu mối tiếp nhận, tổng hợp và theo dõi CR. PM chỉ chốt thay đổi nội bộ sau khi đã lấy ý kiến các thành viên bị ảnh hưởng; thay đổi mục tiêu, phạm vi cốt lõi, deliverable bắt buộc hoặc yêu cầu học phần phải trình GVHD Đỗ Oanh Cường phê duyệt. Tech Lead đánh giá thay đổi kỹ thuật; QA/Risk đánh giá rủi ro và tiêu chí kiểm tra. Nếu chưa có quyết định, trạng thái là **Hoãn**, không triển khai thay đổi.
 
 ## 4. Biểu mẫu Change Request
 
