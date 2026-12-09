@@ -12,11 +12,11 @@
 
 | STT | Họ và Tên | Mã Sinh Viên | Lớp Sinh Hoạt | Vai Trò Trong Dự Án | Nhiệm Vụ Phân Công | Tỷ Lệ Đóng Góp (%) | Email |
 | :-: | :--- | :-: | :-: | :--- | :--- | :-: | :--- |
-| 1 | Nguyễn Thị Thu Hoài | 2351170594 | 65KTPM | Nhóm trưởng (PM) |  Task 01: `01_tong_quan_va_muc_tieu.md` | 100% | hoaiarmy2005@gmail.com |
-| 2 | Nguyễn Hải Nam | 2151170574 | 63KTPM2 | Thành viên (BA) | Task 01: `02_tuyen_bo_pham_vi.md`  | 100% |nguyenhnam241003@gmail.com  |
-| 3 | Dương Việt Anh | 2451160742 | 66HTTT1 | Thành viên (Tech Lead) | Task 01: `03_wbs_phan_ra_cong_viec.md` | 100% | anh519624@gmail.com |
-| 4 | Nguyễn Cẩm Vân | 2451160850 | 66HTTT1  | Thành viên (QA/Risk) | Task 01: `04_raci_va_kiem_soat_pham_vi.md`  | 100% | nvan61111@gmail.com  |
-| 5 | Nguyễn Lê Anh Vũ | 2451160853 | 66HTTT1  | Thành viên (Dev/Docs) | Task 01:  `05_kiem_soat_thay_doi_pham_vi.md` | 100% |  zenom3224@gmail.com |
+| 1 | Nguyễn Thị Thu Hoài | 2351170594 | 65KTPM | Nhóm trưởng (PM) |  Task 01: `01_tong_quan_va_muc_tieu.md`<br>Task 03 (đề xuất phân công): `01_co_cau_va_nang_luc_nguon_luc.md` | 100% | hoaiarmy2005@gmail.com |
+| 2 | Nguyễn Hải Nam | 2151170574 | 63KTPM2 | Thành viên (BA) | Task 01: `02_tuyen_bo_pham_vi.md`<br>Task 03 (đề xuất phân công): `02_bang_uoc_luong_pert_wbs.md`  | 100% |nguyenhnam241003@gmail.com  |
+| 3 | Dương Việt Anh | 2451160742 | 66HTTT1 | Thành viên (Tech Lead) | Task 01: `03_wbs_phan_ra_cong_viec.md`<br>Task 03 (đề xuất phân công): `03_danh_gia_va_can_bang_nguon_luc.md` | 100% | anh519624@gmail.com |
+| 4 | Nguyễn Cẩm Vân | 2451160850 | 66HTTT1  | Thành viên (QA/Risk) | Task 01: `04_raci_va_kiem_soat_pham_vi.md`<br>Task 03 (đề xuất phân công): `04_checklist_kiem_tra_uoc_luong.md`  | 100% | nvan61111@gmail.com  |
+| 5 | Nguyễn Lê Anh Vũ | 2451160853 | 66HTTT1  | Thành viên (Dev/Docs) | Task 01:  `05_kiem_soat_thay_doi_pham_vi.md`<br>Task 03 (đề xuất phân công): `05_du_toan_chi_phi_va_ha_tang.md` | 100% |  zenom3224@gmail.com |
 
 ---
 

@@ -12,3 +12,7 @@
 ## Tài liệu và hướng dẫn chạy
 
 Tài liệu dự án sẽ được bổ sung trong `docs/`. Hướng dẫn cài đặt và chạy prototype sẽ được cập nhật tại đây sau khi nhóm thống nhất công nghệ.
+
+## TASK03 – Ước lượng và đánh giá nguồn lực
+
+Tài liệu dự thảo tại `projects/01-nckh/03-uoc-luong-nguon-luc/` gồm RBS/năng lực, PERT cho 26 gói WBS, đánh giá/cân bằng tải, checklist 15 tiêu chí và dự toán hạ tầng/chi phí. Các giả định và mục còn cần thành viên xác nhận được đánh dấu trong từng tệp.
