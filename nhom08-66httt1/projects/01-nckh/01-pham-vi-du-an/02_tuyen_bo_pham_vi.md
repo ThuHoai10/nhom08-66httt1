@@ -1,38 +1,90 @@
 # 02. Tuyên bố phạm vi dự án
 
+**Tên dự án:** Nghiên cứu và xây dựng nền tảng Web tích hợp AI hỗ trợ giáo viên phổ thông soạn kế hoạch bài dạy, bài giảng và hoạt động chuyên môn.
+
+**Người phụ trách:** Nguyễn Hải Nam – Thành viên (BA)
+
 ## 1. Mô tả phạm vi
 
-[Tóm tắt công việc và kết quả dự án: nghiên cứu, phân tích, lập kế hoạch và xây dựng nền tảng Web/prototype tích hợp AI hỗ trợ giáo viên phổ thông. Nêu rõ mức độ triển khai nhóm cam kết thực hiện.]
+Dự án thực hiện trọn vòng đời một dự án CNTT ở quy mô học phần: nghiên cứu nhu cầu của giáo viên phổ thông, phân tích yêu cầu, lập hồ sơ quản lý dự án, thiết kế và xây dựng **prototype nền tảng Web tích hợp AI**, kiểm tra và đánh giá kết quả, sau đó tổng kết bằng báo cáo và buổi demo.
+
+Prototype cho phép giáo viên nhập ngữ cảnh (môn học, khối lớp, chủ đề, mục tiêu bài học, thời lượng) và nhận **bản nháp** do AI gợi ý cho ba nhóm nội dung:
+
+1. Kế hoạch bài dạy (mục tiêu, nội dung, tiến trình, hoạt động học tập).
+2. Dàn ý / nội dung bài giảng.
+3. Ý tưởng hoạt động chuyên môn.
+
+Giáo viên xem lại, chỉnh sửa, lưu hoặc loại bỏ bản nháp. Nội dung AI tạo ra luôn được ghi rõ là tài liệu tham khảo; giáo viên chịu trách nhiệm kiểm tra và quyết định sử dụng.
+
+**Mức độ cam kết:** nhóm cam kết bàn giao một prototype chạy được trên môi trường cục bộ (local) hoặc môi trường demo, dùng dữ liệu minh họa, phục vụ trình bày và đánh giá trong học phần. Nhóm **không** cam kết một hệ thống hoàn chỉnh, vận hành thực tế tại trường học.
 
 ## 2. Sản phẩm bàn giao và tiêu chí nghiệm thu
 
 | Mã | Sản phẩm bàn giao (Deliverable) | Mô tả | Tiêu chí nghiệm thu (Acceptance Criteria) |
 |---|---|---|---|
-| D1 | Hồ sơ xác định phạm vi | [Bổ sung nội dung/tài liệu] | [Điều kiện kiểm tra được] |
-| D2 | Hồ sơ quản lý dự án | [Bổ sung các tài liệu được yêu cầu] | [Điều kiện kiểm tra được] |
-| D3 | Prototype/nền tảng Web | [Bổ sung chức năng nằm trong phạm vi] | [Điều kiện kiểm tra được] |
-| D4 | Báo cáo và tài liệu hướng dẫn | [Bổ sung] | [Điều kiện kiểm tra được] |
+| D1 | Hồ sơ xác định phạm vi | Bộ tài liệu Task 01 trong `projects/01-nckh/01-pham-vi-du-an/`: tổng quan và mục tiêu, tuyên bố phạm vi, WBS và từ điển WBS, ma trận RACI, quy trình kiểm soát thay đổi phạm vi; `danhsachnhom.md` đầy đủ. | Có đủ 5 tệp đúng đường dẫn; không còn nội dung giữ chỗ `[...]`; WBS tối thiểu 3 cấp; RACI ánh xạ đủ 5 thành viên với các gói công việc; 100% thành viên có ít nhất 1 commit `[task01]` hợp lệ trên nhánh `nhom08-66httt1`. |
+| D2 | Hồ sơ nghiên cứu và yêu cầu | Tổng hợp tài liệu tham khảo, kết quả phỏng vấn/khảo sát giáo viên, danh sách yêu cầu chức năng và phi chức năng có mức ưu tiên. | Tối thiểu 5 tài liệu tham khảo có ghi nguồn; ý kiến của tối thiểu 3 giáo viên phổ thông (hoặc phương án thay thế được giảng viên chấp thuận, có ghi rõ giới hạn); mỗi yêu cầu có mã, mô tả và mức ưu tiên. |
+| D3 | Hồ sơ quản lý dự án | Kế hoạch tiến độ, phân công, sổ đăng ký rủi ro, biên bản họp/báo cáo tiến độ, lưu trong `docs/`. | Tài liệu đặt đúng thư mục `docs/01_project_charter/`, `docs/02_ke_hoach/`, `docs/03_giam_sat_rui_ro/`; kế hoạch tiến độ khớp với WBS; được nhóm trưởng rà soát trước khi nộp. |
+| D4 | Tài liệu thiết kế | Sơ đồ chức năng, luồng sử dụng, thiết kế giao diện (wireframe/mockup) và kiến trúc tổng thể. | Thể hiện đủ 3 luồng nghiệp vụ chính; kiến trúc nêu rõ frontend, backend, cơ sở dữ liệu và điểm tích hợp AI; được Tech Lead xác nhận trước khi lập trình. |
+| D5 | Prototype nền tảng Web tích hợp AI | Mã nguồn trong `src/` (frontend, backend, database) với 3 luồng: soạn kế hoạch bài dạy, soạn nội dung bài giảng, gợi ý hoạt động chuyên môn. | Chạy được theo hướng dẫn trong README; với mỗi luồng: nhập ngữ cảnh → nhận bản nháp AI → xem, chỉnh sửa và lưu/loại bỏ được; giao diện có ghi chú "nội dung AI chỉ mang tính tham khảo"; không commit API key, mật khẩu, tệp `.env`. |
+| D6 | Tài liệu kiểm tra và đánh giá | Bộ tình huống kiểm tra, kết quả kiểm tra, danh sách lỗi/giới hạn của gợi ý AI và đề xuất cải tiến. | Tối thiểu 10 tình huống kiểm tra, mỗi tình huống có đầu vào, kết quả mong đợi, kết quả thực tế và kết luận đạt/chưa đạt; các lỗi nghiêm trọng đã được xử lý hoặc ghi nhận rõ lý do chưa xử lý. |
+| D7 | Báo cáo tổng kết, hướng dẫn và demo | Báo cáo đồ án (`docs/baocao_doan.pdf`), slide trình bày, hướng dẫn cài đặt/chạy prototype. | Báo cáo trình bày đủ quá trình, kết quả, giới hạn và công nghệ sử dụng; demo trực tiếp được 3 luồng chính; nộp đúng hạn giảng viên công bố. |
 
 ## 3. Trong phạm vi (In-Scope)
 
-- [Bổ sung hoạt động nghiên cứu và phân tích nhu cầu giáo viên]
-- [Bổ sung chức năng hỗ trợ soạn kế hoạch bài dạy, bài giảng hoặc hoạt động chuyên môn mà nhóm cam kết]
-- [Bổ sung phạm vi tích hợp AI và mức độ prototype]
-- [Bổ sung tài liệu quản lý dự án và kiểm thử/đánh giá]
+**Nghiên cứu và phân tích**
+- Tìm hiểu tài liệu về soạn kế hoạch bài dạy, các công cụ hỗ trợ giáo viên và ứng dụng AI tạo sinh trong giáo dục.
+- Phỏng vấn ngắn hoặc khảo sát bằng bảng hỏi một nhóm nhỏ giáo viên phổ thông về khó khăn, nhu cầu và mức độ sẵn sàng sử dụng AI.
+- Phân tích và ưu tiên yêu cầu chức năng, phi chức năng cho prototype.
+
+**Chức năng prototype**
+- Nhập ngữ cảnh soạn bài: môn học, khối lớp, chủ đề/bài học, mục tiêu, thời lượng, ghi chú về đối tượng học sinh.
+- AI gợi ý bản nháp kế hoạch bài dạy theo cấu trúc mục tiêu – nội dung – tiến trình – hoạt động.
+- AI gợi ý dàn ý/nội dung bài giảng.
+- AI gợi ý ý tưởng hoạt động chuyên môn theo chủ đề và mục tiêu.
+- Xem, chỉnh sửa, lưu, xem lại và xóa bản nháp; tạo lại gợi ý khi chưa phù hợp.
+- Đăng nhập đơn giản để tách dữ liệu của từng tài khoản giáo viên demo.
+- Hiển thị cảnh báo rằng nội dung do AI tạo cần được giáo viên kiểm tra.
+
+**Tích hợp AI**
+- Gọi API của **một** nhà cung cấp mô hình AI do nhóm thống nhất, thông qua backend; khóa API cấu hình ở môi trường cục bộ.
+- Thiết kế mẫu câu lệnh (prompt) cho từng loại nội dung, có đưa ngữ cảnh giáo viên nhập vào.
+
+**Quản lý dự án, kiểm tra và tài liệu**
+- Lập và cập nhật các tài liệu quản lý dự án D1, D3; quản lý thay đổi phạm vi theo `05_kiem_soat_thay_doi_pham_vi.md`.
+- Kiểm tra chức năng và đánh giá chất lượng đầu ra AI theo bộ tình huống của nhóm (D6).
+- Viết báo cáo, hướng dẫn chạy và chuẩn bị demo (D7).
 
 ## 4. Ngoài phạm vi (Out-of-Scope)
 
-- [Bổ sung những nội dung nhóm không thực hiện, ví dụ: triển khai thương mại diện rộng]
-- [Bổ sung các tích hợp hoặc tính năng không nằm trong phiên bản dự án]
+- Triển khai chính thức, thương mại hóa hoặc vận hành diện rộng tại trường học/sở giáo dục; cam kết thời gian hoạt động liên tục (uptime) và hỗ trợ người dùng thật.
+- Huấn luyện (train) hoặc tinh chỉnh (fine-tune) mô hình AI riêng; xây dựng kho dữ liệu chương trình giáo dục đầy đủ để AI tra cứu.
+- Thẩm định chuyên môn sư phạm hoặc bảo đảm nội dung AI tạo ra đúng hoàn toàn với chương trình giáo dục phổ thông.
+- Tích hợp với hệ thống quản lý trường học, sổ điểm điện tử, hệ thống quản lý học tập (LMS) hoặc tài khoản của Bộ/Sở giáo dục.
+- Thu thập, lưu trữ hoặc xử lý dữ liệu cá nhân của học sinh.
+- Ứng dụng di động (Android/iOS) riêng; chỉ hỗ trợ trình duyệt Web trên máy tính.
+- Chức năng cộng tác thời gian thực (nhiều giáo viên cùng sửa), chia sẻ cộng đồng, chấm điểm hay quản lý lớp học.
+- Xuất bản bài giảng dạng slide/video hoàn chỉnh; tạo hình ảnh, âm thanh bằng AI.
+- Phân quyền nhiều vai trò phức tạp (quản trị trường, tổ trưởng, hiệu trưởng...), thanh toán, gói dịch vụ trả phí.
+- Kiểm thử hiệu năng tải lớn và kiểm thử bảo mật chuyên sâu (pentest).
+
+Mọi yêu cầu thuộc danh sách trên chỉ được đưa vào dự án thông qua quy trình yêu cầu thay đổi (Change Request) đã được phê duyệt.
 
 ## 5. Giả định (Assumptions)
 
-- [Bổ sung giả định về khả năng tiếp cận giáo viên/người dùng để thu thập yêu cầu]
-- [Bổ sung giả định về dữ liệu, dịch vụ AI, công cụ và sự tham gia của thành viên]
+- Nhóm tiếp cận được tối thiểu 3 giáo viên phổ thông (qua người quen, trường cũ hoặc giảng viên giới thiệu) để phỏng vấn/khảo sát và góp ý prototype.
+- Có ít nhất một dịch vụ AI có API dùng được bằng gói miễn phí hoặc chi phí thấp, đủ cho phát triển và demo; dịch vụ ổn định trong thời gian học phần.
+- Các mẫu nội dung (môn học, chủ đề, ví dụ kế hoạch bài dạy) dùng để demo là dữ liệu minh họa do nhóm tự xây dựng hoặc lấy từ nguồn công khai, được phép sử dụng.
+- 5 thành viên duy trì tham gia đầy đủ đến hết học phần; mỗi thành viên dành khoảng 6–8 giờ/tuần cho dự án.
+- Các thành viên có máy tính cá nhân cài được Node.js, Python, PostgreSQL và có tài khoản GitHub.
+- Giảng viên chấp nhận sản phẩm ở mức prototype minh họa, không yêu cầu triển khai thực tế.
+- Bộ công nghệ đề xuất trong `danhsachnhom.md` (React + TypeScript + Vite, FastAPI, PostgreSQL) được nhóm thống nhất áp dụng.
 
 ## 6. Ràng buộc (Constraints)
 
-- **Thời gian:** [Bổ sung mốc thời gian học phần và hạn nộp]
-- **Nhân lực:** Nhóm gồm 5 thành viên; phân công theo tài liệu `danhsachnhom.md`.
-- **Công nghệ:** [Bổ sung công nghệ/dịch vụ được phép hoặc đã thống nhất]
-- **Nguồn lực khác:** [Bổ sung giới hạn ngân sách, dữ liệu, thiết bị hoặc quyền truy cập]
+- **Thời gian:** Dự án thực hiện trong khuôn khổ một học kỳ của học phần QLDACNTT; các mốc nộp từng nhiệm vụ và hạn nộp đồ án cuối kỳ theo lịch giảng viên công bố. Không gia hạn ngoài lịch học phần.
+- **Nhân lực:** Nhóm gồm 5 thành viên (1 PM, 1 BA, 1 Tech Lead, 1 QA/Risk, 1 Dev/Docs); phân công theo tài liệu `danhsachnhom.md`. Thành viên đồng thời học các học phần khác nên thời gian dành cho dự án có hạn.
+- **Công nghệ:** Frontend React + TypeScript + Vite (Node.js 24 LTS); backend Python 3.12+ với FastAPI; cơ sở dữ liệu PostgreSQL 16+; quản lý mã nguồn bằng Git/GitHub trên nhánh `nhom08-66httt1` của kho Fork; AI tích hợp qua API của nhà cung cấp bên ngoài. Không commit API key, mật khẩu, tệp `.env` và tệp rác lên kho; chỉ thao tác trong thư mục `nhom08-66httt1/`.
+- **Ngân sách:** Không có ngân sách chính thức; ưu tiên công cụ miễn phí, gói miễn phí của dịch vụ AI. Chi phí phát sinh (nếu có) phải được cả nhóm thống nhất trước.
+- **Dữ liệu và pháp lý:** Không thu thập dữ liệu cá nhân học sinh; thông tin giáo viên tham gia khảo sát chỉ dùng cho mục đích học tập và được ẩn danh khi báo cáo. Tuân thủ điều khoản sử dụng của nhà cung cấp AI.
+- **Chất lượng:** Chất lượng gợi ý phụ thuộc vào mô hình AI bên ngoài; nhóm chỉ kiểm soát được thông qua thiết kế prompt và bước kiểm tra, chỉnh sửa của giáo viên.
