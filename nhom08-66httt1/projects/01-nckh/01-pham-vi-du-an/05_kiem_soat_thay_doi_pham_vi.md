@@ -10,7 +10,7 @@ Tài liệu này cụ thể hóa cơ chế thực thi và giám sát thay đổi
 
 ## 2. Đường cơ sở phạm vi và điểm kiểm soát
 
-Đường cơ sở để xem xét CR gồm các mục tiêu SMART (`01`), deliverables/tiêu chí nghiệm thu cùng In-Scope/Out-of-Scope (`02`), các gói WBS (`03`) và phân công RACI (`04`). Đây là phạm vi kế hoạch của dự án học phần; mọi nội dung sản phẩm tương lai chỉ được xem là đã hoàn thành khi có minh chứng tương ứng.
+Đường cơ sở để xem xét CR gồm các mục tiêu SMART (`01`), deliverables/tiêu chí nghiệm thu cùng In-Scope/Out-of-Scope (`02`), 26 gói WBS cấp cuối thuộc 5 hạng mục `1.1`–`1.5` (`03`) và phân công RACI (`04`). Mỗi gói có mô tả, đầu ra/tiêu chí và deliverable; sửa mã, đầu ra hoặc ranh giới gói cần đánh giá tác động và cập nhật đồng bộ PERT/Task02 sau khi CR được duyệt. Đây là phạm vi kế hoạch; chỉ ghi sản phẩm hoàn thành khi có minh chứng.
 
 | Thành phần baseline | Tài liệu nguồn | Câu hỏi khi đánh giá CR |
 |---|---|---|

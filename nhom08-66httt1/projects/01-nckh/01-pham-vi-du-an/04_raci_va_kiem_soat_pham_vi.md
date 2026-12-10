@@ -19,38 +19,38 @@
 
 ## 2. Ma trận RACI
 
-Ma trận dưới đây ánh xạ với các gói công việc cấp cuối trong `03_wbs_phan_ra_cong_viec.md`.
+Ma trận dưới đây ánh xạ với 26 gói công việc cấp cuối đã được cụ thể hóa trong `03_wbs_phan_ra_cong_viec.md`. Phân công R/A là đề xuất theo vai trò; nhóm cần xác nhận năng lực và tải ước lượng trước khi chốt.
 
 **Quy tắc rà soát ma trận:** mỗi gói WBS phải có ít nhất một `R` và đúng một người chịu trách nhiệm cuối cùng `A` (ký hiệu `A/R` nghĩa là cùng một người vừa chịu trách nhiệm cuối cùng vừa trực tiếp thực hiện). Các vai trò `C` và `I` được gán theo nhu cầu phối hợp; mọi thành viên được thông tin về quyết định ảnh hưởng đến phạm vi chung.
 
 | Mã WBS / công việc | Nguyễn Thị Thu Hoài | Nguyễn Hải Nam | Dương Việt Anh | Nguyễn Cẩm Vân | Nguyễn Lê Anh Vũ |
 |---|---|---|---|---|---|
-| 1.1.1 Xác định mục tiêu và các bên liên quan | A | R | C | C | I |
-| 1.1.2 Lập kế hoạch và phân công công việc | A/R | C | C | C | C |
-| 1.1.3 Theo dõi tiến độ và quản lý dự án | A/R | C | C | C | C |
-| 1.2.1 Tìm hiểu tài liệu và giải pháp hiện có | C | A/R | C | C | C |
-| 1.2.2 Khảo sát nhu cầu giáo viên | I | A/R | C | C | C |
-| 1.2.3 Phân tích yêu cầu chức năng và phi chức năng | I | A/R | C | C | C |
-| 1.2.4 Xác định phạm vi và yêu cầu sản phẩm | A | R | C | C | C |
-| 1.3.1 Phân tích quy trình sử dụng | I | R | A | C | C |
-| 1.3.2 Xây dựng sơ đồ chức năng | I | R | A | C | C |
-| 1.3.3 Thiết kế giao diện người dùng | I | C | A | C | R |
-| 1.3.4 Thiết kế kiến trúc tổng thể | I | C | A/R | C | C |
-| 1.4.1 Xây dựng giao diện Web | I | C | A | C | R |
-| 1.4.2 Xây dựng xử lý phía máy chủ | I | C | A/R | C | R |
-| 1.4.3 Tích hợp AI hỗ trợ soạn kế hoạch bài dạy | I | C | A | C | R |
-| 1.4.4 Tích hợp AI hỗ trợ xây dựng nội dung bài giảng | I | C | A | C | R |
-| 1.4.5 Tích hợp AI gợi ý hoạt động chuyên môn | I | C | A | C | R |
-| 1.4.6 Hoàn thiện bản mẫu Web | I | C | A/R | C | R |
-| 1.5.1 Xây dựng bộ trường hợp kiểm thử | I | C | C | A/R | C |
-| 1.5.2 Kiểm thử các chức năng chính | I | C | C | A/R | R |
-| 1.5.3 Đánh giá kết quả đầu ra của AI | C | C | C | A/R | R |
-| 1.5.4 Ghi nhận lỗi và đề xuất cải tiến | I | C | R | A | R |
-| 1.6.1 Hoàn thiện tài liệu dự án | A | R | C | C | R |
-| 1.6.2 Tổng hợp kết quả kiểm thử và đánh giá | C | C | C | A/R | R |
-| 1.6.3 Chuẩn bị báo cáo và hướng dẫn sử dụng | C | C | C | C | A/R |
-| 1.6.4 Chuẩn bị nội dung trình bày và demo | C | C | R | C | A/R |
-| 1.6.5 Bàn giao sản phẩm và tài liệu | A/R | C | C | C | R |
+| 1.1.1 Kiểm tra kho lưu trữ nhóm, danh sách thành viên và quy chuẩn Git | A | I | C | I | R |
+| 1.1.2 Chốt bối cảnh, mục tiêu SMART và các bên liên quan | A/R | C | C | C | I |
+| 1.1.3 Lập tuyên bố phạm vi ba luồng AI và tiêu chí nghiệm thu | A | R | C | C | C |
+| 1.1.4 Phân rã WBS ba cấp và lập từ điển cho 26 gói công việc | C | C | A/R | C | I |
+| 1.1.5 Lập RACI cho 26 gói và quy tắc kiểm soát phạm vi | A | C | C | R | I |
+| 1.1.6 Thiết lập quy trình Change Request và sổ theo dõi thay đổi | A | C | C | C | R |
+| 1.1.7 Lập kế hoạch mốc, phân công, rủi ro và backlog dự án | A/R | C | C | C | I |
+| 1.2.1 Tổng hợp tài liệu nghiên cứu và giải pháp AI hỗ trợ giáo viên | I | A/R | C | C | I |
+| 1.2.2 Khảo sát nhu cầu và khó khăn của giáo viên phổ thông | I | A/R | C | C | C |
+| 1.2.3 Đặc tả yêu cầu chức năng và phi chức năng có truy vết | I | A/R | C | C | C |
+| 1.2.4 Chốt yêu cầu đầu vào, đầu ra và ranh giới dữ liệu giáo viên | I | A/R | C | C | C |
+| 1.3.1 Mô tả luồng giáo viên tạo kế hoạch bài dạy, bài giảng và hoạt động | I | R | A | C | C |
+| 1.3.2 Thiết kế wireframe responsive cho màn hình nhập và kết quả AI | I | C | A | C | R |
+| 1.3.3 Lập sơ đồ chức năng và mô hình dữ liệu/luồng xử lý | I | C | A/R | C | C |
+| 1.3.4 Đề xuất và xác nhận kiến trúc Web, tích hợp AI và công nghệ | I | C | A/R | C | C |
+| 1.4.1 Dựng khung ứng dụng theo stack đã được nhóm xác nhận | I | C | A/R | C | C |
+| 1.4.2 Xây dựng giao diện nhập ngữ cảnh và hiển thị bản nháp | I | C | A | C | R |
+| 1.4.3 Tạo bản nháp kế hoạch bài dạy từ ngữ cảnh giáo viên | I | C | A | C | R |
+| 1.4.4 Tạo dàn ý hoặc nội dung bản nháp bài giảng | I | C | A/R | C | C |
+| 1.4.5 Tạo gợi ý hoạt động chuyên môn theo chủ đề và mục tiêu | I | C | A/R | C | C |
+| 1.4.6 Tích hợp thao tác xem, chỉnh sửa, lưu hoặc loại bỏ bản nháp | I | C | A | C | R |
+| 1.4.7 Tích hợp dịch vụ AI an toàn và xử lý lỗi/giới hạn API | I | C | A/R | C | C |
+| 1.5.1 Lập bộ kiểm thử cho ba luồng và các ca lỗi chính | I | C | C | A/R | C |
+| 1.5.2 Thực thi kiểm thử chức năng và lưu kết quả có minh chứng | I | C | C | A/R | C |
+| 1.5.3 Đánh giá chất lượng, giới hạn AI và tổng hợp cải tiến | C | C | C | A/R | C |
+| 1.5.4 Hoàn thiện báo cáo, hướng dẫn, demo và bàn giao | A | C | C | C | R |
 
 > Tất cả thành viên được **I** đối với các đầu ra ngoài công việc trực tiếp của họ khi cần theo dõi kết quả chung. Có thể thay đổi vai trò bằng Change Request nhưng không được bỏ người thực hiện hoặc người chịu trách nhiệm cuối cùng cho gói công việc.
 

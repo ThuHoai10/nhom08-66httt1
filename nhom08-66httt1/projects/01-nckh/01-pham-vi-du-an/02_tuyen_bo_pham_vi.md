@@ -24,7 +24,7 @@ Giáo viên xem lại, chỉnh sửa, lưu hoặc loại bỏ bản nháp. Nội
 
 | Mã | Sản phẩm bàn giao (Deliverable) | Mô tả | Tiêu chí nghiệm thu (Acceptance Criteria) |
 |---|---|---|---|
-| D1 | Hồ sơ xác định phạm vi | Bộ tài liệu Task 01 trong `projects/01-nckh/01-pham-vi-du-an/`: tổng quan và mục tiêu, tuyên bố phạm vi, WBS và từ điển WBS, ma trận RACI, quy trình kiểm soát thay đổi phạm vi; `danhsachnhom.md` đầy đủ. | Có đủ 5 tệp đúng đường dẫn; không còn nội dung giữ chỗ `[...]`; WBS tối thiểu 3 cấp; RACI ánh xạ đủ 5 thành viên với các gói công việc; 100% thành viên có ít nhất 1 commit `[task01]` hợp lệ trên nhánh `nhom08-66httt1`. |
+| D1 | Hồ sơ xác định phạm vi | Bộ tài liệu Task 01 trong `projects/01-nckh/01-pham-vi-du-an/`: tổng quan và mục tiêu, tuyên bố phạm vi, WBS và từ điển WBS, ma trận RACI, quy trình kiểm soát thay đổi phạm vi; `danhsachnhom.md` đầy đủ. | Có đủ 5 tệp đúng đường dẫn; không còn nội dung giữ chỗ `[...]`; WBS có 3 cấp và 26 gói cuối, mỗi gói có mô tả/đầu ra kiểm tra được; RACI ánh xạ đủ 5 thành viên, mỗi gói có ít nhất một R và đúng một A; 100% thành viên có ít nhất 1 commit `[task01]` hợp lệ trên nhánh `nhom08-66httt1`. |
 | D2 | Hồ sơ nghiên cứu và yêu cầu | Tổng hợp tài liệu tham khảo, kết quả phỏng vấn/khảo sát giáo viên, danh sách yêu cầu chức năng và phi chức năng có mức ưu tiên. | Tối thiểu 5 tài liệu tham khảo có ghi nguồn; ý kiến của tối thiểu 3 giáo viên phổ thông (hoặc phương án thay thế được giảng viên chấp thuận, có ghi rõ giới hạn); mỗi yêu cầu có mã, mô tả và mức ưu tiên. |
 | D3 | Hồ sơ quản lý dự án | Kế hoạch tiến độ, phân công, sổ đăng ký rủi ro, biên bản họp/báo cáo tiến độ, lưu trong `docs/`. | Tài liệu đặt đúng thư mục `docs/01_project_charter/`, `docs/02_ke_hoach/`, `docs/03_giam_sat_rui_ro/`; kế hoạch tiến độ khớp với WBS; được nhóm trưởng rà soát trước khi nộp. |
 | D4 | Tài liệu thiết kế | Sơ đồ chức năng, luồng sử dụng, thiết kế giao diện (wireframe/mockup) và kiến trúc tổng thể. | Thể hiện đủ 3 luồng nghiệp vụ chính; kiến trúc nêu rõ frontend, backend, cơ sở dữ liệu và điểm tích hợp AI; được Tech Lead xác nhận trước khi lập trình. |
@@ -98,10 +98,10 @@ Bảng dưới đây nối mục tiêu SMART tại `01`, sản phẩm bàn giao 
 
 | Mục tiêu (`01`) | Deliverable | Gói WBS liên quan (`03`) | Điều kiện nghiệm thu trọng tâm |
 |---|---|---|---|
-| **OBJ-01** | **D1 – Hồ sơ xác định phạm vi** | `1.1.1`–`1.1.3`, `1.2.4`, `1.6.1` | Đủ 5 tài liệu TASK01; WBS/RACI nhất quán; thông tin nhóm và commit được đối chiếu với kho. |
-| **OBJ-02** | **D2 – Hồ sơ nghiên cứu và yêu cầu** | `1.2.1`–`1.2.3` | Có nguồn tham khảo, phương pháp/giới hạn thu thập ý kiến và danh sách yêu cầu có mức ưu tiên. |
-| **OBJ-03** | **D4 – Tài liệu thiết kế; D5 – Prototype** | `1.3.1`–`1.3.4`, `1.4.1`–`1.4.6` | Thể hiện đủ 3 luồng; mỗi luồng có đầu vào, gợi ý AI và bước giáo viên rà soát/chỉnh sửa. |
-| **OBJ-04** | **D6 – Kiểm tra/đánh giá; D7 – Báo cáo/hướng dẫn/demo** | `1.5.1`–`1.5.4`, `1.6.2`–`1.6.5` | Có ít nhất 10 tình huống kiểm tra, ghi kết quả thực tế và giới hạn; tài liệu bàn giao khớp sản phẩm demo. |
-| **OBJ-01, OBJ-04** | **D3 – Hồ sơ quản lý dự án** | `1.1.2`, `1.1.3`, `1.6.1`–`1.6.2` | Kế hoạch, phân công, tiến độ và rủi ro được rà soát, đối chiếu với WBS trước khi nộp. |
+| **OBJ-01** | **D1 – Hồ sơ xác định phạm vi** | `1.1.1`–`1.1.6` | Đủ 5 tài liệu Task01; mục tiêu, scope, WBS, RACI và CR nhất quán; mã gói có đầu ra kiểm tra được. |
+| **OBJ-02** | **D2 – Hồ sơ nghiên cứu và yêu cầu** | `1.2.1`–`1.2.4` | Có nguồn, phương pháp/giới hạn khảo sát và yêu cầu có mã, truy vết, mức ưu tiên do nhóm xác nhận. |
+| **OBJ-03** | **D4 – Tài liệu thiết kế; D5 – Prototype** | `1.3.1`–`1.3.4`, `1.4.1`–`1.4.7` | Ba luồng có đầu vào/đầu ra; prototype cho phép giáo viên rà soát/chỉnh sửa; kiến trúc và công nghệ được ghi đúng trạng thái xác nhận. |
+| **OBJ-04** | **D6 – Kiểm tra/đánh giá; D7 – Báo cáo/hướng dẫn/demo** | `1.5.1`–`1.5.4` | Tối thiểu 10 tình huống có kết quả thực tế; giới hạn AI và minh chứng được nêu; báo cáo/demo khớp sản phẩm. |
+| **OBJ-01, OBJ-04** | **D3 – Hồ sơ quản lý dự án** | `1.1.7`, `1.5.4` | Kế hoạch, mốc, phân công và rủi ro khớp WBS; chỉ điền ngày/ước lượng sau khi nhóm xác nhận. |
 
 **Thứ tự ưu tiên thực hiện:** trước hết hoàn thiện hồ sơ TASK01 và xác minh nhu cầu/yêu cầu; tiếp theo thiết kế và xây dựng ba luồng cốt lõi; sau đó kiểm thử, tổng hợp giới hạn và bàn giao. Mọi phần mở rộng ngoài phạm vi đã duyệt cần có Change Request trước khi đưa vào kế hoạch.

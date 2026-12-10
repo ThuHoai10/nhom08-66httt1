@@ -1,132 +1,122 @@
-# 03. CẤU TRÚC PHÂN RÃ CÔNG VIỆC (WBS)
+# 03. WBS VÀ TỪ ĐIỂN WBS
 
-**Tên dự án:** Nghiên cứu và xây dựng nền tảng Web tích hợp AI hỗ trợ giáo viên phổ thông soạn kế hoạch bài dạy, bài giảng và hoạt động chuyên môn.
-
-**Người phụ trách:** Dương Việt Anh – Tech Lead  
+**Đề tài:** Nghiên cứu và xây dựng nền tảng Web tích hợp AI hỗ trợ giáo viên phổ thông soạn kế hoạch bài dạy, bài giảng và hoạt động chuyên môn.
+**Người phụ trách tài liệu:** Dương Việt Anh – Tech Lead
+**Trạng thái:** Bản dự thảo rà soát theo mẫu tham khảo; các gói là kế hoạch, chưa phải xác nhận đã hoàn thành. Stack/API chỉ được chốt sau khi nhóm thống nhất.
 
 ## 1. Mục đích và nguyên tắc phân rã
 
-WBS phân rã phạm vi dự án thành các gói công việc có mã, mô tả và đầu ra dự kiến để lập kế hoạch, phân công RACI và theo dõi thay đổi. Cấu trúc gồm **3 cấp**: cấp 1 là dự án (`1.0`), cấp 2 là 6 hạng mục/giai đoạn (`1.1`–`1.6`), cấp 3 là các gói công việc có thể giao và theo dõi (`1.x.x`). WBS được giới hạn theo phạm vi dự kiến ở `02`; phần ngoài phạm vi không được tạo gói công việc nếu chưa có CR được duyệt.
+WBS chia phạm vi đã nêu tại `02_tuyen_bo_pham_vi.md` thành **26 gói công việc cấp cuối**, có đầu ra và điều kiện kiểm tra để phân công, ước lượng và theo dõi. Cấu trúc có ba cấp: dự án `1.0`, hạng mục `1.x`, gói công việc `1.x.y`.
 
-**Quy tắc hoàn thành gói công việc:** có đầu ra kiểm tra được; không nhầm lẫn đầu ra dự kiến với sản phẩm đã hoàn tất; gói công việc ảnh hưởng phạm vi phải được đồng bộ với tiêu chí nghiệm thu và RACI.
+- **Bao phủ phạm vi:** các gói con bao quát deliverables D1–D7; không đưa chức năng ngoài phạm vi vào backlog nếu chưa được duyệt CR.
+- **Gói có thể kiểm tra:** tên gói nêu hành động/đầu ra cụ thể; từ điển ghi mô tả, điều kiện hoàn thành và deliverable.
+- **Công nghệ chưa chốt:** kiến trúc, framework, cơ sở dữ liệu và dịch vụ AI là quyết định cần có căn cứ; không coi đề xuất là cam kết triển khai.
+- **Phân công:** mỗi gói có một A và ít nhất một R trong tài liệu RACI `04`.
+- **Mã ổn định:** các mã WBS dùng chung giữa WBS, RACI, ước lượng nguồn lực và báo cáo ánh xạ Task02; đổi mã cần CR và cập nhật đồng bộ.
+- **Không công bố vượt thực tế:** đầu ra là dự kiến; chỉ ghi hoàn thành khi có sản phẩm/minh chứng.
 
-## 2. Sơ đồ WBS
+## 2. Cấu trúc WBS ba cấp
 
 ```text
-1.0 DỰ ÁN: NỀN TẢNG WEB TÍCH HỢP AI HỖ TRỢ GIÁO VIÊN PHỔ THÔNG
-
-    1.1. Khởi tạo và quản lý dự án
-        1.1.1. Xác định mục tiêu và các bên liên quan
-        1.1.2. Lập kế hoạch và phân công công việc
-        1.1.3. Theo dõi tiến độ và quản lý dự án
-
-    1.2. Nghiên cứu và xác định yêu cầu
-        1.2.1. Tìm hiểu tài liệu và các giải pháp hiện có
-        1.2.2. Khảo sát nhu cầu và khó khăn của giáo viên
-        1.2.3. Phân tích yêu cầu chức năng và phi chức năng
-        1.2.4. Xác định phạm vi và yêu cầu sản phẩm
-
-    1.3. Phân tích và thiết kế hệ thống
-        1.3.1. Phân tích quy trình sử dụng hệ thống
-        1.3.2. Xây dựng sơ đồ chức năng
-        1.3.3. Thiết kế giao diện người dùng
-        1.3.4. Thiết kế kiến trúc tổng thể hệ thống
-
-    1.4. Xây dựng nền tảng Web tích hợp AI
-        1.4.1. Xây dựng giao diện Web
-        1.4.2. Xây dựng xử lý phía máy chủ
-        1.4.3. Tích hợp chức năng AI hỗ trợ soạn kế hoạch bài dạy
-        1.4.4. Tích hợp chức năng AI hỗ trợ xây dựng nội dung bài giảng
-        1.4.5. Tích hợp chức năng AI gợi ý hoạt động chuyên môn
-        1.4.6. Hoàn thiện bản mẫu Web
-
-    1.5. Kiểm thử và đánh giá
-        1.5.1. Xây dựng bộ trường hợp kiểm thử
-        1.5.2. Kiểm thử các chức năng chính
-        1.5.3. Đánh giá kết quả đầu ra của AI
-        1.5.4. Ghi nhận lỗi và đề xuất cải tiến
-
-    1.6. Hoàn thiện và bàn giao dự án
-        1.6.1. Hoàn thiện tài liệu dự án
-        1.6.2. Tổng hợp kết quả kiểm thử và đánh giá
-        1.6.3. Chuẩn bị báo cáo và hướng dẫn sử dụng
-        1.6.4. Chuẩn bị nội dung trình bày và demo
-        1.6.5. Bàn giao sản phẩm và tài liệu
+1.0 Nền tảng Web tích hợp AI hỗ trợ giáo viên phổ thông
+├── 1.1 Khởi tạo và quản lý phạm vi
+│   ├── 1.1.1 Kiểm tra kho lưu trữ nhóm, danh sách thành viên và quy chuẩn Git
+│   ├── 1.1.2 Chốt bối cảnh, mục tiêu SMART và các bên liên quan
+│   ├── 1.1.3 Lập tuyên bố phạm vi ba luồng AI và tiêu chí nghiệm thu
+│   ├── 1.1.4 Phân rã WBS ba cấp và lập từ điển cho 26 gói công việc
+│   ├── 1.1.5 Lập RACI cho 26 gói và quy tắc kiểm soát phạm vi
+│   ├── 1.1.6 Thiết lập quy trình Change Request và sổ theo dõi thay đổi
+│   └── 1.1.7 Lập kế hoạch mốc, phân công, rủi ro và backlog dự án
+├── 1.2 Nghiên cứu và đặc tả yêu cầu
+│   ├── 1.2.1 Tổng hợp tài liệu nghiên cứu và giải pháp AI hỗ trợ giáo viên
+│   ├── 1.2.2 Khảo sát nhu cầu và khó khăn của giáo viên phổ thông
+│   ├── 1.2.3 Đặc tả yêu cầu chức năng và phi chức năng có truy vết
+│   └── 1.2.4 Chốt yêu cầu đầu vào, đầu ra và ranh giới dữ liệu giáo viên
+├── 1.3 Phân tích và thiết kế giải pháp
+│   ├── 1.3.1 Mô tả luồng giáo viên tạo kế hoạch bài dạy, bài giảng và hoạt động
+│   ├── 1.3.2 Thiết kế wireframe responsive cho màn hình nhập và kết quả AI
+│   ├── 1.3.3 Lập sơ đồ chức năng và mô hình dữ liệu/luồng xử lý
+│   └── 1.3.4 Đề xuất và xác nhận kiến trúc Web, tích hợp AI và công nghệ
+├── 1.4 Xây dựng prototype Web tích hợp AI
+│   ├── 1.4.1 Dựng khung ứng dụng theo stack đã được nhóm xác nhận
+│   ├── 1.4.2 Xây dựng giao diện nhập ngữ cảnh và hiển thị bản nháp
+│   ├── 1.4.3 Tạo bản nháp kế hoạch bài dạy từ ngữ cảnh giáo viên
+│   ├── 1.4.4 Tạo dàn ý hoặc nội dung bản nháp bài giảng
+│   ├── 1.4.5 Tạo gợi ý hoạt động chuyên môn theo chủ đề và mục tiêu
+│   ├── 1.4.6 Tích hợp thao tác xem, chỉnh sửa, lưu hoặc loại bỏ bản nháp
+│   └── 1.4.7 Tích hợp dịch vụ AI an toàn và xử lý lỗi/giới hạn API
+└── 1.5 Kiểm thử, đánh giá và bàn giao
+    ├── 1.5.1 Lập bộ kiểm thử cho ba luồng và các ca lỗi chính
+    ├── 1.5.2 Thực thi kiểm thử chức năng và lưu kết quả có minh chứng
+    ├── 1.5.3 Đánh giá chất lượng, giới hạn AI và tổng hợp cải tiến
+    └── 1.5.4 Hoàn thiện báo cáo, hướng dẫn, demo và bàn giao
 ```
 
-## 3. Từ điển WBS (WBS Dictionary)
+| Hạng mục | Tên | Số gói cấp cuối |
+|---|---|---:|
+| `1.1` | Khởi tạo và quản lý phạm vi | 7 |
+| `1.2` | Nghiên cứu và đặc tả yêu cầu | 4 |
+| `1.3` | Phân tích và thiết kế giải pháp | 4 |
+| `1.4` | Xây dựng prototype Web tích hợp AI | 7 |
+| `1.5` | Kiểm thử, đánh giá và bàn giao | 4 |
+| **Tổng** |  | **26** |
 
-| Mã WBS | Tên gói công việc | Mô tả công việc | Đầu ra dự kiến |
-|---|---|---|---|
-| 1.1.1 | Xác định mục tiêu và các bên liên quan | Xác định mục tiêu, đối tượng sử dụng và các bên liên quan của dự án. | Tài liệu mục tiêu và danh sách bên liên quan |
-| 1.1.2 | Lập kế hoạch và phân công công việc | Xây dựng kế hoạch thực hiện, phân chia nhiệm vụ cho các thành viên. | Kế hoạch và bảng phân công |
-| 1.1.3 | Theo dõi tiến độ và quản lý dự án | Theo dõi tiến độ, ghi nhận vấn đề và phối hợp xử lý công việc. | Báo cáo tiến độ dự án |
-| 1.2.1 | Tìm hiểu tài liệu và giải pháp hiện có | Thu thập tài liệu, nghiên cứu các công cụ hỗ trợ giáo viên và ứng dụng AI. | Tài liệu nghiên cứu |
-| 1.2.2 | Khảo sát nhu cầu giáo viên | Tìm hiểu khó khăn và nhu cầu của giáo viên trong quá trình chuẩn bị bài dạy. | Kết quả khảo sát hoặc phỏng vấn |
-| 1.2.3 | Phân tích yêu cầu | Phân tích các yêu cầu chức năng và phi chức năng của nền tảng. | Tài liệu yêu cầu hệ thống |
-| 1.2.4 | Xác định phạm vi và yêu cầu sản phẩm | Tổng hợp và thống nhất các nội dung nằm trong và ngoài phạm vi dự án. | Tài liệu phạm vi dự án |
-| 1.3.1 | Phân tích quy trình sử dụng | Xác định các bước người dùng nhập thông tin, nhận kết quả AI và chỉnh sửa nội dung. | Mô tả quy trình sử dụng |
-| 1.3.2 | Xây dựng sơ đồ chức năng | Xác định và biểu diễn các chức năng chính của hệ thống. | Sơ đồ chức năng |
-| 1.3.3 | Thiết kế giao diện | Xây dựng bố cục và giao diện cho các màn hình chính. | Bản thiết kế giao diện |
-| 1.3.4 | Thiết kế kiến trúc hệ thống | Xác định cấu trúc tổng thể và cách kết nối các thành phần hệ thống. | Tài liệu thiết kế kiến trúc |
-| 1.4.1 | Xây dựng giao diện Web | Xây dựng các màn hình để giáo viên nhập thông tin và xem kết quả. | Giao diện Web |
-| 1.4.2 | Xử lý phía máy chủ | Xây dựng phần xử lý dữ liệu và kết nối giữa giao diện với chức năng AI nếu thuộc phạm vi được duyệt. | Thành phần xử lý phía máy chủ |
-| 1.4.3 | AI hỗ trợ soạn kế hoạch bài dạy | Xây dựng chức năng tạo bản nháp kế hoạch bài dạy dựa trên thông tin đầu vào. | Bản nháp kế hoạch bài dạy |
-| 1.4.4 | AI hỗ trợ xây dựng bài giảng | Xây dựng chức năng gợi ý dàn ý và nội dung bài giảng. | Dàn ý hoặc nội dung bài giảng |
-| 1.4.5 | AI gợi ý hoạt động chuyên môn | Xây dựng chức năng đề xuất ý tưởng hoạt động chuyên môn cho giáo viên. | Danh sách ý tưởng hoạt động |
-| 1.4.6 | Hoàn thiện bản mẫu Web | Tích hợp và rà soát các chức năng trong bản mẫu. | Bản mẫu Web tích hợp AI |
-| 1.5.1 | Xây dựng bộ kiểm thử | Xác định dữ liệu đầu vào và các trường hợp cần kiểm tra. | Danh sách trường hợp kiểm thử |
-| 1.5.2 | Kiểm thử chức năng | Kiểm tra hoạt động của các chức năng chính trên nền tảng. | Kết quả kiểm thử chức năng |
-| 1.5.3 | Đánh giá kết quả AI | Đánh giá mức độ phù hợp, tính hữu ích và khả năng chỉnh sửa của nội dung AI tạo ra. | Báo cáo đánh giá kết quả AI |
-| 1.5.4 | Ghi nhận lỗi và cải tiến | Tổng hợp lỗi, hạn chế và đề xuất điều chỉnh. | Danh sách lỗi và đề xuất cải tiến |
-| 1.6.1 | Hoàn thiện tài liệu dự án | Rà soát và hoàn thiện các tài liệu quản lý dự án. | Bộ tài liệu dự án |
-| 1.6.2 | Tổng hợp kết quả đánh giá | Tổng hợp kết quả kiểm thử và đánh giá sản phẩm. | Báo cáo tổng hợp |
-| 1.6.3 | Chuẩn bị báo cáo và hướng dẫn | Xây dựng báo cáo cuối kỳ và tài liệu hướng dẫn sử dụng. | Báo cáo và hướng dẫn sử dụng |
-| 1.6.4 | Chuẩn bị demo | Chuẩn bị dữ liệu, kịch bản và nội dung trình diễn sản phẩm. | Kịch bản demo |
-| 1.6.5 | Bàn giao dự án | Tổng hợp và bàn giao sản phẩm cùng các tài liệu liên quan. | Sản phẩm và bộ tài liệu bàn giao |
+## 3. Từ điển WBS – gói công việc cấp cuối
 
-## 4. Đối chiếu sản phẩm bàn giao với WBS
+| Mã | Tên gói công việc | Mô tả cụ thể | Đầu ra / điều kiện hoàn thành | Deliverable |
+|---|---|---|---|---|
+| `1.1.1` | Kiểm tra kho lưu trữ nhóm, danh sách thành viên và quy chuẩn Git | Đối chiếu repository/nhánh nhóm, danh sách 5 thành viên và thống nhất quy tắc nhánh, commit, lưu tài liệu. | Thông tin repository, danh sách nhóm và quy ước Git được ghi/kiểm tra; không đưa bí mật vào kho. | D1 |
+| `1.1.2` | Chốt bối cảnh, mục tiêu SMART và các bên liên quan | Mô tả vấn đề giáo viên, đối tượng, stakeholder và mục tiêu đo được; đánh dấu nội dung cần xác minh bằng khảo sát. | Tài liệu tổng quan có bối cảnh, mục tiêu, đối tượng và stakeholder; giả định chưa được xác minh được ghi rõ. | D1 |
+| `1.1.3` | Lập tuyên bố phạm vi ba luồng AI và tiêu chí nghiệm thu | Chốt In-Scope/Out-of-Scope, ba luồng tạo bản nháp, deliverables, giả định, ràng buộc và tiêu chí nghiệm thu. | Tuyên bố phạm vi liên kết được mỗi đầu ra với tiêu chí kiểm tra; nội dung ngoài phạm vi không bị ngầm cam kết. | D1 |
+| `1.1.4` | Phân rã WBS ba cấp và lập từ điển cho 26 gói công việc | Phân rã phạm vi thành các gói cuối có mã, mô tả, đầu ra, tiêu chí hoàn thành và liên kết deliverable. | Có 26 gói WBS cấp cuối, mỗi gói có đầu ra kiểm tra được; mã khớp RACI và Task02/Task03. | D1 |
+| `1.1.5` | Lập RACI cho 26 gói và quy tắc kiểm soát phạm vi | Gán R/A/C/I theo vai trò 5 thành viên; bảo đảm mỗi gói có R và đúng một A; quy định rà soát tải việc. | Ma trận có đủ 26 mã WBS, mỗi dòng có ít nhất một R và đúng một A; phân công được nhóm rà soát. | D1 |
+| `1.1.6` | Thiết lập quy trình Change Request và sổ theo dõi thay đổi | Định nghĩa tiếp nhận, đánh giá, phê duyệt, cập nhật baseline và lưu vết CR; tạo biểu mẫu và sổ thay đổi. | Có quy trình, biểu mẫu và sổ theo dõi; thay đổi phạm vi chỉ được triển khai sau khi duyệt đúng thẩm quyền. | D1 |
+| `1.1.7` | Lập kế hoạch mốc, phân công, rủi ro và backlog dự án | Lập kế hoạch theo lịch học phần đã xác nhận; đưa WBS vào backlog/Project; ghi rủi ro và người theo dõi. | Kế hoạch khớp WBS; ngày/ước lượng chưa xác nhận để trống; rủi ro có mô tả, người theo dõi và cách ứng phó. | D3 |
+| `1.2.1` | Tổng hợp tài liệu nghiên cứu và giải pháp AI hỗ trợ giáo viên | Tìm tài liệu về soạn kế hoạch bài dạy, bài giảng, hoạt động chuyên môn và các giải pháp liên quan; ghi nguồn, ngày truy cập. | Có tối thiểu 5 nguồn có thể kiểm tra, mỗi nguồn nêu nội dung liên quan và giới hạn áp dụng. | D2 |
+| `1.2.2` | Khảo sát nhu cầu và khó khăn của giáo viên phổ thông | Chuẩn bị câu hỏi, thu thập ý kiến giáo viên nếu tiếp cận được, ẩn danh dữ liệu và ghi phương pháp/giới hạn. | Có công cụ và kết quả khảo sát tối thiểu 3 giáo viên; nếu không khả thi, ghi rõ giới hạn và phương án được GVHD chấp thuận. | D2 |
+| `1.2.3` | Đặc tả yêu cầu chức năng và phi chức năng có truy vết | Chuyển nhu cầu thành yêu cầu có mã, mô tả, nguồn, mức ưu tiên do nhóm xác nhận và tiêu chí kiểm tra. | Mỗi yêu cầu có mã và nguồn/truy vết; bao phủ ba luồng, khả năng chỉnh sửa, bảo mật và giới hạn AI. | D2 |
+| `1.2.4` | Chốt yêu cầu đầu vào, đầu ra và ranh giới dữ liệu giáo viên | Xác định trường ngữ cảnh tối thiểu cho từng luồng, dạng kết quả, thao tác xem/sửa/lưu/bỏ và dữ liệu không thu thập. | Bảng đầu vào/đầu ra cho ba luồng nhất quán với phạm vi; không yêu cầu dữ liệu cá nhân học sinh. | D2 |
+| `1.3.1` | Mô tả luồng giáo viên tạo kế hoạch bài dạy, bài giảng và hoạt động | Vẽ ba luồng từ nhập môn học/khối lớp/chủ đề/mục tiêu đến nhận bản nháp và giáo viên rà soát. | Mỗi luồng có bước nhập ngữ cảnh, tạo gợi ý, xem và chỉnh sửa; có nhánh lỗi/thiếu dữ liệu chính. | D4 |
+| `1.3.2` | Thiết kế wireframe responsive cho màn hình nhập và kết quả AI | Phác thảo màn hình nhập ngữ cảnh, trạng thái chờ/lỗi, kết quả và thao tác chỉnh sửa cho ba luồng. | Wireframe bao phủ luồng chính trên kích thước màn hình mục tiêu; nhãn AI tham khảo và thao tác người dùng rõ ràng. | D4 |
+| `1.3.3` | Lập sơ đồ chức năng và mô hình dữ liệu/luồng xử lý | Biểu diễn chức năng chính, dữ liệu vào/ra, thành phần xử lý và quan hệ giữa giao diện, backend, AI, lưu trữ. | Sơ đồ thống nhất với yêu cầu; xác định dữ liệu nào được lưu, dữ liệu nào không lưu và điểm kiểm soát lỗi. | D4 |
+| `1.3.4` | Đề xuất và xác nhận kiến trúc Web, tích hợp AI và công nghệ | So sánh phương án frontend, backend, lưu trữ, AI/API theo năng lực nhóm, chi phí, bảo mật và khả năng demo; ghi quyết định. | Tài liệu kiến trúc có sơ đồ thành phần, giao tiếp và lý do chọn; công nghệ chưa được nhóm chốt vẫn ghi là đề xuất. | D4 |
+| `1.4.1` | Dựng khung ứng dụng theo stack đã được nhóm xác nhận | Khởi tạo cấu trúc mã nguồn, cấu hình chạy local, kết nối các thành phần đã chọn và quản lý cấu hình bí mật an toàn. | Ứng dụng khởi chạy theo hướng dẫn; khóa API/mật khẩu không nằm trong mã nguồn hoặc commit. | D5 |
+| `1.4.2` | Xây dựng giao diện nhập ngữ cảnh và hiển thị bản nháp | Hiện trường nhập theo yêu cầu, kiểm tra dữ liệu bắt buộc, trạng thái đang xử lý/lỗi và khu vực kết quả AI. | Người dùng nhập được ngữ cảnh hợp lệ, nhận được trạng thái rõ ràng và xem được kết quả; giao diện khớp wireframe đã duyệt. | D5 |
+| `1.4.3` | Tạo bản nháp kế hoạch bài dạy từ ngữ cảnh giáo viên | Xây dựng luồng tạo kế hoạch có cấu trúc theo đầu vào, trình bày mục tiêu/nội dung/tiến trình theo yêu cầu đã duyệt. | Tạo được bản nháp từ ngữ cảnh mẫu; đầu ra hiển thị cảnh báo tham khảo và cho phép giáo viên rà soát. | D5 |
+| `1.4.4` | Tạo dàn ý hoặc nội dung bản nháp bài giảng | Xây dựng luồng tạo dàn ý/nội dung bài giảng theo môn, khối lớp, chủ đề và mục tiêu đã cung cấp. | Tạo được dàn ý/nội dung từ ngữ cảnh mẫu; giáo viên xem và chỉnh sửa được; không tuyên bố nội dung đã được thẩm định. | D5 |
+| `1.4.5` | Tạo gợi ý hoạt động chuyên môn theo chủ đề và mục tiêu | Xây dựng luồng đề xuất hoạt động phù hợp ngữ cảnh do giáo viên cung cấp, kèm thông tin giải thích nếu phạm vi yêu cầu. | Tạo được danh sách gợi ý từ ngữ cảnh mẫu; giáo viên có thể xem, chỉnh sửa hoặc bỏ gợi ý. | D5 |
+| `1.4.6` | Tích hợp thao tác xem, chỉnh sửa, lưu hoặc loại bỏ bản nháp | Kết nối ba luồng với giao diện thống nhất và cung cấp thao tác giáo viên kiểm soát nội dung AI tạo. | Cả ba luồng cho phép xem và chỉnh sửa; thao tác lưu/bỏ hoạt động theo phạm vi đã duyệt và không làm mất dữ liệu ngoài dự kiến. | D5 |
+| `1.4.7` | Tích hợp dịch vụ AI an toàn và xử lý lỗi/giới hạn API | Kết nối backend với dịch vụ AI được nhóm chọn; xử lý lỗi, timeout/hạn mức và tránh gửi dữ liệu không cần thiết. | Lỗi dịch vụ không làm sập giao diện; thông báo an toàn; khóa API được bảo vệ; dữ liệu gửi đi phù hợp quy tắc đã duyệt. | D5 |
+| `1.5.1` | Lập bộ kiểm thử cho ba luồng và các ca lỗi chính | Viết tình huống, dữ liệu vào, kết quả mong đợi và điều kiện đạt cho chức năng, dữ liệu thiếu và lỗi dịch vụ. | Có tối thiểu 10 tình huống bao phủ ba luồng, chỉnh sửa kết quả và ít nhất một số ca lỗi/biên. | D6 |
+| `1.5.2` | Thực thi kiểm thử chức năng và lưu kết quả có minh chứng | Chạy bộ kiểm thử trên phiên bản prototype, ghi kết quả thực tế, Pass/Fail, lỗi và bằng chứng. | Mỗi tình huống có kết quả thực tế và kết luận; lỗi nghiêm trọng được xử lý hoặc ghi rõ lý do tồn tại. | D6 |
+| `1.5.3` | Đánh giá chất lượng, giới hạn AI và tổng hợp cải tiến | Đánh giá tính liên quan, đầy đủ, dễ chỉnh sửa của đầu ra; ghi rõ đánh giá nội bộ hay phản hồi người dùng thực tế. | Có tiêu chí đánh giá và kết quả; không trình bày ý kiến nhóm như khảo sát người dùng; có danh sách giới hạn/cải tiến. | D6 |
+| `1.5.4` | Hoàn thiện báo cáo, hướng dẫn, demo và bàn giao | Tổng hợp kết quả, công nghệ thực tế, giới hạn; chuẩn bị hướng dẫn chạy, slide/kịch bản demo và danh mục bàn giao. | Tài liệu khớp phiên bản prototype; hướng dẫn có thể làm theo; demo trình bày đúng chức năng có thật; có danh sách bàn giao. | D7 |
 
-Mã sản phẩm và tiêu chí dưới đây đồng bộ với `02_tuyen_bo_pham_vi.md`.
+## 4. Truy vết WBS với deliverables
 
-| Deliverable | Các gói WBS liên quan | Đầu ra/điểm kiểm tra |
+| Deliverable | Gói WBS | Nội dung kiểm tra |
 |---|---|---|
-| **D1 – Hồ sơ xác định phạm vi** | `1.1.1`–`1.1.3`, `1.2.4`, `1.6.1` | Bộ 5 tài liệu TASK01 và danh sách nhóm; nội dung nhất quán. |
-| **D2 – Hồ sơ nghiên cứu và yêu cầu** | `1.2.1`–`1.2.3` | Nguồn tham khảo, kết quả thu thập ý kiến (nếu có), danh sách yêu cầu ưu tiên. |
-| **D3 – Hồ sơ quản lý dự án** | `1.1.2`–`1.1.3`, `1.6.1`–`1.6.2` | Kế hoạch, phân công, theo dõi tiến độ và rủi ro theo yêu cầu học phần. |
-| **D4 – Tài liệu thiết kế** | `1.3.1`–`1.3.4` | Quy trình, sơ đồ chức năng, giao diện và kiến trúc dự kiến cho ba luồng. |
-| **D5 – Prototype Web tích hợp AI** | `1.4.1`–`1.4.6` | Demo ba luồng: soạn kế hoạch bài dạy, bài giảng và hoạt động chuyên môn. |
-| **D6 – Tài liệu kiểm tra và đánh giá** | `1.5.1`–`1.5.4`, `1.6.2` | Bộ tình huống, kết quả đạt/chưa đạt, lỗi và giới hạn được ghi nhận. |
-| **D7 – Báo cáo, hướng dẫn và demo** | `1.6.3`–`1.6.5` | Báo cáo, hướng dẫn và nội dung trình bày/demo theo tiêu chí `02`. |
+| **D1 – Hồ sơ xác định phạm vi** | `1.1.1`–`1.1.6` | Đủ hồ sơ Task01; mục tiêu, phạm vi, WBS, RACI và CR nhất quán. |
+| **D2 – Hồ sơ nghiên cứu và yêu cầu** | `1.2.1`–`1.2.4` | Nguồn nghiên cứu, ý kiến/giới hạn khảo sát và yêu cầu có mã, nguồn, mức ưu tiên. |
+| **D3 – Hồ sơ quản lý dự án** | `1.1.7`, `1.5.4` | Kế hoạch, phân công, rủi ro, báo cáo và bàn giao khớp baseline. |
+| **D4 – Tài liệu thiết kế** | `1.3.1`–`1.3.4` | Ba luồng, wireframe, sơ đồ chức năng/dữ liệu và kiến trúc có căn cứ. |
+| **D5 – Prototype Web tích hợp AI** | `1.4.1`–`1.4.7` | Ba luồng hoạt động; giáo viên xem/chỉnh sửa; xử lý lỗi và bảo vệ thông tin. |
+| **D6 – Tài liệu kiểm tra và đánh giá** | `1.5.1`–`1.5.3` | Tình huống, kết quả kiểm thử, giới hạn AI và cải tiến có minh chứng. |
+| **D7 – Báo cáo, hướng dẫn và demo** | `1.5.4` | Báo cáo, hướng dẫn, slide/kịch bản demo và danh mục bàn giao khớp sản phẩm thực tế. |
 
-### 4.1. Liên kết các luồng chức năng cốt lõi
+## 5. Phụ thuộc và điều kiện thực hiện
 
-| Luồng | Gói WBS xây dựng | Kiểm thử/đánh giá |
-|---|---|---|
-| Kế hoạch bài dạy | `1.4.3` | `1.5.2`–`1.5.3` |
-| Nội dung bài giảng | `1.4.4` | `1.5.2`–`1.5.3` |
-| Hoạt động chuyên môn | `1.4.5` | `1.5.2`–`1.5.3` |
-| Tích hợp, rà soát và bản mẫu chung | `1.4.1`, `1.4.2`, `1.4.6` | `1.5.1`–`1.5.4` |
+- `1.2.x` cung cấp căn cứ cho `1.3.x`; thiết kế phải truy vết về yêu cầu đã được nhóm rà soát.
+- `1.4.x` chỉ triển khai sau khi nhóm xác nhận stack/AI/API và ranh giới dữ liệu tại `1.3.4`.
+- `1.5.1` cần bám tiêu chí nghiệm thu D5; `1.5.2` chỉ ghi kết quả sau khi chạy trên phiên bản có thể kiểm tra.
+- `1.5.3` phân biệt đánh giá nội bộ với phản hồi giáo viên thực tế; không bịa số liệu hoặc kết quả khảo sát.
+- `1.5.4` phản ánh đúng sản phẩm, giới hạn và công nghệ đã dùng; không tuyên bố tính năng chưa xây dựng.
+- Mọi thay đổi gói, phạm vi hoặc tiêu chí nghiệm thu phải qua quy trình tại `05_kiem_soat_thay_doi_pham_vi.md`.
 
-## 5. Tiêu chí hoàn thành WBS
+## 6. Liên kết tài liệu
 
-- Các công việc chính của dự án được phân chia thành các giai đoạn rõ ràng.
-- Mỗi gói công việc có mã WBS riêng.
-- Mỗi gói công việc có mô tả và đầu ra dự kiến.
-- Các công việc được sắp xếp theo trình tự từ khởi tạo đến bàn giao.
-- Các sản phẩm bàn giao được liên kết với các nhóm công việc tương ứng.
-- Nội dung WBS được đối chiếu với tài liệu phạm vi dự án trước khi thống nhất chính thức.
-
-## 6. Giả định và lưu ý
-
-- Dự án hướng đến xây dựng bản mẫu nền tảng Web tích hợp AI phục vụ mục đích nghiên cứu, minh họa và đánh giá trong khuôn khổ học phần.
-- AI tạo nội dung dự thảo và gợi ý; giáo viên là người xem xét, chỉnh sửa và quyết định sử dụng.
-- Ba nhóm chức năng chính gồm: hỗ trợ soạn kế hoạch bài dạy, hỗ trợ xây dựng nội dung bài giảng và gợi ý hoạt động chuyên môn.
-- Thông tin đầu vào có thể gồm môn học, khối lớp, chủ đề, mục tiêu bài học và thời lượng.
-- Công nghệ và phương án triển khai cụ thể sẽ được xác định trong giai đoạn phân tích, thiết kế và theo phạm vi được nhóm thống nhất.
-- WBS này là bản dự thảo, cần được rà soát và điều chỉnh sau khi tài liệu tuyên bố phạm vi dự án được hoàn thiện và thống nhất.
-
----
-
-**Người phụ trách xây dựng WBS:** Dương Việt Anh – Tech Lead  
-**Trạng thái:** Bản phân rã phục vụ TASK01; cần được rà soát cùng tuyên bố phạm vi và RACI trước khi chốt baseline.
+- Phạm vi và deliverables: [02_tuyen_bo_pham_vi.md](./02_tuyen_bo_pham_vi.md)
+- Phân công RACI: [04_raci_va_kiem_soat_pham_vi.md](./04_raci_va_kiem_soat_pham_vi.md)
+- Kiểm soát thay đổi: [05_kiem_soat_thay_doi_pham_vi.md](./05_kiem_soat_thay_doi_pham_vi.md)
+- Ước lượng nguồn lực: [02_bang_uoc_luong_pert_wbs.md](../03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md)
+- Ánh xạ Task02: [bao_cao_anh_xa_github_projects.md](../02-github-projects/bao_cao_anh_xa_github_projects.md)
