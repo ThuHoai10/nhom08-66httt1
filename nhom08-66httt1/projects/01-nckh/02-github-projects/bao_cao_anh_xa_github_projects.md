@@ -6,7 +6,7 @@
 > **Nhóm trưởng:** Nguyễn Thị Thu Hoài
 > **Repository:** [ThuHoai10/nhom08-66httt1](https://github.com/ThuHoai10/nhom08-66httt1) | **Nhánh:** `nhom08-66httt1`
 > **GitHub Project:** Chưa tạo/chưa xác nhận
-> **Trạng thái báo cáo:** Khung ánh xạ dự kiến từ Task01; chưa phản ánh Project item, người được giao, status, estimate hay ngày lịch thực tế. Không dùng các trường chưa xác minh như kết quả đã hoàn thành.
+> **Trạng thái báo cáo:** Báo cáo Task02 ghi nhận baseline 26 gói WBS và quá trình tạo/lập kế hoạch Issue trước bước đánh dấu Done. Tổng số Issue khi tạo là 28; bảng WBS bên dưới không phải danh sách kiểm kê toàn bộ 28 Issue. Link Project, trường assignee/status/estimate/ngày chưa được xác minh đầy đủ trong báo cáo này.
 
 ---
 
@@ -14,7 +14,7 @@
 
 ### 1.1. Mục tiêu ánh xạ
 
-Chuẩn bị cấu trúc để đưa **26 gói công việc WBS cấp cuối** của Task01 thành các mục công việc trong GitHub Projects (Draft items theo checklist Task02), gắn giai đoạn, người chịu trách nhiệm theo RACI, sản phẩm bàn giao và tiêu chí hoàn thành. Báo cáo này là tài liệu chuẩn bị cho buổi thực hành Task02; việc tạo/configure Project và cập nhật trạng thái thực tế sẽ ghi sau khi nhóm thao tác trên GitHub.
+Tổ chức **26 gói công việc WBS cấp cuối** của Task01 thành các đầu việc để theo dõi trong GitHub Projects, gắn giai đoạn, người chịu trách nhiệm theo RACI, sản phẩm bàn giao và tiêu chí hoàn thành. Nhóm đã tạo **28 Issue** ở bước thực hành Task02; trong đó 26 là số mã WBS cấp cuối theo baseline, còn 2 Issue chưa được phân loại trong bảng ánh xạ này. Báo cáo Task02 giữ mốc trước bước cập nhật Done; trạng thái hiện tại của Issue không ghi ngược vào mốc này.
 
 ### 1.2. Tài liệu baseline nguồn
 
@@ -30,36 +30,38 @@ Chuẩn bị cấu trúc để đưa **26 gói công việc WBS cấp cuối** c
 
 Tiêu đề mục công việc đề xuất theo cú pháp `[WBS x.x.x] <Tên gói công việc>`. `R/A` lấy từ RACI Task01; người được gán cần dùng tài khoản GitHub thật sau khi xác nhận quyền truy cập. Mã/link Project item, trạng thái, estimate và ngày hiện chưa có dữ liệu thực tế.
 
-| WBS | Tiêu đề mục công việc đề xuất | Giai đoạn | R | A | Deliverable | Đầu ra/tiêu chí hoàn thành | Trạng thái GitHub thực tế |
+| WBS | Tiêu đề mục công việc đề xuất | Giai đoạn | R | A | Deliverable | Đầu ra/tiêu chí hoàn thành | ID/status Project cần đối chiếu |
 |---|---|---|---|---|---|---|---|
-| `1.1.1` | `[WBS 1.1.1] Kiểm tra kho lưu trữ nhóm, danh sách thành viên và quy chuẩn Git` | 1.1 Khởi tạo và quản lý phạm vi | Nguyễn Lê Anh Vũ | Nguyễn Thị Thu Hoài | D1 | Thông tin repository, danh sách nhóm và quy ước Git được ghi/kiểm tra; không đưa bí mật vào kho. | Chưa tạo/đối chiếu |
-| `1.1.2` | `[WBS 1.1.2] Chốt bối cảnh, mục tiêu SMART và các bên liên quan` | 1.1 Khởi tạo và quản lý phạm vi | Nguyễn Thị Thu Hoài | Nguyễn Thị Thu Hoài | D1 | Tài liệu tổng quan có bối cảnh, mục tiêu, đối tượng và stakeholder; giả định chưa được xác minh được ghi rõ. | Chưa tạo/đối chiếu |
-| `1.1.3` | `[WBS 1.1.3] Lập tuyên bố phạm vi ba luồng AI và tiêu chí nghiệm thu` | 1.1 Khởi tạo và quản lý phạm vi | Nguyễn Hải Nam | Nguyễn Thị Thu Hoài | D1 | Tuyên bố phạm vi liên kết được mỗi đầu ra với tiêu chí kiểm tra; nội dung ngoài phạm vi không bị ngầm cam kết. | Chưa tạo/đối chiếu |
-| `1.1.4` | `[WBS 1.1.4] Phân rã WBS ba cấp và lập từ điển cho 26 gói công việc` | 1.1 Khởi tạo và quản lý phạm vi | Dương Việt Anh | Dương Việt Anh | D1 | Có 26 gói WBS cấp cuối, mỗi gói có đầu ra kiểm tra được; mã khớp RACI và Task02/Task03. | Chưa tạo/đối chiếu |
-| `1.1.5` | `[WBS 1.1.5] Lập RACI cho 26 gói và quy tắc kiểm soát phạm vi` | 1.1 Khởi tạo và quản lý phạm vi | Nguyễn Cẩm Vân | Nguyễn Thị Thu Hoài | D1 | Ma trận có đủ 26 mã WBS, mỗi dòng có ít nhất một R và đúng một A; phân công được nhóm rà soát. | Chưa tạo/đối chiếu |
-| `1.1.6` | `[WBS 1.1.6] Thiết lập quy trình Change Request và sổ theo dõi thay đổi` | 1.1 Khởi tạo và quản lý phạm vi | Nguyễn Lê Anh Vũ | Nguyễn Thị Thu Hoài | D1 | Có quy trình, biểu mẫu và sổ theo dõi; thay đổi phạm vi chỉ được triển khai sau khi duyệt đúng thẩm quyền. | Chưa tạo/đối chiếu |
-| `1.1.7` | `[WBS 1.1.7] Lập kế hoạch mốc, phân công, rủi ro và backlog dự án` | 1.1 Khởi tạo và quản lý phạm vi | Nguyễn Thị Thu Hoài | Nguyễn Thị Thu Hoài | D3 | Kế hoạch khớp WBS; ngày/ước lượng chưa xác nhận để trống; rủi ro có mô tả, người theo dõi và cách ứng phó. | Chưa tạo/đối chiếu |
-| `1.2.1` | `[WBS 1.2.1] Tổng hợp tài liệu nghiên cứu và giải pháp AI hỗ trợ giáo viên` | 1.2 Nghiên cứu và đặc tả yêu cầu | Nguyễn Hải Nam | Nguyễn Hải Nam | D2 | Có tối thiểu 5 nguồn có thể kiểm tra, mỗi nguồn nêu nội dung liên quan và giới hạn áp dụng. | Chưa tạo/đối chiếu |
-| `1.2.2` | `[WBS 1.2.2] Khảo sát nhu cầu và khó khăn của giáo viên phổ thông` | 1.2 Nghiên cứu và đặc tả yêu cầu | Nguyễn Hải Nam | Nguyễn Hải Nam | D2 | Có công cụ và kết quả khảo sát tối thiểu 3 giáo viên; nếu không khả thi, ghi rõ giới hạn và phương án được GVHD chấp thuận. | Chưa tạo/đối chiếu |
-| `1.2.3` | `[WBS 1.2.3] Đặc tả yêu cầu chức năng và phi chức năng có truy vết` | 1.2 Nghiên cứu và đặc tả yêu cầu | Nguyễn Hải Nam | Nguyễn Hải Nam | D2 | Mỗi yêu cầu có mã và nguồn/truy vết; bao phủ ba luồng, khả năng chỉnh sửa, bảo mật và giới hạn AI. | Chưa tạo/đối chiếu |
-| `1.2.4` | `[WBS 1.2.4] Chốt yêu cầu đầu vào, đầu ra và ranh giới dữ liệu giáo viên` | 1.2 Nghiên cứu và đặc tả yêu cầu | Nguyễn Hải Nam | Nguyễn Hải Nam | D2 | Bảng đầu vào/đầu ra cho ba luồng nhất quán với phạm vi; không yêu cầu dữ liệu cá nhân học sinh. | Chưa tạo/đối chiếu |
-| `1.3.1` | `[WBS 1.3.1] Mô tả luồng giáo viên tạo kế hoạch bài dạy, bài giảng và hoạt động` | 1.3 Phân tích và thiết kế giải pháp | Nguyễn Hải Nam | Dương Việt Anh | D4 | Mỗi luồng có bước nhập ngữ cảnh, tạo gợi ý, xem và chỉnh sửa; có nhánh lỗi/thiếu dữ liệu chính. | Chưa tạo/đối chiếu |
-| `1.3.2` | `[WBS 1.3.2] Thiết kế wireframe responsive cho màn hình nhập và kết quả AI` | 1.3 Phân tích và thiết kế giải pháp | Nguyễn Lê Anh Vũ | Dương Việt Anh | D4 | Wireframe bao phủ luồng chính trên kích thước màn hình mục tiêu; nhãn AI tham khảo và thao tác người dùng rõ ràng. | Chưa tạo/đối chiếu |
-| `1.3.3` | `[WBS 1.3.3] Lập sơ đồ chức năng và mô hình dữ liệu/luồng xử lý` | 1.3 Phân tích và thiết kế giải pháp | Dương Việt Anh | Dương Việt Anh | D4 | Sơ đồ thống nhất với yêu cầu; xác định dữ liệu nào được lưu, dữ liệu nào không lưu và điểm kiểm soát lỗi. | Chưa tạo/đối chiếu |
-| `1.3.4` | `[WBS 1.3.4] Đề xuất và xác nhận kiến trúc Web, tích hợp AI và công nghệ` | 1.3 Phân tích và thiết kế giải pháp | Dương Việt Anh | Dương Việt Anh | D4 | Tài liệu kiến trúc có sơ đồ thành phần, giao tiếp và lý do chọn; công nghệ chưa được nhóm chốt vẫn ghi là đề xuất. | Chưa tạo/đối chiếu |
-| `1.4.1` | `[WBS 1.4.1] Dựng khung ứng dụng theo stack đã được nhóm xác nhận` | 1.4 Xây dựng prototype Web tích hợp AI | Dương Việt Anh | Dương Việt Anh | D5 | Ứng dụng khởi chạy theo hướng dẫn; khóa API/mật khẩu không nằm trong mã nguồn hoặc commit. | Chưa tạo/đối chiếu |
-| `1.4.2` | `[WBS 1.4.2] Xây dựng giao diện nhập ngữ cảnh và hiển thị bản nháp` | 1.4 Xây dựng prototype Web tích hợp AI | Nguyễn Lê Anh Vũ | Dương Việt Anh | D5 | Người dùng nhập được ngữ cảnh hợp lệ, nhận được trạng thái rõ ràng và xem được kết quả; giao diện khớp wireframe đã duyệt. | Chưa tạo/đối chiếu |
-| `1.4.3` | `[WBS 1.4.3] Tạo bản nháp kế hoạch bài dạy từ ngữ cảnh giáo viên` | 1.4 Xây dựng prototype Web tích hợp AI | Nguyễn Lê Anh Vũ | Dương Việt Anh | D5 | Tạo được bản nháp từ ngữ cảnh mẫu; đầu ra hiển thị cảnh báo tham khảo và cho phép giáo viên rà soát. | Chưa tạo/đối chiếu |
-| `1.4.4` | `[WBS 1.4.4] Tạo dàn ý hoặc nội dung bản nháp bài giảng` | 1.4 Xây dựng prototype Web tích hợp AI | Dương Việt Anh | Dương Việt Anh | D5 | Tạo được dàn ý/nội dung từ ngữ cảnh mẫu; giáo viên xem và chỉnh sửa được; không tuyên bố nội dung đã được thẩm định. | Chưa tạo/đối chiếu |
-| `1.4.5` | `[WBS 1.4.5] Tạo gợi ý hoạt động chuyên môn theo chủ đề và mục tiêu` | 1.4 Xây dựng prototype Web tích hợp AI | Dương Việt Anh | Dương Việt Anh | D5 | Tạo được danh sách gợi ý từ ngữ cảnh mẫu; giáo viên có thể xem, chỉnh sửa hoặc bỏ gợi ý. | Chưa tạo/đối chiếu |
-| `1.4.6` | `[WBS 1.4.6] Tích hợp thao tác xem, chỉnh sửa, lưu hoặc loại bỏ bản nháp` | 1.4 Xây dựng prototype Web tích hợp AI | Nguyễn Lê Anh Vũ | Dương Việt Anh | D5 | Cả ba luồng cho phép xem và chỉnh sửa; thao tác lưu/bỏ hoạt động theo phạm vi đã duyệt và không làm mất dữ liệu ngoài dự kiến. | Chưa tạo/đối chiếu |
-| `1.4.7` | `[WBS 1.4.7] Tích hợp dịch vụ AI an toàn và xử lý lỗi/giới hạn API` | 1.4 Xây dựng prototype Web tích hợp AI | Dương Việt Anh | Dương Việt Anh | D5 | Lỗi dịch vụ không làm sập giao diện; thông báo an toàn; khóa API được bảo vệ; dữ liệu gửi đi phù hợp quy tắc đã duyệt. | Chưa tạo/đối chiếu |
-| `1.5.1` | `[WBS 1.5.1] Lập bộ kiểm thử cho ba luồng và các ca lỗi chính` | 1.5 Kiểm thử, đánh giá và bàn giao | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | D6 | Có tối thiểu 10 tình huống bao phủ ba luồng, chỉnh sửa kết quả và ít nhất một số ca lỗi/biên. | Chưa tạo/đối chiếu |
-| `1.5.2` | `[WBS 1.5.2] Thực thi kiểm thử chức năng và lưu kết quả có minh chứng` | 1.5 Kiểm thử, đánh giá và bàn giao | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | D6 | Mỗi tình huống có kết quả thực tế và kết luận; lỗi nghiêm trọng được xử lý hoặc ghi rõ lý do tồn tại. | Chưa tạo/đối chiếu |
-| `1.5.3` | `[WBS 1.5.3] Đánh giá chất lượng, giới hạn AI và tổng hợp cải tiến` | 1.5 Kiểm thử, đánh giá và bàn giao | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | D6 | Có tiêu chí đánh giá và kết quả; không trình bày ý kiến nhóm như khảo sát người dùng; có danh sách giới hạn/cải tiến. | Chưa tạo/đối chiếu |
-| `1.5.4` | `[WBS 1.5.4] Hoàn thiện báo cáo, hướng dẫn, demo và bàn giao` | 1.5 Kiểm thử, đánh giá và bàn giao | Nguyễn Lê Anh Vũ | Nguyễn Thị Thu Hoài | D7 | Tài liệu khớp phiên bản prototype; hướng dẫn có thể làm theo; demo trình bày đúng chức năng có thật; có danh sách bàn giao. | Chưa tạo/đối chiếu |
+| `1.1.1` | `[WBS 1.1.1] Kiểm tra kho lưu trữ nhóm, danh sách thành viên và quy chuẩn Git` | 1.1 Khởi tạo và quản lý phạm vi | Nguyễn Lê Anh Vũ | Nguyễn Thị Thu Hoài | D1 | Thông tin repository, danh sách nhóm và quy ước Git được ghi/kiểm tra; không đưa bí mật vào kho. | Chưa ghi ID/status Project trong báo cáo |
+| `1.1.2` | `[WBS 1.1.2] Chốt bối cảnh, mục tiêu SMART và các bên liên quan` | 1.1 Khởi tạo và quản lý phạm vi | Nguyễn Thị Thu Hoài | Nguyễn Thị Thu Hoài | D1 | Tài liệu tổng quan có bối cảnh, mục tiêu, đối tượng và stakeholder; giả định chưa được xác minh được ghi rõ. | Chưa ghi ID/status Project trong báo cáo |
+| `1.1.3` | `[WBS 1.1.3] Lập tuyên bố phạm vi ba luồng AI và tiêu chí nghiệm thu` | 1.1 Khởi tạo và quản lý phạm vi | Nguyễn Hải Nam | Nguyễn Thị Thu Hoài | D1 | Tuyên bố phạm vi liên kết được mỗi đầu ra với tiêu chí kiểm tra; nội dung ngoài phạm vi không bị ngầm cam kết. | Chưa ghi ID/status Project trong báo cáo |
+| `1.1.4` | `[WBS 1.1.4] Phân rã WBS ba cấp và lập từ điển cho 26 gói công việc` | 1.1 Khởi tạo và quản lý phạm vi | Dương Việt Anh | Dương Việt Anh | D1 | Có 26 gói WBS cấp cuối, mỗi gói có đầu ra kiểm tra được; mã khớp RACI và Task02/Task03. | Chưa ghi ID/status Project trong báo cáo |
+| `1.1.5` | `[WBS 1.1.5] Lập RACI cho 26 gói và quy tắc kiểm soát phạm vi` | 1.1 Khởi tạo và quản lý phạm vi | Nguyễn Cẩm Vân | Nguyễn Thị Thu Hoài | D1 | Ma trận có đủ 26 mã WBS, mỗi dòng có ít nhất một R và đúng một A; phân công được nhóm rà soát. | Chưa ghi ID/status Project trong báo cáo |
+| `1.1.6` | `[WBS 1.1.6] Thiết lập quy trình Change Request và sổ theo dõi thay đổi` | 1.1 Khởi tạo và quản lý phạm vi | Nguyễn Lê Anh Vũ | Nguyễn Thị Thu Hoài | D1 | Có quy trình, biểu mẫu và sổ theo dõi; thay đổi phạm vi chỉ được triển khai sau khi duyệt đúng thẩm quyền. | Chưa ghi ID/status Project trong báo cáo |
+| `1.1.7` | `[WBS 1.1.7] Lập kế hoạch mốc, phân công, rủi ro và backlog dự án` | 1.1 Khởi tạo và quản lý phạm vi | Nguyễn Thị Thu Hoài | Nguyễn Thị Thu Hoài | D3 | Kế hoạch khớp WBS; ngày/ước lượng chưa xác nhận để trống; rủi ro có mô tả, người theo dõi và cách ứng phó. | Chưa ghi ID/status Project trong báo cáo |
+| `1.2.1` | `[WBS 1.2.1] Tổng hợp tài liệu nghiên cứu và giải pháp AI hỗ trợ giáo viên` | 1.2 Nghiên cứu và đặc tả yêu cầu | Nguyễn Hải Nam | Nguyễn Hải Nam | D2 | Có tối thiểu 5 nguồn có thể kiểm tra, mỗi nguồn nêu nội dung liên quan và giới hạn áp dụng. | Chưa ghi ID/status Project trong báo cáo |
+| `1.2.2` | `[WBS 1.2.2] Khảo sát nhu cầu và khó khăn của giáo viên phổ thông` | 1.2 Nghiên cứu và đặc tả yêu cầu | Nguyễn Hải Nam | Nguyễn Hải Nam | D2 | Có công cụ và kết quả khảo sát tối thiểu 3 giáo viên; nếu không khả thi, ghi rõ giới hạn và phương án được GVHD chấp thuận. | Chưa ghi ID/status Project trong báo cáo |
+| `1.2.3` | `[WBS 1.2.3] Đặc tả yêu cầu chức năng và phi chức năng có truy vết` | 1.2 Nghiên cứu và đặc tả yêu cầu | Nguyễn Hải Nam | Nguyễn Hải Nam | D2 | Mỗi yêu cầu có mã và nguồn/truy vết; bao phủ ba luồng, khả năng chỉnh sửa, bảo mật và giới hạn AI. | Chưa ghi ID/status Project trong báo cáo |
+| `1.2.4` | `[WBS 1.2.4] Chốt yêu cầu đầu vào, đầu ra và ranh giới dữ liệu giáo viên` | 1.2 Nghiên cứu và đặc tả yêu cầu | Nguyễn Hải Nam | Nguyễn Hải Nam | D2 | Bảng đầu vào/đầu ra cho ba luồng nhất quán với phạm vi; không yêu cầu dữ liệu cá nhân học sinh. | Chưa ghi ID/status Project trong báo cáo |
+| `1.3.1` | `[WBS 1.3.1] Mô tả luồng giáo viên tạo kế hoạch bài dạy, bài giảng và hoạt động` | 1.3 Phân tích và thiết kế giải pháp | Nguyễn Hải Nam | Dương Việt Anh | D4 | Mỗi luồng có bước nhập ngữ cảnh, tạo gợi ý, xem và chỉnh sửa; có nhánh lỗi/thiếu dữ liệu chính. | Chưa ghi ID/status Project trong báo cáo |
+| `1.3.2` | `[WBS 1.3.2] Thiết kế wireframe responsive cho màn hình nhập và kết quả AI` | 1.3 Phân tích và thiết kế giải pháp | Nguyễn Lê Anh Vũ | Dương Việt Anh | D4 | Wireframe bao phủ luồng chính trên kích thước màn hình mục tiêu; nhãn AI tham khảo và thao tác người dùng rõ ràng. | Chưa ghi ID/status Project trong báo cáo |
+| `1.3.3` | `[WBS 1.3.3] Lập sơ đồ chức năng và mô hình dữ liệu/luồng xử lý` | 1.3 Phân tích và thiết kế giải pháp | Dương Việt Anh | Dương Việt Anh | D4 | Sơ đồ thống nhất với yêu cầu; xác định dữ liệu nào được lưu, dữ liệu nào không lưu và điểm kiểm soát lỗi. | Chưa ghi ID/status Project trong báo cáo |
+| `1.3.4` | `[WBS 1.3.4] Đề xuất và xác nhận kiến trúc Web, tích hợp AI và công nghệ` | 1.3 Phân tích và thiết kế giải pháp | Dương Việt Anh | Dương Việt Anh | D4 | Tài liệu kiến trúc có sơ đồ thành phần, giao tiếp và lý do chọn; công nghệ chưa được nhóm chốt vẫn ghi là đề xuất. | Chưa ghi ID/status Project trong báo cáo |
+| `1.4.1` | `[WBS 1.4.1] Dựng khung ứng dụng theo stack đã được nhóm xác nhận` | 1.4 Xây dựng prototype Web tích hợp AI | Dương Việt Anh | Dương Việt Anh | D5 | Ứng dụng khởi chạy theo hướng dẫn; khóa API/mật khẩu không nằm trong mã nguồn hoặc commit. | Chưa ghi ID/status Project trong báo cáo |
+| `1.4.2` | `[WBS 1.4.2] Xây dựng giao diện nhập ngữ cảnh và hiển thị bản nháp` | 1.4 Xây dựng prototype Web tích hợp AI | Nguyễn Lê Anh Vũ | Dương Việt Anh | D5 | Người dùng nhập được ngữ cảnh hợp lệ, nhận được trạng thái rõ ràng và xem được kết quả; giao diện khớp wireframe đã duyệt. | Chưa ghi ID/status Project trong báo cáo |
+| `1.4.3` | `[WBS 1.4.3] Tạo bản nháp kế hoạch bài dạy từ ngữ cảnh giáo viên` | 1.4 Xây dựng prototype Web tích hợp AI | Nguyễn Lê Anh Vũ | Dương Việt Anh | D5 | Tạo được bản nháp từ ngữ cảnh mẫu; đầu ra hiển thị cảnh báo tham khảo và cho phép giáo viên rà soát. | Chưa ghi ID/status Project trong báo cáo |
+| `1.4.4` | `[WBS 1.4.4] Tạo dàn ý hoặc nội dung bản nháp bài giảng` | 1.4 Xây dựng prototype Web tích hợp AI | Dương Việt Anh | Dương Việt Anh | D5 | Tạo được dàn ý/nội dung từ ngữ cảnh mẫu; giáo viên xem và chỉnh sửa được; không tuyên bố nội dung đã được thẩm định. | Chưa ghi ID/status Project trong báo cáo |
+| `1.4.5` | `[WBS 1.4.5] Tạo gợi ý hoạt động chuyên môn theo chủ đề và mục tiêu` | 1.4 Xây dựng prototype Web tích hợp AI | Dương Việt Anh | Dương Việt Anh | D5 | Tạo được danh sách gợi ý từ ngữ cảnh mẫu; giáo viên có thể xem, chỉnh sửa hoặc bỏ gợi ý. | Chưa ghi ID/status Project trong báo cáo |
+| `1.4.6` | `[WBS 1.4.6] Tích hợp thao tác xem, chỉnh sửa, lưu hoặc loại bỏ bản nháp` | 1.4 Xây dựng prototype Web tích hợp AI | Nguyễn Lê Anh Vũ | Dương Việt Anh | D5 | Cả ba luồng cho phép xem và chỉnh sửa; thao tác lưu/bỏ hoạt động theo phạm vi đã duyệt và không làm mất dữ liệu ngoài dự kiến. | Chưa ghi ID/status Project trong báo cáo |
+| `1.4.7` | `[WBS 1.4.7] Tích hợp dịch vụ AI an toàn và xử lý lỗi/giới hạn API` | 1.4 Xây dựng prototype Web tích hợp AI | Dương Việt Anh | Dương Việt Anh | D5 | Lỗi dịch vụ không làm sập giao diện; thông báo an toàn; khóa API được bảo vệ; dữ liệu gửi đi phù hợp quy tắc đã duyệt. | Chưa ghi ID/status Project trong báo cáo |
+| `1.5.1` | `[WBS 1.5.1] Lập bộ kiểm thử cho ba luồng và các ca lỗi chính` | 1.5 Kiểm thử, đánh giá và bàn giao | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | D6 | Có tối thiểu 10 tình huống bao phủ ba luồng, chỉnh sửa kết quả và ít nhất một số ca lỗi/biên. | Chưa ghi ID/status Project trong báo cáo |
+| `1.5.2` | `[WBS 1.5.2] Thực thi kiểm thử chức năng và lưu kết quả có minh chứng` | 1.5 Kiểm thử, đánh giá và bàn giao | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | D6 | Mỗi tình huống có kết quả thực tế và kết luận; lỗi nghiêm trọng được xử lý hoặc ghi rõ lý do tồn tại. | Chưa ghi ID/status Project trong báo cáo |
+| `1.5.3` | `[WBS 1.5.3] Đánh giá chất lượng, giới hạn AI và tổng hợp cải tiến` | 1.5 Kiểm thử, đánh giá và bàn giao | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | D6 | Có tiêu chí đánh giá và kết quả; không trình bày ý kiến nhóm như khảo sát người dùng; có danh sách giới hạn/cải tiến. | Chưa ghi ID/status Project trong báo cáo |
+| `1.5.4` | `[WBS 1.5.4] Hoàn thiện báo cáo, hướng dẫn, demo và bàn giao` | 1.5 Kiểm thử, đánh giá và bàn giao | Nguyễn Lê Anh Vũ | Nguyễn Thị Thu Hoài | D7 | Tài liệu khớp phiên bản prototype; hướng dẫn có thể làm theo; demo trình bày đúng chức năng có thật; có danh sách bàn giao. | Chưa ghi ID/status Project trong báo cáo |
 
-**Tổng:** 26 mục công việc WBS cấp cuối: `1.1` (7), `1.2` (4), `1.3` (4), `1.4` (7), `1.5` (4).
+**Tổng baseline Task01:** 26 gói công việc WBS cấp cuối: `1.1` (7), `1.2` (4), `1.3` (4), `1.4` (7), `1.5` (4). Đây là số gói công việc cần ánh xạ, không phải xác nhận tổng số Issue đã tạo trong repository.
+
+**Phân biệt phạm vi và số Issue:** Bảng trên liệt kê đủ 26 mã WBS theo Task01, còn tổng số Issue được tạo ở Task02 là 28. Hai Issue chênh lệch chưa được gán mã WBS trong báo cáo này; cần rà lại tiêu đề và mục đích của chúng để hoàn thiện mapping. Báo cáo chỉ phản ánh giai đoạn Task02 trước khi nhóm đánh dấu Done.
 
 ## 3. Checklist 02 – Cấu hình GitHub Projects đề xuất
 
@@ -137,12 +139,14 @@ Phân công dưới đây xác định người rà soát nội dung mục công
 | In progress | Chưa thống kê | Chưa thống kê | Chờ Project |
 | In review | Chưa thống kê | Chưa thống kê | Chờ Project |
 | Done | Chưa thống kê | Chưa thống kê | Chờ Project |
-| **Tổng** | **Chưa thống kê / 26** |  |  |
+| **Tổng Project items** | **Chưa đối chiếu** | **26 mã WBS trong baseline** | Cần kiểm tra trực tiếp trên Project |
+
+Tại mốc Task02, nhóm ghi nhận đã tạo **28 Issue** trước khi cập nhật Done; danh sách 26 mã WBS ở trên là phạm vi theo baseline, còn 2 Issue chưa được phân loại trong bảng.
 
 ### 4.2. Minh chứng cần bổ sung sau thực hành
 
 1. Link GitHub Project chính thức.
-2. Table view thể hiện 26 `WBS ID` và tiêu đề mục công việc.
+2. Table view đối chiếu các `WBS ID` trong baseline với tiêu đề mục công việc; 26 là số gói WBS, còn tổng Issue được báo cáo riêng sau khi kiểm kê.
 3. Board view và các Status thực tế.
 4. Một mục mẫu có Description, `WBS ID`, người được giao (nếu dùng), Phase và status.
 5. Team view thể hiện phân bổ thành viên.
@@ -163,7 +167,7 @@ Phân công dưới đây xác định người rà soát nội dung mục công
 
 ## 6. Kết luận và liên kết
 
-Báo cáo này là baseline dự kiến để đưa 26 gói WBS Task01 thành mục công việc trong GitHub Project ở Task02. Checklist không bắt buộc Issue chính thức, nên nhóm có thể dùng Draft items. Đây là **bản dự thảo mapping**, không phải biên bản đã tạo Project hay mục công việc. Sau buổi thực hành, cập nhật link Project, item, người được giao, status, ngày, estimate và minh chứng theo dữ liệu thật.
+Báo cáo này dùng 26 gói WBS Task01 làm baseline để tổ chức các nhiệm vụ trong GitHub Project ở Task02. Nhóm đã tạo 28 Issue; 26 mã WBS được liệt kê trong bảng, còn 2 Issue chưa được phân loại tại đây. Mốc báo cáo là giai đoạn Task02 trước khi nhóm cập nhật Done; trạng thái Project chi tiết và mapping của hai Issue còn lại cần được xác minh để hoàn thiện báo cáo.
 
 - **Repository nhóm:** https://github.com/ThuHoai10/nhom08-66httt1
 - **Nhánh nhóm:** `nhom08-66httt1`
