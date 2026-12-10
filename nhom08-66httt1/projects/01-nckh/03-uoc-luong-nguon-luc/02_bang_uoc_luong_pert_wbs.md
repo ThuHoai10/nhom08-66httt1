@@ -1,102 +1,151 @@
 # 02. Bảng ước lượng PERT theo WBS cấp 3
 
-> **Người phụ trách:** Nguyễn Hải Nam (BA) – khung mẫu; từng người có tên ở cột R phải tự ước lượng phần việc mình đảm nhận. Các giá trị để trống là chủ ý, chưa phải số liệu đã được thành viên xác nhận.
+- **Người phụ trách tệp:** Nguyễn Hải Nam (BA)
+- **Căn cứ WBS:** `01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md` (26 gói cấp cuối); **R/A:** `04_raci_va_kiem_soat_pham_vi.md`; **Issue:** GitHub Issues #1–#28
+- **Phiên bản:** v0.2 – 10/12/2026
+
+> **Trạng thái số liệu:** Các gói có R là Nguyễn Hải Nam do Nam tự ước lượng (cột "Người ước lượng"). Các gói còn lại là **đề xuất của BA** dựa trên khối lượng đầu ra trong từ điển WBS, và **chờ người R xác nhận hoặc sửa**. Theo hướng dẫn, mỗi người R chịu trách nhiệm số liệu gói của mình. Khi sửa O/M/P, cập nhật lại E, sigma và các dòng tổng ở Mục 3.
 
 ## 1. Hướng dẫn điền
 
 - Ước lượng **person-hours** cho toàn bộ effort thực tế của gói, gồm người thực hiện và phần phối hợp/review; không đếm trùng giờ giữa các thành viên.
 - Điền ba điểm: `O` (thuận lợi), `M` (khả dĩ nhất), `P` (có trở ngại), bảo đảm `O ≤ M ≤ P`.
 - Tính `E = (O + 4 × M + P) / 6`; `sigma = (P − O) / 6`. Ghi rõ Basis of Estimates: khối lượng, số đầu ra, giả định, dữ liệu/bài tập làm căn cứ.
-- Nếu có nhiều người `R`, mỗi người thống nhất phần giờ của mình rồi cộng thành effort gói; ghi tên người tổng hợp.
-- Ghép từng mã WBS cấp 3 với đúng một GitHub Issue Task02. Không tự tạo Issue ID, Estimate hoặc ngày lịch khi chưa đối chiếu Project thật.
+- Gói đã hoàn thành (`1.1.1`, `1.1.2`) và gói đã có đầu ra được ghi **PERT hồi cứu**: ước lượng lại dựa trên đầu ra thực tế, vì nhóm không có nhật ký giờ (time log).
+- Mỗi mã WBS cấp 3 ghép với đúng một GitHub Issue (đã đối chiếu tiêu đề `[WBS x.x.x]` ngày 10/12/2026).
 
 ## 2. Bảng PERT cho toàn bộ WBS cấp 3
 
-| WBS | Công việc | Thành viên R theo RACI | O (giờ) | M (giờ) | P (giờ) | E (giờ) | sigma | Basis of Estimates / rủi ro / người ước lượng | GitHub Issue ID/title |
-|---|---|---|---:|---:|---:|---:|---:|---|---|
-| `1.1.1` | Xác định mục tiêu và các bên liên quan | Nguyễn Hải Nam |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.1.2` | Lập kế hoạch và phân công công việc | Nguyễn Thị Thu Hoài |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.1.3` | Theo dõi tiến độ và quản lý dự án | Nguyễn Thị Thu Hoài |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.2.1` | Tìm hiểu tài liệu và giải pháp hiện có | Nguyễn Hải Nam |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.2.2` | Khảo sát nhu cầu giáo viên | Nguyễn Hải Nam |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.2.3` | Phân tích yêu cầu | Nguyễn Hải Nam |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.2.4` | Xác định phạm vi và yêu cầu sản phẩm | Nguyễn Hải Nam |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.3.1` | Phân tích quy trình sử dụng | Nguyễn Hải Nam |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.3.2` | Xây dựng sơ đồ chức năng | Nguyễn Hải Nam |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.3.3` | Thiết kế giao diện | Nguyễn Lê Anh Vũ |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.3.4` | Thiết kế kiến trúc hệ thống | Dương Việt Anh |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.4.1` | Xây dựng giao diện Web | Nguyễn Lê Anh Vũ |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.4.2` | Xử lý phía máy chủ | Dương Việt Anh, Nguyễn Lê Anh Vũ |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.4.3` | AI hỗ trợ soạn kế hoạch bài dạy | Nguyễn Lê Anh Vũ |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.4.4` | AI hỗ trợ xây dựng bài giảng | Nguyễn Lê Anh Vũ |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.4.5` | AI gợi ý hoạt động chuyên môn | Nguyễn Lê Anh Vũ |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.4.6` | Hoàn thiện bản mẫu Web | Dương Việt Anh, Nguyễn Lê Anh Vũ |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.5.1` | Xây dựng bộ kiểm thử | Nguyễn Cẩm Vân |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.5.2` | Kiểm thử chức năng | Nguyễn Cẩm Vân, Nguyễn Lê Anh Vũ |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.5.3` | Đánh giá kết quả AI | Nguyễn Cẩm Vân, Nguyễn Lê Anh Vũ |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.5.4` | Ghi nhận lỗi và cải tiến | Dương Việt Anh, Nguyễn Lê Anh Vũ |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.6.1` | Hoàn thiện tài liệu dự án | Nguyễn Hải Nam, Nguyễn Lê Anh Vũ |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.6.2` | Tổng hợp kết quả đánh giá | Nguyễn Cẩm Vân, Nguyễn Lê Anh Vũ |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.6.3` | Chuẩn bị báo cáo và hướng dẫn | Nguyễn Lê Anh Vũ |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.6.4` | Chuẩn bị demo | Dương Việt Anh, Nguyễn Lê Anh Vũ |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
-| `1.6.5` | Bàn giao dự án | Nguyễn Thị Thu Hoài, Nguyễn Lê Anh Vũ |  |  |  |  |  | [Người phụ trách ghi căn cứ và tên người ước lượng] | [Đối chiếu Task02] |
+| WBS | Công việc | R (RACI) | A | O (giờ) | M (giờ) | P (giờ) | E (giờ) | sigma | Basis of Estimates / rủi ro | Người ước lượng | GitHub Issue |
+|---|---|---|---|---:|---:|---:|---:|---:|---|---|---|
+| `1.1.1` | Kiểm tra kho lưu trữ nhóm, danh sách thành viên và quy chuẩn Git | Nguyễn Lê Anh Vũ | Nguyễn Thị Thu Hoài | 2 | 3 | 5 | 3,2 | 0,5 | Hồi cứu: đã Done. Fork/nhánh, `danhsachnhom.md`, quy ước commit. Rủi ro thấp. | Đề xuất – chờ Anh Vũ xác nhận | [#1](https://github.com/ThuHoai10/nhom08-66httt1/issues/1) |
+| `1.1.2` | Chốt bối cảnh, mục tiêu SMART và các bên liên quan | Nguyễn Thị Thu Hoài | Nguyễn Thị Thu Hoài | 6 | 8 | 12 | 8,3 | 1,0 | Hồi cứu: đã Done. Tệp `01_tong_quan_va_muc_tieu.md` (7 mục, bảng SMART 3 mục tiêu, 6 stakeholder) + 2 lần chỉnh sửa. | Đề xuất – chờ Hoài xác nhận | [#2](https://github.com/ThuHoai10/nhom08-66httt1/issues/2) |
+| `1.1.3` | Lập tuyên bố phạm vi ba luồng AI và tiêu chí nghiệm thu | Nguyễn Hải Nam | Nguyễn Thị Thu Hoài | 6 | 9 | 13 | 9,2 | 1,2 | Hồi cứu: `02_tuyen_bo_pham_vi.md` gồm 7 deliverable có tiêu chí, In/Out-Scope, giả định, ràng buộc, bảng truy vết; tính cả phần PM rà soát và chỉnh sửa. | Nguyễn Hải Nam ước lượng | [#6](https://github.com/ThuHoai10/nhom08-66httt1/issues/6) |
+| `1.1.4` | Phân rã WBS ba cấp và lập từ điển cho 26 gói công việc | Dương Việt Anh | Dương Việt Anh | 8 | 12 | 18 | 12,3 | 1,7 | 26 gói, mỗi gói có mô tả/đầu ra/deliverable; đã phải phân rã lại 1 lần (rủi ro làm lại). | Đề xuất – chờ Việt Anh xác nhận | [#5](https://github.com/ThuHoai10/nhom08-66httt1/issues/5) |
+| `1.1.5` | Lập RACI cho 26 gói và quy tắc kiểm soát phạm vi | Nguyễn Cẩm Vân | Nguyễn Thị Thu Hoài | 5 | 8 | 12 | 8,2 | 1,2 | Ma trận 26 dòng × 5 người + bảng RACI cho quy trình CR; cần đồng bộ khi WBS đổi. | Đề xuất – chờ Cẩm Vân xác nhận | [#3](https://github.com/ThuHoai10/nhom08-66httt1/issues/3) |
+| `1.1.6` | Thiết lập quy trình Change Request và sổ theo dõi thay đổi | Nguyễn Lê Anh Vũ | Nguyễn Thị Thu Hoài | 5 | 8 | 12 | 8,2 | 1,2 | Quy trình 8 bước, biểu mẫu CR, sổ theo dõi. | Đề xuất – chờ Anh Vũ xác nhận | [#7](https://github.com/ThuHoai10/nhom08-66httt1/issues/7) |
+| `1.1.7` | Lập kế hoạch mốc, phân công, rủi ro và backlog dự án | Nguyễn Thị Thu Hoài | Nguyễn Thị Thu Hoài | 18 | 24 | 34 | 24,7 | 2,7 | Gồm việc ẩn **họp định kỳ**: khoảng 8 buổi × 0,5 giờ × 5 người = 20 giờ; cộng backlog 26 Issue, sổ rủi ro, cập nhật Project. | Đề xuất – chờ Hoài xác nhận | [#8](https://github.com/ThuHoai10/nhom08-66httt1/issues/8) |
+| `1.2.1` | Tổng hợp tài liệu nghiên cứu và giải pháp AI hỗ trợ giáo viên | Nguyễn Hải Nam | Nguyễn Hải Nam | 6 | 9 | 14 | 9,3 | 1,3 | Hồi cứu: `04_tong_hop_tai_lieu_nghien_cuu.md` – 9 nguồn (3 nhóm), mỗi nguồn có nội dung và giới hạn; khoảng 1 giờ/nguồn gồm tìm, đọc, ghi chú. | Nguyễn Hải Nam ước lượng | [#9](https://github.com/ThuHoai10/nhom08-66httt1/issues/9) |
+| `1.2.2` | Khảo sát nhu cầu và khó khăn của giáo viên phổ thông | Nguyễn Hải Nam | Nguyễn Hải Nam | 8 | 12 | 20 | 12,7 | 2,0 | Công cụ (19 câu hỏi, kịch bản phỏng vấn) đã có: khoảng 4 giờ. Còn lại: liên hệ, thu thập 3–5 giáo viên × khoảng 1 giờ, tổng hợp và ẩn danh. **P cao** vì rủi ro không tiếp cận được giáo viên. | Nguyễn Hải Nam ước lượng | [#10](https://github.com/ThuHoai10/nhom08-66httt1/issues/10) |
+| `1.2.3` | Đặc tả yêu cầu chức năng và phi chức năng có truy vết | Nguyễn Hải Nam | Nguyễn Hải Nam | 8 | 12 | 18 | 12,3 | 1,7 | Hồi cứu: `01_dac_ta_yeu_cau.md` – 42 yêu cầu có mã, nguồn, ưu tiên, tiêu chí kiểm tra; cộng 1 buổi nhóm rà soát ưu tiên (C: 4 người). | Nguyễn Hải Nam ước lượng | [#11](https://github.com/ThuHoai10/nhom08-66httt1/issues/11) |
+| `1.2.4` | Chốt yêu cầu đầu vào, đầu ra và ranh giới dữ liệu giáo viên | Nguyễn Hải Nam | Nguyễn Hải Nam | 4 | 6 | 10 | 6,3 | 1,0 | Hồi cứu: `02_dau_vao_dau_ra_va_ranh_gioi_du_lieu.md` – 12 trường đầu vào, 3 cấu trúc đầu ra, 7 thao tác, bảng ranh giới dữ liệu. | Nguyễn Hải Nam ước lượng | [#12](https://github.com/ThuHoai10/nhom08-66httt1/issues/12) |
+| `1.3.1` | Mô tả luồng giáo viên tạo kế hoạch bài dạy, bài giảng và hoạt động | Nguyễn Hải Nam | Dương Việt Anh | 5 | 7 | 11 | 7,3 | 1,0 | Hồi cứu: `03_luong_giao_vien_ba_luong.md` – 4 sơ đồ Mermaid, 6 nhánh lỗi; cộng thời gian Tech Lead (A) duyệt. | Nguyễn Hải Nam ước lượng | [#13](https://github.com/ThuHoai10/nhom08-66httt1/issues/13) |
+| `1.3.2` | Thiết kế wireframe responsive cho màn hình nhập và kết quả AI | Nguyễn Lê Anh Vũ | Dương Việt Anh | 8 | 12 | 18 | 12,3 | 1,7 | Khoảng 6–8 màn hình/trạng thái (form 3 luồng, chờ, lỗi, kết quả, danh sách bản nháp). | Đề xuất – chờ Anh Vũ xác nhận | [#14](https://github.com/ThuHoai10/nhom08-66httt1/issues/14) |
+| `1.3.3` | Lập sơ đồ chức năng và mô hình dữ liệu/luồng xử lý | Dương Việt Anh | Dương Việt Anh | 6 | 10 | 15 | 10,2 | 1,5 | Sơ đồ chức năng, ERD khoảng 3 bảng (người dùng, bản nháp, ngữ cảnh), luồng xử lý gọi AI. | Đề xuất – chờ Việt Anh xác nhận | [#15](https://github.com/ThuHoai10/nhom08-66httt1/issues/15) |
+| `1.3.4` | Đề xuất và xác nhận kiến trúc Web, tích hợp AI và công nghệ | Dương Việt Anh | Dương Việt Anh | 6 | 10 | 16 | 10,3 | 1,7 | So sánh phương án, chọn nhà cung cấp AI, thử API; rủi ro phải đổi công nghệ. | Đề xuất – chờ Việt Anh xác nhận | [#16](https://github.com/ThuHoai10/nhom08-66httt1/issues/16) |
+| `1.4.1` | Dựng khung ứng dụng theo stack đã được nhóm xác nhận | Dương Việt Anh | Dương Việt Anh | 8 | 12 | 20 | 12,7 | 2,0 | Khởi tạo frontend + backend + CSDL, cấu hình `.env`, README chạy local; rủi ro môi trường khác nhau giữa các máy. | Đề xuất – chờ Việt Anh xác nhận | [#17](https://github.com/ThuHoai10/nhom08-66httt1/issues/17) |
+| `1.4.2` | Xây dựng giao diện nhập ngữ cảnh và hiển thị bản nháp | Nguyễn Lê Anh Vũ | Dương Việt Anh | 14 | 20 | 32 | 21,0 | 3,0 | 3 form theo luồng, kiểm tra dữ liệu, trạng thái chờ/lỗi, vùng soạn thảo; **gói lớn nhất phần giao diện**. | Đề xuất – chờ Anh Vũ xác nhận | [#18](https://github.com/ThuHoai10/nhom08-66httt1/issues/18) |
+| `1.4.3` | Tạo bản nháp kế hoạch bài dạy từ ngữ cảnh giáo viên | Nguyễn Lê Anh Vũ | Dương Việt Anh | 10 | 15 | 24 | 15,7 | 2,3 | Prompt mẫu + API + kiểm tra đủ phần (FR-KHBD); luồng đầu tiên nên tốn nhiều hơn 2 luồng sau. | Đề xuất – chờ Anh Vũ xác nhận | [#19](https://github.com/ThuHoai10/nhom08-66httt1/issues/19) |
+| `1.4.4` | Tạo dàn ý hoặc nội dung bản nháp bài giảng | Dương Việt Anh | Dương Việt Anh | 8 | 12 | 20 | 12,7 | 2,0 | Tái sử dụng khung luồng 1; thêm lựa chọn mức chi tiết. | Đề xuất – chờ Việt Anh xác nhận | [#20](https://github.com/ThuHoai10/nhom08-66httt1/issues/20) |
+| `1.4.5` | Tạo gợi ý hoạt động chuyên môn theo chủ đề và mục tiêu | Dương Việt Anh | Dương Việt Anh | 8 | 12 | 20 | 12,7 | 2,0 | Tái sử dụng khung luồng 1; thêm số gợi ý và cấu trúc 6 thành phần. | Đề xuất – chờ Việt Anh xác nhận | [#21](https://github.com/ThuHoai10/nhom08-66httt1/issues/21) |
+| `1.4.6` | Tích hợp thao tác xem, chỉnh sửa, lưu hoặc loại bỏ bản nháp | Nguyễn Lê Anh Vũ | Dương Việt Anh | 12 | 18 | 28 | 18,7 | 2,7 | CRUD bản nháp, đăng nhập demo, phân quyền theo tài khoản (NFR-SEC-05), xác nhận rời trang. | Đề xuất – chờ Anh Vũ xác nhận | [#22](https://github.com/ThuHoai10/nhom08-66httt1/issues/22) |
+| `1.4.7` | Tích hợp dịch vụ AI an toàn và xử lý lỗi/giới hạn API | Dương Việt Anh | Dương Việt Anh | 10 | 16 | 26 | 16,7 | 2,7 | Xử lý timeout/hạn mức/khóa sai, giới hạn lượt gọi, bảo vệ khóa API; gồm việc ẩn **tích hợp hệ thống**. | Đề xuất – chờ Việt Anh xác nhận | [#23](https://github.com/ThuHoai10/nhom08-66httt1/issues/23) |
+| `1.5.1` | Lập bộ kiểm thử cho ba luồng và các ca lỗi chính | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | 6 | 9 | 14 | 9,3 | 1,3 | Tối thiểu 10 ca (3 luồng × thành công + E1–E4), lấy tiêu chí kiểm tra từ đặc tả. | Đề xuất – chờ Cẩm Vân xác nhận | [#24](https://github.com/ThuHoai10/nhom08-66httt1/issues/24) |
+| `1.5.2` | Thực thi kiểm thử chức năng và lưu kết quả có minh chứng | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | 8 | 12 | 20 | 12,7 | 2,0 | Chạy ≥10 ca + 1–2 vòng hồi quy sau sửa lỗi; chụp minh chứng. | Đề xuất – chờ Cẩm Vân xác nhận | [#26](https://github.com/ThuHoai10/nhom08-66httt1/issues/26) |
+| `1.5.3` | Đánh giá chất lượng, giới hạn AI và tổng hợp cải tiến | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | 6 | 10 | 16 | 10,3 | 1,7 | Chấm đầu ra AI theo tiêu chí, có thể xin phản hồi giáo viên đã khảo sát. | Đề xuất – chờ Cẩm Vân xác nhận | [#27](https://github.com/ThuHoai10/nhom08-66httt1/issues/27) |
+| `1.5.4` | Hoàn thiện báo cáo, hướng dẫn, demo và bàn giao | Nguyễn Lê Anh Vũ | Nguyễn Thị Thu Hoài | 16 | 22 | 34 | 23,0 | 3,0 | Báo cáo PDF, slide, hướng dẫn chạy, 1–2 lần diễn tập demo (việc ẩn); nhiều người tham gia. | Đề xuất – chờ Anh Vũ xác nhận | [#28](https://github.com/ThuHoai10/nhom08-66httt1/issues/28) |
 
 ## 3. Tổng hợp Bottom-Up
 
-| Hạng mục WBS cấp 2 | Tổng E từ các gói con (giờ) | Ghi chú/Issue Milestone |
-|---|---:|---|
-| `1.1` – Khởi tạo và quản lý dự án |  | [Cộng E các gói cấp 3] |
-| `1.2` – Nghiên cứu và xác định yêu cầu |  | [Cộng E các gói cấp 3] |
-| `1.3` – Phân tích và thiết kế hệ thống |  | [Cộng E các gói cấp 3] |
-| `1.4` – Xây dựng nền tảng Web tích hợp AI |  | [Cộng E các gói cấp 3] |
-| `1.5` – Kiểm thử và đánh giá |  | [Cộng E các gói cấp 3] |
-| `1.6` – Hoàn thiện và bàn giao dự án |  | [Cộng E các gói cấp 3] |
+Độ lệch chuẩn của một nhóm gói tính theo `sigma_nhóm = √(Σ sigma²)` (giả định các gói độc lập).
 
-| **Tổng E dự án** |  | [Cộng các hạng mục cấp 2] |
-| **Dự phòng rủi ro (10%–20% E)** |  | [Ghi tỷ lệ được nhóm thống nhất và phép tính] |
-| **Tổng effort gồm dự phòng** |  | [Tổng E + contingency reserve] |
+| Hạng mục WBS cấp 2 | Số gói | Tổng E (giờ) | sigma nhóm | Đối chiếu tệp `05` (giờ) |
+|---|:-:|---:|---:|---:|
+| `1.1` – Khởi tạo và quản lý phạm vi | 7 | 74,0 | 3,9 | 62 |
+| `1.2` – Nghiên cứu và đặc tả yêu cầu | 4 | 40,7 | 3,1 | 56 |
+| `1.3` – Phân tích và thiết kế giải pháp | 4 | 40,2 | 3,0 | 64 |
+| `1.4` – Xây dựng prototype Web tích hợp AI | 7 | 110,0 | 6,4 | 128 |
+| `1.5` – Kiểm thử, đánh giá và bàn giao | 4 | 55,3 | 4,2 | 56 |
+| **Tổng E dự án** | **26** | **320,2** | **9,6** | **366** |
+
+| Chỉ tiêu | Giá trị | Phép tính |
+|---|---:|---|
+| Tổng E | 320,2 giờ | Cộng E của 26 gói |
+| Dự phòng rủi ro **15%** (đề xuất, chờ nhóm thống nhất trong khoảng 10–20%) | 48,0 giờ | 320,2 × 15% |
+| **Tổng effort gồm dự phòng** | **368,2 giờ** | 320,2 + 48,0 |
+| Khoảng tin cậy ~95% của tổng E (E ± 2·sigma) | 301,0 – 339,3 giờ | sigma tổng = 9,6 |
+
+**Nhận xét:** Tổng E (320,2 giờ) thấp hơn mức nền 366 giờ của tệp `05_du_toan_chi_phi_va_ha_tang.md`, nhưng **tổng gồm dự phòng 15% (368,2 giờ) gần như trùng** với mức đó. Theo từng hạng mục: `1.1` cao hơn tệp `05` vì PERT gắn phần họp định kỳ vào `1.1.7`; `1.2`–`1.4` thấp hơn, một phần vì tệp `05` gộp cả kiểm thử vào giai đoạn `1.4`, trong khi PERT tính kiểm thử ở `1.5`. Người phụ trách tệp `05` cần đối chiếu lại sau khi các R xác nhận số liệu.
+
+### 3.1. Tổng E theo người R (đầu vào cho tệp `03` – cân bằng nguồn lực)
+
+E của gói có nhiều người tham gia được tính trọn cho người R. Vì effort đã gồm phần phối hợp/review của người khác, đây là **cận trên** của tải từng người.
+
+| Thành viên | Gói WBS có tên ở cột R | Số gói | Tổng E (giờ) |
+|---|---|:-:|---:|
+| Nguyễn Thị Thu Hoài | `1.1.2`, `1.1.7` | 2 | 33,0 |
+| Nguyễn Hải Nam | `1.1.3`, `1.2.1`, `1.2.2`, `1.2.3`, `1.2.4`, `1.3.1` | 6 | 57,2 |
+| Dương Việt Anh | `1.1.4`, `1.3.3`, `1.3.4`, `1.4.1`, `1.4.4`, `1.4.5`, `1.4.7` | 7 | 87,5 |
+| Nguyễn Cẩm Vân | `1.1.5`, `1.5.1`, `1.5.2`, `1.5.3` | 4 | 40,5 |
+| Nguyễn Lê Anh Vũ | `1.1.1`, `1.1.6`, `1.3.2`, `1.4.2`, `1.4.3`, `1.4.6`, `1.5.4` | 7 | 102,0 |
+
+> Với kịch bản capacity **minh họa** 45 giờ/người tại tệp `01`, ba người R (Nguyễn Hải Nam, Dương Việt Anh, Nguyễn Lê Anh Vũ) có tổng E vượt 45 giờ, kể cả khi chưa trừ phần phối hợp của người khác. Kết luận quá tải, cũng như phương án leveling/smoothing, thuộc tệp `03_danh_gia_va_can_bang_nguon_luc.md` (Dương Việt Anh) và chỉ đưa ra sau khi từng người xác nhận giờ rảnh thực tế.
 
 ## 4. Công việc ẩn cần gắn với gói WBS
 
-Ghi effort cho các công việc này trong gói WBS liên quan để tránh bỏ sót hoặc cộng hai lần.
+WBS mới không còn gói "Theo dõi tiến độ" riêng, nên phần họp và theo dõi được gắn vào `1.1.7`.
 
-| Công việc ẩn | Gói WBS nhận effort | Giờ/PERT đã tính? | Căn cứ / ghi chú |
+| Công việc ẩn | Gói WBS nhận effort | Đã tính trong PERT? | Căn cứ / ghi chú |
 |---|---|---|---|
-| Họp định kỳ và cập nhật tiến độ | `1.1.3` | [ ] | [Số họp × thời lượng × người tham dự] |
-| Thu thập/làm sạch tài liệu và dữ liệu khảo sát | `1.2.1`–`1.2.2` | [ ] | [Nguồn, số phản hồi, thời lượng xử lý] |
-| Tích hợp hệ thống | `1.4.2`, `1.4.6` | [ ] | [Các giao diện/thành phần tích hợp] |
-| Kiểm thử, sửa lỗi và hồi quy | `1.5.1`–`1.5.4` | [ ] | [Số test, lượt sửa/hồi quy] |
-| Báo cáo và chuẩn bị slide/rehearsal | `1.6.3`–`1.6.4` | [ ] | [Số đầu ra và lần diễn tập] |
+| Họp định kỳ và cập nhật tiến độ | `1.1.7` | [x] | Khoảng 8 buổi × 0,5 giờ × 5 người = 20 giờ, nằm trong M = 24 giờ |
+| Thu thập/làm sạch tài liệu và dữ liệu khảo sát | `1.2.1`–`1.2.2` | [x] | 9 nguồn khoảng 1 giờ/nguồn; 3–5 giáo viên khoảng 1 giờ/người + tổng hợp, ẩn danh |
+| Rà soát, xác nhận ưu tiên yêu cầu | `1.2.3` | [x] | 1 buổi nhóm khoảng 1 giờ × 4 người C |
+| Tích hợp hệ thống | `1.4.6`, `1.4.7` | [x] | Ghép giao diện – backend – AI – CSDL |
+| Kiểm thử, sửa lỗi và hồi quy | `1.5.1`–`1.5.2` (kiểm thử); sửa lỗi nằm trong P của `1.4.x` | [x] | ≥10 ca + 1–2 vòng hồi quy |
+| Báo cáo và chuẩn bị slide/diễn tập | `1.5.4` | [x] | Báo cáo, slide, 1–2 lần diễn tập |
 
 ## 5. Đồng bộ dự kiến với GitHub Projects
 
-| WBS/Issue | Estimate E (giờ) | Start Date | Target Date | Đã đối chiếu Issue ID và cập nhật chưa? | Minh chứng |
-|---|---:|---|---|---|---|
-| `1.1.1` – Xác định mục tiêu và các bên liên quan |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.1.2` – Lập kế hoạch và phân công công việc |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.1.3` – Theo dõi tiến độ và quản lý dự án |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.2.1` – Tìm hiểu tài liệu và giải pháp hiện có |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.2.2` – Khảo sát nhu cầu giáo viên |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.2.3` – Phân tích yêu cầu |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.2.4` – Xác định phạm vi và yêu cầu sản phẩm |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.3.1` – Phân tích quy trình sử dụng |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.3.2` – Xây dựng sơ đồ chức năng |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.3.3` – Thiết kế giao diện |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.3.4` – Thiết kế kiến trúc hệ thống |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.4.1` – Xây dựng giao diện Web |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.4.2` – Xử lý phía máy chủ |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.4.3` – AI hỗ trợ soạn kế hoạch bài dạy |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.4.4` – AI hỗ trợ xây dựng bài giảng |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.4.5` – AI gợi ý hoạt động chuyên môn |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.4.6` – Hoàn thiện bản mẫu Web |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.5.1` – Xây dựng bộ kiểm thử |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.5.2` – Kiểm thử chức năng |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.5.3` – Đánh giá kết quả AI |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.5.4` – Ghi nhận lỗi và cải tiến |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.6.1` – Hoàn thiện tài liệu dự án |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.6.2` – Tổng hợp kết quả đánh giá |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.6.3` – Chuẩn bị báo cáo và hướng dẫn |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.6.4` – Chuẩn bị demo |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
-| `1.6.5` – Bàn giao dự án |  |  |  | [ ] | [Link/ảnh hoặc ghi rõ chưa cập nhật] |
+> Start/Target Date chưa điền: chưa có lịch học phần và milestone được xác nhận, nên **không tự điền ngày giả định**. Estimate chỉ cập nhật lên Project sau khi người R xác nhận O/M/P.
 
-> Start/Target Date phải là ngày lịch dựa trên lịch học phần và milestone đã xác nhận. Nếu Task02 hoặc quyền cập nhật Project chưa có, ghi “chờ đối chiếu”, không tự điền ngày giả định.
+| WBS | Issue | Estimate E (giờ) | Start Date | Target Date | Đã đối chiếu Issue ID? | Đã cập nhật Estimate lên Project? |
+|---|---|---:|---|---|:-:|:-:|
+| `1.1.1` | [#1](https://github.com/ThuHoai10/nhom08-66httt1/issues/1) | 3,2 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.1.2` | [#2](https://github.com/ThuHoai10/nhom08-66httt1/issues/2) | 8,3 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.1.3` | [#6](https://github.com/ThuHoai10/nhom08-66httt1/issues/6) | 9,2 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.1.4` | [#5](https://github.com/ThuHoai10/nhom08-66httt1/issues/5) | 12,3 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.1.5` | [#3](https://github.com/ThuHoai10/nhom08-66httt1/issues/3) | 8,2 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.1.6` | [#7](https://github.com/ThuHoai10/nhom08-66httt1/issues/7) | 8,2 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.1.7` | [#8](https://github.com/ThuHoai10/nhom08-66httt1/issues/8) | 24,7 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.2.1` | [#9](https://github.com/ThuHoai10/nhom08-66httt1/issues/9) | 9,3 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.2.2` | [#10](https://github.com/ThuHoai10/nhom08-66httt1/issues/10) | 12,7 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.2.3` | [#11](https://github.com/ThuHoai10/nhom08-66httt1/issues/11) | 12,3 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.2.4` | [#12](https://github.com/ThuHoai10/nhom08-66httt1/issues/12) | 6,3 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.3.1` | [#13](https://github.com/ThuHoai10/nhom08-66httt1/issues/13) | 7,3 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.3.2` | [#14](https://github.com/ThuHoai10/nhom08-66httt1/issues/14) | 12,3 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.3.3` | [#15](https://github.com/ThuHoai10/nhom08-66httt1/issues/15) | 10,2 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.3.4` | [#16](https://github.com/ThuHoai10/nhom08-66httt1/issues/16) | 10,3 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.4.1` | [#17](https://github.com/ThuHoai10/nhom08-66httt1/issues/17) | 12,7 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.4.2` | [#18](https://github.com/ThuHoai10/nhom08-66httt1/issues/18) | 21,0 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.4.3` | [#19](https://github.com/ThuHoai10/nhom08-66httt1/issues/19) | 15,7 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.4.4` | [#20](https://github.com/ThuHoai10/nhom08-66httt1/issues/20) | 12,7 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.4.5` | [#21](https://github.com/ThuHoai10/nhom08-66httt1/issues/21) | 12,7 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.4.6` | [#22](https://github.com/ThuHoai10/nhom08-66httt1/issues/22) | 18,7 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.4.7` | [#23](https://github.com/ThuHoai10/nhom08-66httt1/issues/23) | 16,7 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.5.1` | [#24](https://github.com/ThuHoai10/nhom08-66httt1/issues/24) | 9,3 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.5.2` | [#26](https://github.com/ThuHoai10/nhom08-66httt1/issues/26) | 12,7 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.5.3` | [#27](https://github.com/ThuHoai10/nhom08-66httt1/issues/27) | 10,3 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.5.4` | [#28](https://github.com/ThuHoai10/nhom08-66httt1/issues/28) | 23,0 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+
+### 5.1. Hai Issue chênh lệch so với 26 gói WBS
+
+Đối chiếu 28 Issue với 26 mã WBS cho thấy 2 Issue mang mã của **WBS phiên bản cũ**, không khớp từ điển WBS hiện hành:
+
+| Issue | Tiêu đề | Lý do chênh | Đề xuất |
+|---|---|---|---|
+| [#4](https://github.com/ThuHoai10/nhom08-66httt1/issues/4) | [WBS 1.1.3] Theo dõi tiến độ và quản lý dự án | Mã `1.1.3` hiện là "Lập tuyên bố phạm vi…" (#6). Việc theo dõi tiến độ nay nằm trong `1.1.7` (#8) | PM xem xét đóng hoặc gộp vào #8; **không** tính thành gói mới |
+| [#25](https://github.com/ThuHoai10/nhom08-66httt1/issues/25) | [WBS 1.6.2] Tổng hợp kết quả đánh giá | WBS hiện hành không còn hạng mục `1.6`. Nội dung nằm trong `1.5.3` (#27) | PM xem xét đóng hoặc gộp vào #27; **không** tính thành gói mới |
+
+Hai Issue này không được cộng vào effort ở Mục 2–3.
+
+## 6. Việc cần xác nhận
+
+- [ ] Mỗi người R rà soát dòng của mình ở Mục 2: giữ, hoặc sửa O/M/P và cập nhật cột "Người ước lượng".
+- [ ] Nhóm thống nhất tỷ lệ dự phòng (đề xuất 15%).
+- [ ] PM quyết định xử lý Issue #4 và #25.
+- [ ] Sau khi chốt: cập nhật Estimate lên GitHub Projects và đối chiếu lại tệp `03`, `05`.
+
+| Phiên bản | Ngày | Nội dung | Người thực hiện |
+|---|---|---|---|
+| v0.1 | 09/12/2026 | Khung mẫu theo WBS cũ | Nguyễn Hải Nam |
+| v0.2 | 10/12/2026 | Đồng bộ 26 gói WBS mới và RACI; ghép Issue; điền PERT (gói của Nam: tự ước lượng; gói khác: đề xuất); tổng hợp bottom-up và dự phòng; chỉ ra 2 Issue chênh lệch | Nguyễn Hải Nam |
