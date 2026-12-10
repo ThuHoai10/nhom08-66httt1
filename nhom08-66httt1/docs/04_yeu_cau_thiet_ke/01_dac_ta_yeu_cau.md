@@ -5,7 +5,7 @@
 - **Trách nhiệm:** R/A: Nguyễn Hải Nam (BA); C: Nguyễn Thị Thu Hoài, Dương Việt Anh, Nguyễn Cẩm Vân, Nguyễn Lê Anh Vũ
 - **Tài liệu liên quan:** `02_dau_vao_dau_ra_va_ranh_gioi_du_lieu.md` (WBS `1.2.4`), `03_luong_giao_vien_ba_luong.md` (WBS `1.3.1`)
 
-> **Trạng thái:** Bản đặc tả v0.1 do BA lập từ phạm vi đã duyệt. Mức ưu tiên là **đề xuất**, cần nhóm xác nhận tại buổi rà soát. Kết quả khảo sát giáo viên (WBS `1.2.2`, Issue #10) chưa có, nên các yêu cầu có nguồn `KS` sẽ được đối chiếu lại khi có dữ liệu thực tế. Thêm, bớt hoặc đổi yêu cầu sau khi chốt phải đi qua quy trình Change Request (`05_kiem_soat_thay_doi_pham_vi.md`).
+> **Trạng thái:** Bản đặc tả v0.1 do BA lập từ phạm vi đã duyệt. Mức ưu tiên là **đề xuất**, cần nhóm xác nhận tại buổi rà soát. Tổng hợp tài liệu đã có (`04`). Kết quả khảo sát giáo viên (WBS `1.2.2`, Issue #10) chưa có, nên các yêu cầu có nguồn `KS` sẽ được đối chiếu lại khi có dữ liệu thực tế. Thêm, bớt hoặc đổi yêu cầu sau khi chốt phải đi qua quy trình Change Request (`05_kiem_soat_thay_doi_pham_vi.md`).
 
 ## 1. Quy ước
 
@@ -31,8 +31,8 @@
 | `OBJ-0x` | Mục tiêu SMART tại `01_tong_quan_va_muc_tieu.md` |
 | `D1`–`D7` | Sản phẩm bàn giao và tiêu chí nghiệm thu tại `02_tuyen_bo_pham_vi.md`, Mục 2 |
 | `NT-x` | Nguyên tắc tại `01_tong_quan_va_muc_tieu.md`, Mục 7 |
-| `KS` | Kết quả khảo sát giáo viên, WBS `1.2.2` (**chờ bổ sung**) |
-| `TL` | Tổng hợp tài liệu nghiên cứu, WBS `1.2.1` (**chờ bổ sung**) |
+| `KS` | Khảo sát giáo viên, WBS `1.2.2`: `05_khao_sat_giao_vien.md` (đã có công cụ, **chờ kết quả**) |
+| `TL-xx` | Tổng hợp tài liệu nghiên cứu, WBS `1.2.1`: `04_tong_hop_tai_lieu_nghien_cuu.md` (ví dụ `TL-A1` = nguồn A1) |
 
 ### 1.3. Mức ưu tiên (MoSCoW)
 
