@@ -125,7 +125,7 @@ Phân công dưới đây xác định người rà soát nội dung mục công
 | Thành viên | Vai trò | Phần việc đề xuất cho Task02 | Xác nhận tham gia / GitHub username | Minh chứng / ghi chú |
 |---|---|---|---|---|
 | Nguyễn Thị Thu Hoài | PM | Tạo/điều phối Project, xác nhận milestone và field; kiểm tra mapping toàn bảng | Chờ xác nhận |  |
-| Nguyễn Hải Nam | BA | Rà soát mục WBS nghiên cứu, khảo sát, yêu cầu và phạm vi; đối chiếu `1.2.x` | Chờ xác nhận |  |
+| Nguyễn Hải Nam | BA | Rà soát mục WBS nghiên cứu, khảo sát, yêu cầu và phạm vi; đối chiếu `1.2.x` | Đã xác nhận – `NguyenHNam241` (10/12/2026) | Đã đối chiếu 6 mục `1.1.3`, `1.2.1`–`1.2.4`, `1.3.1` với Issue [#6](https://github.com/ThuHoai10/nhom08-66httt1/issues/6), [#9](https://github.com/ThuHoai10/nhom08-66httt1/issues/9)–[#13](https://github.com/ThuHoai10/nhom08-66httt1/issues/13): tiêu đề khớp Issue, R/A khớp RACI, tiêu chí khớp từ điển WBS. Các Issue đã gán `NguyenHNam241` và có link tài liệu ở mục Minh chứng. Còn mở: kết quả khảo sát `1.2.2` (#10), xác nhận ưu tiên yêu cầu `1.2.3` (#11). Chưa ghi ID/status Project vì chưa đối chiếu trên Project. |
 | Dương Việt Anh | Tech Lead | Rà soát mục WBS thiết kế kiến trúc, tích hợp và kỹ thuật; đối chiếu `1.3.x`, `1.4.x` | Chờ xác nhận |  |
 | Nguyễn Cẩm Vân | QA/Risk | Rà soát tiêu chí hoàn thành, test/quality/risk; đối chiếu `1.5.x` | Chờ xác nhận |  |
 | Nguyễn Lê Anh Vũ | Dev/Docs | Rà soát mục WBS giao diện, AI, tài liệu và demo; đối chiếu các gói `R` theo RACI | Chờ xác nhận |  |
