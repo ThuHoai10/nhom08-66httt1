@@ -1,38 +1,38 @@
 # 04. Checklist kiểm tra ước lượng nguồn lực
 
-> **Người phụ trách:** Nguyễn Cẩm Vân (QA/Risk). Hãy đánh dấu `[x]` chỉ khi có minh chứng kiểm tra được. Nếu chưa có dữ liệu hoặc thao tác, giữ `[ ]` và nêu việc còn thiếu.
+> **Người phụ trách:** Nguyễn Cẩm Vân (QA/Risk). Đây là lần rà soát hồ sơ Task03 hiện có. Chỉ đánh dấu `[x]` khi tiêu chí đã đạt và có minh chứng kiểm tra được; nội dung chờ xác nhận vẫn để `[ ]`.
 
 | Mã | Tiêu chí tự kiểm tra | Trạng thái | Minh chứng / vị trí đối chiếu / việc còn thiếu |
 |---|---|:---:|---|
-| C01 | 100% gói WBS cấp 3 In-Scope và GitHub Issues tương ứng có dòng ước lượng nguồn lực. | [ ] | [Điền tên file, bảng, Issue/link/commit hoặc nêu lý do chưa đạt] |
-| C02 | Đã tính họp, thu thập/làm sạch dữ liệu, tích hợp, kiểm thử, sửa lỗi, báo cáo và slide. | [ ] | [Điền tên file, bảng, Issue/link/commit hoặc nêu lý do chưa đạt] |
-| C03 | Không đưa hạng mục Out-of-Scope Task01 vào bảng ước lượng. | [ ] | [Điền tên file, bảng, Issue/link/commit hoặc nêu lý do chưa đạt] |
-| C04 | Đủ 4 nhóm RBS; nguồn lực nhân sự và phi nhân lực có đơn vị thống nhất. | [ ] | [Điền tên file, bảng, Issue/link/commit hoặc nêu lý do chưa đạt] |
-| C05 | Tất cả gói áp dụng PERT, O ≤ M ≤ P; E và sigma được tính đúng. | [ ] | [Điền tên file, bảng, Issue/link/commit hoặc nêu lý do chưa đạt] |
-| C06 | Gói có sigma/chênh lệch P−O lớn được cảnh báo rủi ro tiến độ. | [ ] | [Điền tên file, bảng, Issue/link/commit hoặc nêu lý do chưa đạt] |
-| C07 | Có Basis of Estimates cụ thể cho từng gói, tránh số tròn thiếu căn cứ. | [ ] | [Điền tên file, bảng, Issue/link/commit hoặc nêu lý do chưa đạt] |
-| C08 | Dùng Focus Factor 0.70–0.80; contingency 10–20% tách riêng. | [ ] | [Điền tên file, bảng, Issue/link/commit hoặc nêu lý do chưa đạt] |
-| C09 | Available Hours của từng người đã trừ lịch học/thi và lịch bận thực tế. | [ ] | [Điền tên file, bảng, Issue/link/commit hoặc nêu lý do chưa đạt] |
-| C10 | Sau cân bằng không ai >100%; chênh Utilization hợp lý (khuyến nghị ≤20 điểm %). | [ ] | [Điền tên file, bảng, Issue/link/commit hoặc nêu lý do chưa đạt] |
-| C11 | Skill Matrix do thành viên tự chấm; có Skill Gap, SPOF và kế hoạch xử lý. | [ ] | [Điền tên file, bảng, Issue/link/commit hoặc nêu lý do chưa đạt] |
-| C12 | Đánh giá dữ liệu, phần cứng/Cloud, chi phí và phương án dự phòng khả thi. | [ ] | [Điền tên file, bảng, Issue/link/commit hoặc nêu lý do chưa đạt] |
-| C13 | Estimate và Start Date/Target Date trên GitHub Projects khớp kết quả đã chốt. | [ ] | [Điền tên file, bảng, Issue/link/commit hoặc nêu lý do chưa đạt] |
-| C14 | 100% thành viên tự tham gia ước lượng và có ít nhất 1 commit [task03] cá nhân. | [ ] | [Điền tên file, bảng, Issue/link/commit hoặc nêu lý do chưa đạt] |
-| C15 | Đúng nhánh/thư mục; không sửa file gốc, không đưa tệp rác vào commit. | [ ] | [Điền tên file, bảng, Issue/link/commit hoặc nêu lý do chưa đạt] |
+| C01 | 100% gói công việc WBS Cấp 3 (In-Scope) và GitHub Issues tương ứng đều có dòng ước lượng nguồn lực, không bỏ sót gói nào. | [x] | `01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md` có 26 gói baseline; `02_bang_uoc_luong_pert_wbs.md` có đủ 26 dòng, O/M/P/E/sigma và Issue ID. Hai Issue cũ #4/#25 được nhận diện riêng ở mục 5.1 và không tính thành WBS mới. Việc R xác nhận số ước lượng tiếp tục được rà ở C05. |
+| C02 | Đã tính đủ các công việc ẩn thường bị bỏ quên: họp nhóm định kỳ, thu thập/làm sạch dữ liệu, tích hợp hệ thống, kiểm thử, sửa lỗi (bug fixing), viết báo cáo NCKH và chuẩn bị slide bảo vệ. | [ ] | `02_bang_uoc_luong_pert_wbs.md` mục 4 đã liệt kê và gắn các việc ẩn vào WBS; báo cáo có ghi căn cứ giờ. Tuy nhiên, phần họp tại `1.1.7` được tính 8 buổi × 0,5 giờ × 5 người = 20 giờ, trong khi O của gói là 18 giờ. Cần Nguyễn Hải Nam rà lại phép tính/effort để không có estimate thấp hơn riêng phần họp, rồi mới xác nhận C02. |
+| C03 | Tuyệt đối không đưa hạng mục thuộc danh sách Out-of-Scope (Task 01) vào bảng ước lượng. | [x] | Đối chiếu `01-pham-vi-du-an/02_tuyen_bo_pham_vi.md` mục 4 với 26 mã trong `03_wbs_phan_ra_cong_viec.md` và bảng PERT mục 2: các dòng PERT theo baseline In-Scope; không thấy hạng mục Out-of-Scope được đưa thành gói ước lượng. Hai Issue cũ #4/#25 được ghi là mã cũ và loại khỏi 26 gói hiện hành. |
+| C04 | Đã tách bạch và ước lượng đủ cả nguồn lực nhân sự (Human) lẫn phi nhân sự (hạ tầng/GPU, phần mềm/API, dữ liệu, ngân sách); sử dụng đơn vị đo thống nhất toàn bảng. | [ ] | `01_co_cau_va_nang_luc_nguon_luc.md` mục 1 nhận diện 4 nhóm RBS; `05_du_toan_chi_phi_va_ha_tang.md` có dự toán nhân công, hạ tầng, API và chi phí. Chưa xác nhận đủ vì tệp 05 dùng tổng 366 giờ, còn PERT hiện tổng E 320,2 giờ; nguồn/khối lượng dữ liệu và một số giả định hạ tầng/API cũng cần nhóm xác nhận, đồng bộ đơn vị trước khi chốt. |
+| C05 | Mọi gói công việc WBS Cấp 3 đều áp dụng ước lượng 3 điểm PERT thỏa mãn `O <= M <= P` và tính chính xác `E = (O + 4*M + P) / 6`, `sigma = (P - O) / 6`. | [ ] | `02_bang_uoc_luong_pert_wbs.md` mục 2 đã điền O/M/P/E/sigma cho đủ 26 gói và nêu công thức; đa số số liệu được ghi rõ là đề xuất của BA, chờ người R xác nhận hoặc sửa. Cần từng R xác nhận các gói của mình, xử lý bất nhất C02, rồi rà lại toàn bộ công thức và tổng Bottom-Up trước khi đánh dấu đạt. |
+| C06 | Các gói công việc có độ bất định cao (`sigma` lớn hoặc chênh lệch `P - O` lớn) đã được đánh dấu cảnh báo rủi ro tiến độ. | [ ] | Bảng PERT có sigma và một số ghi chú rủi ro (ví dụ `1.2.2`, `1.4.2`, `1.5.4`), nhưng chưa có quy tắc/ngưỡng cảnh báo nhất quán theo sigma hoặc P−O. Cần thống nhất ngưỡng, đánh dấu rõ các gói rủi ro cao và nêu cách theo dõi/ứng phó. |
+| C07 | Có cột hoặc mục giải trình Cơ sở ước lượng (Basis of Estimates) rõ ràng, không điền số tròn cảm tính thiếu căn cứ. | [ ] | Bảng PERT mục 2 có cột Basis of Estimates cho cả 26 gói, kèm căn cứ như số đầu ra, số màn hình, số nguồn, số ca kiểm thử hoặc giả định. Tuy nhiên, nhiều căn cứ thuộc estimate đề xuất của BA; người R cần rà và xác nhận căn cứ cho phần việc của mình trước khi chốt tiêu chí này. |
+| C08 | Quỹ giờ làm việc áp dụng hệ số hiệu suất thực tế (`Focus Factor`: 0.70–0.80), không giả định năng suất 100%; khoản dự phòng rủi ro (10%–20%) được tách thành dòng riêng. | [ ] | `01_co_cau_va_nang_luc_nguon_luc.md` dùng Focus Factor 0.75 nhưng ghi rõ capacity 45 giờ/người chỉ là kịch bản minh họa, chưa xác nhận lịch thực tế. PERT mục 3 tách riêng dự phòng 15% = 48,0 giờ nhưng còn chờ nhóm thống nhất; cần xác nhận giờ khả dụng và tỷ lệ dự phòng trước khi đánh dấu đạt. |
+| C09 | Quỹ giờ khả dụng (`Available Hours`) của từng thành viên đã trừ lịch học chính khóa, lịch thi giữa kỳ/cuối kỳ và lịch bận cá nhân. | [ ] | `01_co_cau_va_nang_luc_nguon_luc.md` mục 2 có bảng giờ khả dụng nhưng ghi rõ 10 tuần × 6 giờ/tuần × Focus Factor 0.75 chỉ là kịch bản minh họa. Chưa có lịch học/thi, lịch bận và xác nhận thực tế của từng thành viên; cần cập nhật số liệu đã xác nhận trước khi tính Available Hours. |
+| C10 | Sau khi cân bằng tải, không thành viên nào quá tải (`Utilization > 100%`) và chênh lệch Utilization giữa người cao nhất và thấp nhất hợp lý (khuyến nghị `<= 20%`). | [ ] | `02_bang_uoc_luong_pert_wbs.md` mục 3.1 đã tổng hợp E theo người R, nhưng capacity 45 giờ trong tệp 01 là giả định. `03_danh_gia_va_can_bang_nguon_luc.md` chưa có Demand, Available Hours, Utilization hay phương án trước/sau leveling. Cần xác nhận capacity, hoàn thành bảng 03 và tính lại sau điều chỉnh. |
+| C11 | Đã hoàn thành Skill Matrix, chỉ rõ Skill Gap và Single Point of Failure, kèm phương án đào tạo/dự phòng cụ thể. | [ ] | Skill Matrix tại `01_co_cau_va_nang_luc_nguon_luc.md` mục 3 đang dùng điểm khởi tạo có dấu `*`, chưa phải tự đánh giá của thành viên; bảng Skill Gap/SPOF tại mục 3 của tệp 03 còn trống. Cần từng thành viên tự chấm và ghi căn cứ, sau đó thống nhất phương án pair work/đào tạo/backup. |
+| C12 | Đã đánh giá tính khả thi của dữ liệu, cấu hình phần cứng/Cloud và chi phí; có phương án dự phòng miễn phí/khả thi nếu vượt hạn mức. | [ ] | `05_du_toan_chi_phi_va_ha_tang.md` đã có dự toán nhân công, hạ tầng, 400 lượt API dự kiến, token và phương án Free Tier; đây vẫn là dự thảo. Cần xác nhận nguồn/quyền sử dụng và khối lượng dữ liệu, cấu hình máy, nhà cung cấp/giá API và khả năng dùng gói miễn phí; đối chiếu ngân sách với PERT trước khi kết luận khả thi. |
+| C13 | Trường `Estimate` và `Start Date`/`Target Date` trên GitHub Projects (Task 02) đã được cập nhật khớp kết quả PERT sau cân bằng tải. | [ ] | `02-github-projects/bao_cao_anh_xa_github_projects.md` ghi GitHub Project chưa tạo/chưa xác nhận; Estimate và ngày chưa được kiểm chứng trực tiếp. Cần có Project thật, hoàn tất PERT/cân bằng và lịch được nhóm chốt, sau đó cập nhật các trường và lưu link/minh chứng. |
+| C14 | 100% thành viên có tên trong `danhsachnhom.md` đã tham gia ước lượng phần việc của mình và có ít nhất 01 commit mang mã `[task03]` từ tài khoản GitHub cá nhân. | [ ] | Lịch sử Git gần đây có commit `[task03]` đúng mẫu từ Nguyễn Thị Thu Hoài và Nguyễn Hải Nam. Commit của Nguyễn Lê Anh Vũ hiện dùng `docs(task03)` (không có chuỗi `[task03]`); chưa thấy commit `[task03]` của Nguyễn Cẩm Vân và Dương Việt Anh trong lịch sử đã rà. Cần từng thành viên xác nhận/hoàn tất đóng góp và có commit đúng mẫu bằng tài khoản cá nhân; đối chiếu lại log trước khi đánh dấu. |
+| C15 | Không commit vào nhánh `main`, không sửa tệp gốc (`README.md`, `.gitignore`, `_template_nhom/`), không đưa tệp rác (`~$*`, `*.zip`, `node_modules/`...) vào commit. | [ ] | Tại lần rà soát, nhánh hiện tại là `nhom08-66httt1`, nhánh `main` vẫn ở commit khởi tạo và truy vấn log `main` không thấy commit có `task03`; thay đổi local hiện tại chỉ là file checklist này. Cần rà toàn bộ danh sách file trong các commit Task03 để xác nhận không sửa tệp gốc/đưa tệp rác, rồi kiểm tra lại trước khi push. |
 
 ## Kết quả rà soát
 
-- **Số tiêu chí đạt:** [__/15]
-- **Số tiêu chí chưa đạt/chờ:** [__/15]
-- **Rủi ro còn tồn tại:** [Ghi rõ]
-- **Hành động và người xử lý:** [Việc cần làm – người phụ trách – hạn hoàn thành]
-- **Người rà soát QA/Risk:** [Họ tên]
-- **Ngày rà soát:** [DD-MM-YYYY]
+- **Số tiêu chí đã xác nhận đạt:** 2/15 (C01, C03).
+- **Số tiêu chí chưa đạt/chờ xác minh:** 13/15 (C02, C04–C15).
+- **Rủi ro còn tồn tại:** Ước lượng họp WBS `1.1.7` cần rà vì 20 giờ họp nêu trong cơ sở cao hơn O = 18 giờ; tổng effort tệp 05 (366 giờ) chưa khớp tổng E PERT (320,2 giờ); capacity và kỹ năng còn giả định; chưa có GitHub Project được xác nhận; chưa đủ commit `[task03]` từ cả 5 thành viên.
+- **Hành động và người xử lý:** Người R xác nhận O/M/P và cơ sở ước lượng; Nguyễn Hải Nam rà PERT/việc ẩn; từng thành viên xác nhận lịch và Skill Matrix; Dương Việt Anh hoàn thành đánh giá cân bằng tải; Nguyễn Lê Anh Vũ đối chiếu dự toán; nhóm trưởng xác nhận Project, Estimate và ngày; QA rà lại minh chứng sau cập nhật.
+- **Người rà soát QA/Risk:** Nguyễn Cẩm Vân
+- **Ngày rà soát:** 11-12-2026
 
 ## Điểm kiểm tra trước khi ký xác nhận
 
-1. Đối chiếu danh sách WBS cấp 3 trong Task01 với bảng PERT và Issues Task02.
-2. Tự tính lại một số dòng E/sigma, sau đó kiểm tra tất cả các dòng và tổng Bottom-Up.
-3. Kiểm tra công việc ẩn không bị bỏ sót hoặc tính hai lần.
-4. Đối chiếu tải trước/sau leveling với lịch thực và ma trận RACI đã được duyệt.
-5. Đối chiếu link GitHub Project, ngày cập nhật và commit cá nhân trước khi đánh dấu C13/C14.
+1. Đối chiếu 26 mã WBS cấp 3 Task01 với PERT/Issue; xác nhận hai Issue WBS cũ không bị tính thành gói mới.
+2. Sau khi người R xác nhận, kiểm tra `O <= M <= P`, tính lại E/sigma và tổng Bottom-Up; xử lý sai khác 20 giờ họp với O = 18 giờ.
+3. Xác nhận công việc ẩn được tính đủ và không trùng effort; kiểm tra đối chiếu tổng 320,2 giờ PERT với 366 giờ trong dự toán.
+4. Chỉ dùng lịch, Available Hours và điểm kỹ năng do thành viên xác nhận để rà Capacity, Utilization, Skill Gap/SPOF và phương án cân bằng.
+5. Xác minh trực tiếp GitHub Project, Estimate/ngày, commit cá nhân `[task03]`, nhánh và danh sách file trước khi chốt C13–C15.
