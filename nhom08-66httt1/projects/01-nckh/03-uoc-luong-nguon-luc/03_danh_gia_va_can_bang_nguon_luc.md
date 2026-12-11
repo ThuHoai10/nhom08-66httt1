@@ -17,3 +17,60 @@ Việc đánh giá nguồn lực được thực hiện dựa trên các tài li
 - Không tự ý thay đổi người chịu trách nhiệm chính (R) trong RACI khi chưa được nhóm phê duyệt.
 - Các số liệu chưa được xác nhận phải để trống hoặc ghi rõ trạng thái chờ xác nhận.
 - Khi phát hiện quá tải, cần đề xuất phương án điều chỉnh và đánh giá ảnh hưởng đến tiến độ dự án.
+ 
+## 2. Đánh giá nhu cầu và quỹ giờ khả dụng (Demand & Capacity)
+
+### 2.1. Cơ sở tính toán
+
+Nhu cầu nguồn lực (Demand) được xác định từ tổng thời gian ước lượng PERT của các gói WBS do từng thành viên chịu trách nhiệm (R).
+
+Công thức PERT:
+
+**E = (O + 4M + P) / 6**
+
+Trong đó:
+- O: Thời gian ước lượng lạc quan.
+- M: Thời gian ước lượng có khả năng xảy ra nhất.
+- P: Thời gian ước lượng bi quan.
+- E: Thời gian ước lượng kỳ vọng.
+
+Quỹ giờ khả dụng (Capacity) được tính theo công thức:
+
+**Available Hours = Số tuần × Giờ rảnh mỗi tuần × Focus Factor**
+
+Theo kịch bản minh họa tại file `01_co_cau_va_nang_luc_nguon_luc.md`, nhóm tạm sử dụng 10 tuần, 6 giờ rảnh mỗi tuần và Focus Factor = 0.75.
+
+Capacity giả định của mỗi thành viên:
+
+10 × 6 × 0.75 = **45 giờ/người**.
+
+### 2.2. Bảng Demand và Capacity
+
+| Thành viên | Vai trò | Demand E (giờ) | Capacity giả định (giờ) | Utilization |
+|---|---|---:|---:|---:|
+| Nguyễn Thị Thu Hoài | PM | 33.0 | 45 | 73.3% |
+| Nguyễn Hải Nam | BA | 57.2 | 45 | 127.1% |
+| Dương Việt Anh | Tech Lead | 87.5 | 45 | 194.4% |
+| Nguyễn Cẩm Vân | QA/Risk | 40.5 | 45 | 90.0% |
+| Nguyễn Lê Anh Vũ | Dev/Docs | 102.0 | 45 | 226.7% |
+| **Tổng** | | **320.2** | **225** | **142.3%** |
+
+Công thức tính mức sử dụng nguồn lực:
+
+**Utilization = Demand E / Available Hours × 100%**
+
+Ví dụ đối với Tech Lead:
+
+87.5 / 45 × 100% = **194.4%**.
+
+### 2.3. Nhận xét kết quả
+
+- Tổng nhu cầu ước lượng của dự án là 320.2 giờ, trong khi tổng Capacity giả định của 5 thành viên là 225 giờ.
+- Chênh lệch giữa Demand và Capacity là 95.2 giờ. Điều này cho thấy nguồn lực theo kịch bản giả định hiện chưa đáp ứng được toàn bộ khối lượng công việc.
+- Nguyễn Thị Thu Hoài có Utilization 73.3%, thấp hơn Capacity giả định.
+- Nguyễn Cẩm Vân có Utilization 90.0%, gần mức sử dụng tối đa theo kịch bản.
+- Nguyễn Hải Nam có Utilization 127.1%, vượt Capacity giả định.
+- Dương Việt Anh có Utilization 194.4%, cho thấy nhu cầu công việc được giao theo RACI cao hơn đáng kể so với quỹ giờ giả định.
+- Nguyễn Lê Anh Vũ có Utilization 226.7%, là mức cao nhất trong nhóm theo số liệu hiện tại.
+
+**Lưu ý về độ tin cậy:** Các tỷ lệ trên chỉ là kết quả phân tích theo Capacity giả định, chưa phải số liệu thực tế đã được các thành viên xác nhận. PERT hiện phân bổ toàn bộ E của mỗi gói cho người giữ vai trò R, kể cả phần công việc có phối hợp, nên tải của từng người có thể đang được tính theo hướng thận trọng. Cần xác nhận lại giờ rảnh, Focus Factor và O/M/P trước khi chốt Resource Baseline.
