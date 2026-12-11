@@ -191,3 +191,37 @@ Một số thông tin cần được nhóm tiếp tục xác nhận để hoàn 
 Qua quá trình đánh giá, tổng nhu cầu nguồn lực ước tính của dự án là 320,2 giờ, trong khi tổng quỹ giờ khả dụng theo giả định là 225 giờ. Điều này cho thấy nguồn lực hiện tại có nguy cơ thiếu hụt và phân bổ chưa đồng đều.
 
 Nhóm cần xác nhận lại quỹ giờ thực tế, xem xét phương án cân bằng nguồn lực và thường xuyên theo dõi tiến độ để đảm bảo dự án được thực hiện hiệu quả.
+
+## 6. Tiêu chí đánh giá hiệu quả cân bằng nguồn lực (Resource Leveling Evaluation)
+
+### 6.1. Các tiêu chí đánh giá
+
+Hiệu quả của phương án cân bằng nguồn lực được đánh giá dựa trên các tiêu chí sau:
+
+- **Mức độ cân bằng khối lượng công việc:** Khối lượng công việc được phân bổ phù hợp hơn với quỹ giờ khả dụng của từng thành viên.
+- **Tiến độ thực hiện:** Các công việc được hoàn thành theo kế hoạch đã thống nhất.
+- **Mức độ sử dụng nguồn lực:** Hạn chế tình trạng một số thành viên quá tải trong khi thành viên khác còn nhiều thời gian trống.
+- **Chất lượng sản phẩm:** Việc điều chỉnh phân công không làm giảm chất lượng kiểm thử, tài liệu và sản phẩm AI.
+- **Khả năng phối hợp:** Các thành viên nắm rõ nhiệm vụ, trách nhiệm và thời hạn hoàn thành.
+
+### 6.2. Cách đánh giá
+
+Nhóm thực hiện đánh giá bằng cách:
+
+1. So sánh số giờ thực tế với số giờ ước lượng ban đầu theo PERT.
+2. Đối chiếu khối lượng công việc đã hoàn thành với kế hoạch trên GitHub Projects.
+3. Ghi nhận các công việc bị chậm, phát sinh hoặc cần hỗ trợ.
+4. Lấy ý kiến thành viên về mức độ phù hợp của việc phân công.
+5. Cập nhật phương án cân bằng nguồn lực nếu kết quả thực tế chưa đáp ứng kế hoạch.
+
+### 6.3. Kết quả kỳ vọng
+
+Sau khi áp dụng phương án cân bằng nguồn lực, nhóm kỳ vọng:
+
+- Khối lượng công việc giữa các thành viên được phân bổ hợp lý hơn.
+- Giảm nguy cơ quá tải tại các vị trí có nhu cầu công việc cao.
+- Tận dụng tốt hơn quỹ giờ khả dụng của nhóm.
+- Cải thiện khả năng phối hợp và kiểm soát tiến độ.
+- Đảm bảo chất lượng đầu ra của dự án.
+
+Các kết quả trên là mục tiêu kỳ vọng, cần được xác nhận bằng số liệu thực tế trong quá trình thực hiện dự án.
