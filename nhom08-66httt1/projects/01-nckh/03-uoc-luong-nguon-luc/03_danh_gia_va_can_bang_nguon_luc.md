@@ -112,3 +112,48 @@ Kết quả phân tích cho thấy Demand chưa cân đối với Capacity giả
 Tuy nhiên, đây mới là kết quả phân tích sơ bộ dựa trên việc phân bổ toàn bộ thời gian ước lượng của mỗi gói WBS cho người chịu trách nhiệm R. Trước khi đưa ra quyết định điều chỉnh, nhóm cần xác nhận lại thời gian thực tế, mức độ tham gia của các thành viên phối hợp và phạm vi công việc theo RACI.
 
 Việc xác định điểm nghẽn là cơ sở để đề xuất phương án cân bằng nguồn lực ở phần tiếp theo.
+
+## 4. Đề xuất phương án cân bằng nguồn lực (Resource Leveling)
+
+### 4.1. Mục tiêu cân bằng nguồn lực
+
+Việc cân bằng nguồn lực nhằm:
+- Giảm tình trạng quá tải tại các vị trí có Demand vượt Capacity.
+- Hạn chế phụ thuộc vào một thành viên trong các công việc quan trọng.
+- Sử dụng hiệu quả thời gian và năng lực của các thành viên.
+- Đảm bảo chất lượng sản phẩm và tiến độ thực hiện dự án.
+
+### 4.2. Các phương án đề xuất
+
+| Vấn đề | Phương án đề xuất | Kết quả kỳ vọng |
+|---|---|---|
+| Tech Lead có Demand cao | Bố trí thành viên khác hỗ trợ rà soát tài liệu kỹ thuật, chuẩn bị kiểm thử và ghi nhận lỗi dưới sự hướng dẫn của Tech Lead. | Giảm công việc hỗ trợ và hạn chế phụ thuộc vào một người. |
+| Dev/Docs có Demand cao nhất | Chia nhỏ các công việc tài liệu, chuẩn bị dữ liệu kiểm thử và cập nhật hướng dẫn để các thành viên khác có thể phối hợp. | Giảm áp lực công việc phụ trợ cho Dev/Docs. |
+| BA có nguy cơ quá tải | PM hỗ trợ điều phối khảo sát, tổng hợp lịch họp và thu thập ý kiến. | Hỗ trợ BA hoàn thành công việc đúng kế hoạch. |
+| QA/Risk cần đảm bảo thời gian kiểm thử | Dev hỗ trợ kiểm thử hồi quy; Tech Lead hỗ trợ phân tích lỗi kỹ thuật. QA vẫn giữ vai trò kiểm soát chất lượng. | Tăng khả năng phát hiện và xử lý lỗi. |
+| Một số thành viên còn Capacity theo kịch bản | Xem xét giao thêm các nhiệm vụ hỗ trợ phù hợp với kỹ năng và thời gian thực tế sau khi nhóm thống nhất. | Tận dụng tốt hơn nguồn lực hiện có. |
+
+### 4.3. Nguyên tắc điều chỉnh và phân công
+
+Việc cân bằng nguồn lực cần tuân thủ các nguyên tắc:
+
+1. Không tự ý thay đổi người chịu trách nhiệm R trong ma trận RACI khi chưa có sự thống nhất của nhóm.
+2. Ưu tiên phân chia các công việc hỗ trợ, tài liệu và kiểm thử có thể thực hiện độc lập.
+3. Các công việc kỹ thuật quan trọng cần có người phối hợp rà soát để hạn chế rủi ro phụ thuộc vào một thành viên.
+4. Mọi thay đổi về phân công phải được cập nhật đồng bộ trong RACI, PERT và GitHub Projects.
+5. Không cắt giảm các hoạt động kiểm thử, bảo mật và đánh giá chất lượng AI chỉ để giảm thời gian thực hiện.
+
+### 4.4. Theo dõi hiệu quả cân bằng nguồn lực
+
+Sau khi nhóm thống nhất phương án điều chỉnh, cần:
+- Cập nhật lại thời gian ước lượng cho các công việc có thay đổi.
+- Theo dõi số giờ thực tế của từng thành viên.
+- So sánh Demand và Capacity sau điều chỉnh.
+- Kiểm tra tiến độ các công việc có nguy cơ trở thành điểm nghẽn.
+- Đánh giá lại phương án nếu một thành viên tiếp tục vượt Capacity.
+
+**Lưu ý:** Các nội dung trên là phương án đề xuất, chưa phải quyết định phân công chính thức. Việc điều chỉnh chỉ được thực hiện sau khi các thành viên thống nhất.
+
+### 4.5. Điều kiện áp dụng
+
+Các phương án cân bằng nguồn lực chỉ được triển khai sau khi các thành viên thống nhất về thời gian, năng lực và phạm vi công việc được điều chỉnh.
