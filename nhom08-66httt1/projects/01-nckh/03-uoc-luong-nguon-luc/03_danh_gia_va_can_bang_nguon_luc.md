@@ -157,3 +157,37 @@ Sau khi nhóm thống nhất phương án điều chỉnh, cần:
 ### 4.5. Điều kiện áp dụng
 
 Các phương án cân bằng nguồn lực chỉ được triển khai sau khi các thành viên thống nhất về thời gian, năng lực và phạm vi công việc được điều chỉnh.
+## 5. Theo dõi, kiểm soát và kết luận nguồn lực (Resource Monitoring & Control)
+
+### 5.1. Theo dõi nguồn lực
+
+Nhóm cần thường xuyên theo dõi tình hình sử dụng nguồn lực trong quá trình thực hiện dự án thông qua các tiêu chí:
+
+- Số giờ làm việc thực tế của từng thành viên.
+- Khối lượng công việc đã hoàn thành và còn lại.
+- Tiến độ thực hiện so với kế hoạch ban đầu.
+- Tình trạng quá tải hoặc thời gian chưa được sử dụng hết của từng thành viên.
+
+### 5.2. Kiểm soát và điều chỉnh
+
+Khi phát hiện công việc bị chậm tiến độ hoặc thành viên bị quá tải, nhóm cần:
+
+- Xác định nguyên nhân gây ra tình trạng quá tải.
+- Trao đổi với các thành viên liên quan để thống nhất phương án hỗ trợ.
+- Điều chỉnh thứ tự ưu tiên công việc khi cần thiết.
+- Cập nhật lại bảng phân công, ước lượng PERT và GitHub Projects nếu có thay đổi được nhóm thống nhất.
+
+### 5.3. Các vấn đề cần xác nhận
+
+Một số thông tin cần được nhóm tiếp tục xác nhận để hoàn thiện kế hoạch nguồn lực:
+
+- Thời gian rảnh thực tế của từng thành viên.
+- Năng lực và mức độ phù hợp của từng thành viên với công việc được giao.
+- Số giờ thực tế cần thiết để hoàn thành từng gói công việc.
+- Sự thống nhất giữa danh sách công việc trong WBS và GitHub Projects.
+
+### 5.4. Kết luận
+
+Qua quá trình đánh giá, tổng nhu cầu nguồn lực ước tính của dự án là 320,2 giờ, trong khi tổng quỹ giờ khả dụng theo giả định là 225 giờ. Điều này cho thấy nguồn lực hiện tại có nguy cơ thiếu hụt và phân bổ chưa đồng đều.
+
+Nhóm cần xác nhận lại quỹ giờ thực tế, xem xét phương án cân bằng nguồn lực và thường xuyên theo dõi tiến độ để đảm bảo dự án được thực hiện hiệu quả.
