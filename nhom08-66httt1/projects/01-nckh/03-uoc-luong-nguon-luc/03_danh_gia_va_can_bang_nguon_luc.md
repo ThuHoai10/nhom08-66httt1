@@ -74,3 +74,41 @@ Ví dụ đối với Tech Lead:
 - Nguyễn Lê Anh Vũ có Utilization 226.7%, là mức cao nhất trong nhóm theo số liệu hiện tại.
 
 **Lưu ý về độ tin cậy:** Các tỷ lệ trên chỉ là kết quả phân tích theo Capacity giả định, chưa phải số liệu thực tế đã được các thành viên xác nhận. PERT hiện phân bổ toàn bộ E của mỗi gói cho người giữ vai trò R, kể cả phần công việc có phối hợp, nên tải của từng người có thể đang được tính theo hướng thận trọng. Cần xác nhận lại giờ rảnh, Focus Factor và O/M/P trước khi chốt Resource Baseline.
+
+## 3. Phân tích tải công việc và điểm nghẽn nguồn lực (Resource Workload Analysis)
+
+### 3.1. Phân tích tải công việc theo thành viên
+
+Dựa trên kết quả ước lượng PERT và Capacity giả định, tải công việc của các thành viên được đánh giá như sau:
+
+| Thành viên | Demand (giờ) | Capacity (giờ) | Chênh lệch (Demand - Capacity) | Đánh giá |
+|---|---:|---:|---:|---|
+| Nguyễn Thị Thu Hoài | 33.0 | 45 | -12.0 | Còn khả năng hỗ trợ |
+| Nguyễn Hải Nam | 57.2 | 45 | +12.2 | Có nguy cơ quá tải |
+| Dương Việt Anh | 87.5 | 45 | +42.5 | Quá tải cao |
+| Nguyễn Cẩm Vân | 40.5 | 45 | -4.5 | Gần mức Capacity |
+| Nguyễn Lê Anh Vũ | 102.0 | 45 | +57.0 | Quá tải cao nhất |
+
+Chênh lệch được tính theo công thức:
+
+**Workload Gap = Demand - Capacity**
+
+- Giá trị âm: Demand thấp hơn Capacity giả định.
+- Giá trị dương: Demand vượt Capacity giả định.
+
+### 3.2. Xác định các điểm nghẽn nguồn lực
+
+Qua kết quả phân tích, nhóm nhận thấy một số vị trí có nguy cơ trở thành điểm nghẽn:
+
+- **Tech Lead:** Đảm nhiệm nhiều công việc liên quan đến kiến trúc, thiết kế kỹ thuật, tích hợp hệ thống và xử lý các vấn đề kỹ thuật. Nếu phụ thuộc quá nhiều vào một thành viên, tiến độ phát triển có thể bị ảnh hưởng.
+- **Dev/Docs:** Có Demand cao nhất trong nhóm. Các công việc phát triển giao diện, triển khai chức năng AI, kiểm thử tích hợp và tài liệu bàn giao có thể tạo áp lực lớn.
+- **BA:** Phụ trách nghiên cứu, khảo sát và phân tích yêu cầu. Nếu các công việc này chậm hoàn thành, những giai đoạn thiết kế và phát triển tiếp theo có thể bị ảnh hưởng.
+- **QA/Risk:** Đảm nhiệm kiểm thử và quản lý rủi ro. Nếu không đủ thời gian kiểm thử, chất lượng sản phẩm có thể bị ảnh hưởng.
+
+### 3.3. Nhận định chung
+
+Kết quả phân tích cho thấy Demand chưa cân đối với Capacity giả định của nhóm. Đặc biệt, các vị trí Tech Lead và Dev/Docs có mức Demand vượt đáng kể quỹ giờ khả dụng.
+
+Tuy nhiên, đây mới là kết quả phân tích sơ bộ dựa trên việc phân bổ toàn bộ thời gian ước lượng của mỗi gói WBS cho người chịu trách nhiệm R. Trước khi đưa ra quyết định điều chỉnh, nhóm cần xác nhận lại thời gian thực tế, mức độ tham gia của các thành viên phối hợp và phạm vi công việc theo RACI.
+
+Việc xác định điểm nghẽn là cơ sở để đề xuất phương án cân bằng nguồn lực ở phần tiếp theo.
