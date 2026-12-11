@@ -225,3 +225,31 @@ Sau khi áp dụng phương án cân bằng nguồn lực, nhóm kỳ vọng:
 - Đảm bảo chất lượng đầu ra của dự án.
 
 Các kết quả trên là mục tiêu kỳ vọng, cần được xác nhận bằng số liệu thực tế trong quá trình thực hiện dự án.
+
+## 7. Rủi ro và biện pháp ứng phó trong quản lý nguồn lực (Resource Management Risks)
+
+### 7.1. Các rủi ro có thể xảy ra
+
+| Rủi ro | Ảnh hưởng đến dự án |
+|---|---|
+| Thành viên không đủ thời gian tham gia | Công việc bị chậm tiến độ. |
+| Ước lượng thời gian chưa chính xác | Khối lượng công việc thực tế vượt kế hoạch. |
+| Phân công công việc chưa hợp lý | Một số thành viên bị quá tải. |
+| Thành viên thiếu kinh nghiệm ở một số nhiệm vụ | Thời gian thực hiện kéo dài, chất lượng chưa đảm bảo. |
+| Công việc phát sinh ngoài kế hoạch | Tăng nhu cầu nhân lực và thời gian. |
+
+### 7.2. Biện pháp ứng phó
+
+- **Thiếu thời gian:** Trao đổi sớm trong nhóm để điều chỉnh thứ tự ưu tiên và thời hạn công việc.
+- **Ước lượng chưa chính xác:** Cập nhật lại số giờ dự kiến dựa trên kết quả thực hiện thực tế.
+- **Phân công chưa hợp lý:** Xem xét chia sẻ hoặc điều chỉnh nhiệm vụ khi các thành viên thống nhất.
+- **Thiếu kinh nghiệm:** Tổ chức trao đổi, hướng dẫn và hỗ trợ giữa các thành viên.
+- **Phát sinh công việc:** Đánh giá mức độ cần thiết, bổ sung vào WBS và cập nhật kế hoạch nếu được nhóm phê duyệt.
+
+### 7.3. Nguyên tắc xử lý rủi ro
+
+Nhóm cần chủ động phát hiện rủi ro, trao đổi khi có vấn đề và ghi nhận các thay đổi trong GitHub Projects. Những thay đổi liên quan đến trách nhiệm chính, thời gian và phạm vi công việc phải được các thành viên liên quan thống nhất trước khi thực hiện.
+
+### 7.4. Kết luận
+
+Việc nhận diện và có phương án ứng phó với rủi ro nguồn lực giúp nhóm hạn chế tình trạng chậm tiến độ, quá tải và giảm chất lượng sản phẩm. Nhóm cần theo dõi thường xuyên để kịp thời điều chỉnh kế hoạch phù hợp với tình hình thực tế.
