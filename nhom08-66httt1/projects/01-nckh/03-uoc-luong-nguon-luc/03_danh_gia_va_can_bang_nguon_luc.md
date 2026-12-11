@@ -253,3 +253,36 @@ Nhóm cần chủ động phát hiện rủi ro, trao đổi khi có vấn đề
 ### 7.4. Kết luận
 
 Việc nhận diện và có phương án ứng phó với rủi ro nguồn lực giúp nhóm hạn chế tình trạng chậm tiến độ, quá tải và giảm chất lượng sản phẩm. Nhóm cần theo dõi thường xuyên để kịp thời điều chỉnh kế hoạch phù hợp với tình hình thực tế.
+
+## 8. Tổng kết và tài liệu tham chiếu (Summary & References)
+
+### 8.1. Tổng kết đánh giá nguồn lực
+
+Qua quá trình đánh giá, nhóm đã xác định được nhu cầu nhân lực, quỹ giờ khả dụng, tình trạng phân bổ công việc và các điểm nghẽn nguồn lực của dự án.
+
+Kết quả ước lượng ban đầu cho thấy:
+
+- Tổng nhu cầu công việc: 320,2 giờ.
+- Quỹ giờ khả dụng theo giả định: 225 giờ.
+- Phần thiếu hụt so với quỹ giờ khả dụng: 95,2 giờ.
+- Một số vị trí có khối lượng công việc vượt quá năng lực dự kiến.
+
+Vì vậy, nhóm cần tiếp tục xác nhận thời gian thực tế của từng thành viên và thống nhất phương án cân bằng nguồn lực trước khi triển khai.
+
+### 8.2. Các nội dung cần tiếp tục hoàn thiện
+
+- Xác nhận quỹ giờ khả dụng của từng thành viên.
+- Rà soát lại ước lượng PERT khi có số liệu thực tế.
+- Thống nhất việc điều chỉnh phân công giữa các thành viên.
+- Đồng bộ WBS, RACI và GitHub Projects.
+- Theo dõi tiến độ và cập nhật số giờ thực tế trong quá trình thực hiện.
+
+### 8.3. Tài liệu tham chiếu
+
+1. Tài liệu Task01 – Phạm vi dự án và cấu trúc phân rã công việc (WBS).
+2. Tài liệu Task02 – Bảng ước lượng PERT theo WBS.
+3. Báo cáo ánh xạ WBS với GitHub Projects.
+4. Bảng phân công trách nhiệm RACI của nhóm.
+5. GitHub Projects – Theo dõi công việc và tiến độ dự án.
+
+Các tài liệu trên được sử dụng làm căn cứ đối chiếu và cập nhật trong quá trình quản lý nguồn lực.
