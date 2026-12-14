@@ -1,11 +1,5 @@
-# 03. Đánh Giá Và Cân Bằng Nguồn Lực
-
-- **Người phụ trách:** Dương Việt Anh (Tech Lead)
-- **Căn cứ:** WBS/RACI Task01, PERT Task03 và capacity kịch bản trong `01_co_cau_va_nang_luc_nguon_luc.md`.
-
-> **Trạng thái:** Phân tích dưới đây dùng capacity kế hoạch 6 tuần, 6 giờ/tuần/người và Focus Factor 0,75. Đây là kịch bản, chưa phải lịch khả dụng được cả 5 thành viên xác nhận; các phương án leveling chưa được nhóm phê duyệt.
-
-## 1. Cơ sở và nguyên tắc đánh giá
+<
+thực hiện theo yêu cầu task03
 
 ### 1.1. Mục đích đánh giá
 
