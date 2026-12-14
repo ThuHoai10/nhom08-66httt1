@@ -100,3 +100,16 @@ Mỗi lượt gọi AI cho 3 luồng (Kế hoạch bài dạy, Bài giảng, Ho�
 | :--- | :--- | :-: | :--- |
 | **Phương án AI-1 (Ưu tiên):** Google Gemini API (`gemini-2.5-flash` / `gemini-2.0-flash`) | Có gói miễn phí (Free Tier) trên Google AI Studio với giới hạn số lượt/phút (RPM) và lượt/ngày (RPD) | **0 VNĐ** | Hỗ trợ tiếng Việt tốt, tốc độ phản hồi nhanh (< 60s theo `NFR-PERF-01`). **Bắt buộc** tuân thủ `NFR-SEC-01` (không gửi dữ liệu cá nhân học sinh vì gói miễn phí có thể dùng dữ liệu để cải thiện dịch vụ theo điều khoản nhà cung cấp). |
 | **Phương án AI-2 (Dự phòng):** OpenAI API (`gpt-4o-mini`) hoặc nhà cung cấp trả theo token | Trả trước tối thiểu (`$5` nạp ban đầu; đơn giá thực tế ~$0,15/1M input tokens và ~$0,60/1M output tokens) | **~0,25 USD (~6.500 VNĐ)** tiêu thụ thực tế *(cần nạp tối thiểu ~$5 ≈ 130.000 VNĐ)* | Ổn định cao, API không dùng dữ liệu để huấn luyện mặc định; chỉ dùng nếu Phương án AI-1 bị giới hạn quota vào sát ngày demo. |
+
+---
+
+## 5. Tổng hợp ngân sách và quỹ dự phòng
+
+| Khoản mục | Kịch bản 1: Baseline (100% Free Tier / Local Demo) | Kịch bản 2: Dự phòng (Có dùng gói trả phí / VPS demo) | Điều kiện kích hoạt |
+| :--- | :-: | :-: | :--- |
+| 1. Chi phí nhân lực thực hiện (320,3 giờ) | 0 VNĐ | 0 VNĐ | Sinh viên tự thực hiện trong học phần |
+| 2. Công cụ phát triển, GitHub, CSDL cục bộ | 0 VNĐ | 0 VNĐ | Sử dụng gói miễn phí và mã nguồn mở |
+| 3. Hạ tầng chạy Demo (`D5`, `D7`) | 0 VNĐ | 120.000 VNĐ | Chỉ thuê VPS 1 tháng nếu mạng/PaaS Free không ổn định |
+| 4. Dịch vụ AI API (~500.000 tokens) | 0 VNĐ | 130.000 VNĐ | Chỉ nạp credit API trả phí nếu hết quota miễn phí |
+| 5. Quỹ dự phòng phát sinh (~10%) | 0 VNĐ | 25.000 VNĐ | Xử lý chênh lệch tỷ giá hoặc tài nguyên bổ sung |
+| **Tổng cộng ngân sách** | **0 VNĐ** | **275.000 VNĐ** *(~55.000 VNĐ/người)* | **Kịch bản 2 chỉ chi khi cả 5 thành viên thống nhất** |
