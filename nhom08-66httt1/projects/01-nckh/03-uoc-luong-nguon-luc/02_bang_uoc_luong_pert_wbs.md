@@ -2,7 +2,7 @@
 
 - **Người phụ trách tệp:** Nguyễn Hải Nam (BA)
 - **Căn cứ WBS:** `01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md` (26 gói cấp cuối); **R/A:** `04_raci_va_kiem_soat_pham_vi.md`; **Issue:** GitHub Issues #1–#28
-- **Phiên bản:** v0.2 – 10/12/2026
+- **Phiên bản:** v0.3 – 14/12/2026
 
 > **Trạng thái số liệu:** Các gói có R là Nguyễn Hải Nam do Nam tự ước lượng (cột "Người ước lượng"). Các gói còn lại là **đề xuất của BA** dựa trên khối lượng đầu ra trong từ điển WBS, và **chờ người R xác nhận hoặc sửa**. Theo hướng dẫn, mỗi người R chịu trách nhiệm số liệu gói của mình. Khi sửa O/M/P, cập nhật lại E, sigma và các dòng tổng ở Mục 3.
 
@@ -24,7 +24,7 @@
 | `1.1.4` | Phân rã WBS ba cấp và lập từ điển cho 26 gói công việc | Dương Việt Anh | Dương Việt Anh | 8 | 12 | 18 | 12,3 | 1,7 | 26 gói, mỗi gói có mô tả/đầu ra/deliverable; đã phải phân rã lại 1 lần (rủi ro làm lại). | Đề xuất – chờ Việt Anh xác nhận | [#5](https://github.com/ThuHoai10/nhom08-66httt1/issues/5) |
 | `1.1.5` | Lập RACI cho 26 gói và quy tắc kiểm soát phạm vi | Nguyễn Cẩm Vân | Nguyễn Thị Thu Hoài | 5 | 8 | 12 | 8,2 | 1,2 | Ma trận 26 dòng × 5 người + bảng RACI cho quy trình CR; cần đồng bộ khi WBS đổi. | Đề xuất – chờ Cẩm Vân xác nhận | [#3](https://github.com/ThuHoai10/nhom08-66httt1/issues/3) |
 | `1.1.6` | Thiết lập quy trình Change Request và sổ theo dõi thay đổi | Nguyễn Lê Anh Vũ | Nguyễn Thị Thu Hoài | 5 | 8 | 12 | 8,2 | 1,2 | Quy trình 8 bước, biểu mẫu CR, sổ theo dõi. | Đề xuất – chờ Anh Vũ xác nhận | [#7](https://github.com/ThuHoai10/nhom08-66httt1/issues/7) |
-| `1.1.7` | Lập kế hoạch mốc, phân công, rủi ro và backlog dự án | Nguyễn Thị Thu Hoài | Nguyễn Thị Thu Hoài | 18 | 24 | 34 | 24,7 | 2,7 | Gồm việc ẩn **họp định kỳ**: khoảng 8 buổi × 0,5 giờ × 5 người = 20 giờ; cộng backlog 26 Issue, sổ rủi ro, cập nhật Project. | Đề xuất – chờ Hoài xác nhận | [#8](https://github.com/ThuHoai10/nhom08-66httt1/issues/8) |
+| `1.1.7` | Lập kế hoạch mốc, phân công, rủi ro và backlog dự án | Nguyễn Thị Thu Hoài | Nguyễn Thị Thu Hoài | 20 | 24 | 34 | 25,0 | 2,3 | Hoài xác nhận effort họp định kỳ là **20 person-hours** (8 buổi × 0,5 giờ × 5 người). O được nâng từ 18 lên 20 vì không thể thấp hơn phần họp đã xác nhận; M/P vẫn là đề xuất của BA, chờ R rà soát. | O và effort họp do Nguyễn Thị Thu Hoài xác nhận; M/P chờ R xác nhận | [#8](https://github.com/ThuHoai10/nhom08-66httt1/issues/8) |
 | `1.2.1` | Tổng hợp tài liệu nghiên cứu và giải pháp AI hỗ trợ giáo viên | Nguyễn Hải Nam | Nguyễn Hải Nam | 6 | 9 | 14 | 9,3 | 1,3 | Hồi cứu: `04_tong_hop_tai_lieu_nghien_cuu.md` – 9 nguồn (3 nhóm), mỗi nguồn có nội dung và giới hạn; khoảng 1 giờ/nguồn gồm tìm, đọc, ghi chú. | Nguyễn Hải Nam ước lượng | [#9](https://github.com/ThuHoai10/nhom08-66httt1/issues/9) |
 | `1.2.2` | Khảo sát nhu cầu và khó khăn của giáo viên phổ thông | Nguyễn Hải Nam | Nguyễn Hải Nam | 8 | 12 | 20 | 12,7 | 2,0 | Công cụ (19 câu hỏi, kịch bản phỏng vấn) đã có: khoảng 4 giờ. Còn lại: liên hệ, thu thập 3–5 giáo viên × khoảng 1 giờ, tổng hợp và ẩn danh. **P cao** vì rủi ro không tiếp cận được giáo viên. | Nguyễn Hải Nam ước lượng | [#10](https://github.com/ThuHoai10/nhom08-66httt1/issues/10) |
 | `1.2.3` | Đặc tả yêu cầu chức năng và phi chức năng có truy vết | Nguyễn Hải Nam | Nguyễn Hải Nam | 8 | 12 | 18 | 12,3 | 1,7 | Hồi cứu: `01_dac_ta_yeu_cau.md` – 42 yêu cầu có mã, nguồn, ưu tiên, tiêu chí kiểm tra; cộng 1 buổi nhóm rà soát ưu tiên (C: 4 người). | Nguyễn Hải Nam ước lượng | [#11](https://github.com/ThuHoai10/nhom08-66httt1/issues/11) |
@@ -45,27 +45,45 @@
 | `1.5.3` | Đánh giá chất lượng, giới hạn AI và tổng hợp cải tiến | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | 6 | 10 | 16 | 10,3 | 1,7 | Chấm đầu ra AI theo tiêu chí, có thể xin phản hồi giáo viên đã khảo sát. | Đề xuất – chờ Cẩm Vân xác nhận | [#27](https://github.com/ThuHoai10/nhom08-66httt1/issues/27) |
 | `1.5.4` | Hoàn thiện báo cáo, hướng dẫn, demo và bàn giao | Nguyễn Lê Anh Vũ | Nguyễn Thị Thu Hoài | 16 | 22 | 34 | 23,0 | 3,0 | Báo cáo PDF, slide, hướng dẫn chạy, 1–2 lần diễn tập demo (việc ẩn); nhiều người tham gia. | Đề xuất – chờ Anh Vũ xác nhận | [#28](https://github.com/ThuHoai10/nhom08-66httt1/issues/28) |
 
+### 2.1. Cảnh báo các gói có độ bất định cao
+
+Để ưu tiên rà soát, tạm gắn cờ gói có `sigma ≥ 2,0 giờ` hoặc khoảng `P − O ≥ 12 giờ`. Đây là ngưỡng sàng lọc đề xuất cho nhóm, không phải tiêu chuẩn thống kê bắt buộc; các R rà lại khi xác nhận O/M/P.
+
+| WBS / Issue | sigma / P−O | Lý do cần theo dõi | Hành động giảm rủi ro đề xuất |
+|---|---:|---|---|
+| `1.1.7` / #8 | 2,3 / 14 giờ | Phụ thuộc số giờ họp và khối lượng điều phối/backlog | Rà mốc và effort sau các buổi họp; theo dõi backlog và rủi ro định kỳ. |
+| `1.2.2` / #10 | 2,0 / 12 giờ | Khó tiếp cận giáo viên khảo sát | Liên hệ sớm; chuẩn bị phương án thay thế và xin GVHD chấp thuận nếu thiếu mẫu. |
+| `1.4.1` / #17 | 2,0 / 12 giờ | Khác biệt môi trường phát triển giữa máy thành viên | Dựng khung và kiểm tra chạy sớm trên môi trường nhóm thống nhất. |
+| `1.4.2` / #18 | 3,0 / 18 giờ | Nhiều form/trạng thái giao diện | Duyệt wireframe và làm luồng chính trước; chia sẻ component và rà theo mốc. |
+| `1.4.3` / #19 | 2,3 / 14 giờ | Prompt/đầu ra AI có thể cần nhiều vòng chỉnh | Chốt tiêu chí đầu ra và thử prompt sớm trên dữ liệu giả lập. |
+| `1.4.4` / #20 | 2,0 / 12 giờ | Tạo nội dung bài giảng phụ thuộc chất lượng luồng AI chung | Tái sử dụng khung đã kiểm chứng từ luồng đầu; lưu ca thử. |
+| `1.4.5` / #21 | 2,0 / 12 giờ | Gợi ý hoạt động cần cấu trúc nội dung phù hợp | Chốt mẫu đầu ra và tiêu chí QA trước khi tích hợp. |
+| `1.4.6` / #22 | 2,7 / 16 giờ | Tích hợp CRUD, đăng nhập và các luồng tạo bản nháp | Kiểm tra tích hợp theo từng thao tác; giữ người dự phòng review. |
+| `1.4.7` / #23 | 2,7 / 16 giờ | API có thể timeout, hết quota hoặc lỗi cấu hình | Spike API sớm; kiểm thử timeout/quota và chuẩn bị mock/local fallback. |
+| `1.5.2` / #26 | 2,0 / 12 giờ | Có thể phát sinh sửa lỗi và hồi quy sau test | Ưu tiên test case theo rủi ro; dành khoảng thời gian cho ít nhất một vòng hồi quy. |
+| `1.5.4` / #28 | 3,0 / 18 giờ | Báo cáo, hướng dẫn, slide và demo cần đồng bộ | Chốt dàn ý sớm; khóa bản demo và dành thời gian diễn tập/bàn giao. |
+
 ## 3. Tổng hợp Bottom-Up
 
 Độ lệch chuẩn của một nhóm gói tính theo `sigma_nhóm = √(Σ sigma²)` (giả định các gói độc lập).
 
-| Hạng mục WBS cấp 2 | Số gói | Tổng E (giờ) | sigma nhóm | Đối chiếu tệp `05` (giờ) |
-|---|:-:|---:|---:|---:|
-| `1.1` – Khởi tạo và quản lý phạm vi | 7 | 74,0 | 3,9 | 62 |
-| `1.2` – Nghiên cứu và đặc tả yêu cầu | 4 | 40,7 | 3,1 | 56 |
-| `1.3` – Phân tích và thiết kế giải pháp | 4 | 40,2 | 3,0 | 64 |
-| `1.4` – Xây dựng prototype Web tích hợp AI | 7 | 110,0 | 6,4 | 128 |
-| `1.5` – Kiểm thử, đánh giá và bàn giao | 4 | 55,3 | 4,2 | 56 |
-| **Tổng E dự án** | **26** | **320,2** | **9,6** | **366** |
+| Hạng mục WBS cấp 2 | Số gói | Tổng E (giờ) | sigma nhóm |
+|---|:-:|---:|---:|
+| `1.1` – Khởi tạo và quản lý phạm vi | 7 | 74,3 | 3,7 |
+| `1.2` – Nghiên cứu và đặc tả yêu cầu | 4 | 40,7 | 3,1 |
+| `1.3` – Phân tích và thiết kế giải pháp | 4 | 40,2 | 3,0 |
+| `1.4` – Xây dựng prototype Web tích hợp AI | 7 | 110,0 | 6,4 |
+| `1.5` – Kiểm thử, đánh giá và bàn giao | 4 | 55,3 | 4,2 |
+| **Tổng E dự án** | **26** | **320,5** | **9,5** |
 
 | Chỉ tiêu | Giá trị | Phép tính |
 |---|---:|---|
-| Tổng E | 320,2 giờ | Cộng E của 26 gói |
-| Dự phòng rủi ro **15%** (đề xuất, chờ nhóm thống nhất trong khoảng 10–20%) | 48,0 giờ | 320,2 × 15% |
-| **Tổng effort gồm dự phòng** | **368,2 giờ** | 320,2 + 48,0 |
-| Khoảng tin cậy ~95% của tổng E (E ± 2·sigma) | 301,0 – 339,3 giờ | sigma tổng = 9,6 |
+| Tổng E | 320,5 giờ | Cộng E chưa làm tròn của 26 gói; từng dòng hiển thị 1 chữ số thập phân |
+| Dự phòng rủi ro **15%** (đề xuất, chờ nhóm thống nhất trong khoảng 10–20%) | 48,1 giờ | 320,5 × 15% |
+| **Tổng effort gồm dự phòng** | **368,6 giờ** | 320,5 + 48,1 |
+| Khoảng tin cậy ~95% của tổng E (E ± 2·sigma) | 301,5 – 339,5 giờ | sigma tổng = 9,5 |
 
-**Nhận xét:** Tổng E (320,2 giờ) thấp hơn mức nền 366 giờ của tệp `05_du_toan_chi_phi_va_ha_tang.md`, nhưng **tổng gồm dự phòng 15% (368,2 giờ) gần như trùng** với mức đó. Theo từng hạng mục: `1.1` cao hơn tệp `05` vì PERT gắn phần họp định kỳ vào `1.1.7`; `1.2`–`1.4` thấp hơn, một phần vì tệp `05` gộp cả kiểm thử vào giai đoạn `1.4`, trong khi PERT tính kiểm thử ở `1.5`. Người phụ trách tệp `05` cần đối chiếu lại sau khi các R xác nhận số liệu.
+**Nhận xét:** Tổng hiện tính từ O/M/P là 320,5 giờ trước dự phòng. File `05` cần dùng cùng tổng này; mọi tổng theo thành viên/hạng mục làm tròn riêng có thể lệch 0,1 giờ so với tổng tính từ số chưa làm tròn. Effort từng gói vẫn là đề xuất cho tới khi người R xác nhận.
 
 ### 3.1. Tổng E theo người R (đầu vào cho tệp `03` – cân bằng nguồn lực)
 
@@ -73,13 +91,15 @@ E của gói có nhiều người tham gia được tính trọn cho người R.
 
 | Thành viên | Gói WBS có tên ở cột R | Số gói | Tổng E (giờ) |
 |---|---|:-:|---:|
-| Nguyễn Thị Thu Hoài | `1.1.2`, `1.1.7` | 2 | 33,0 |
+| Nguyễn Thị Thu Hoài | `1.1.2`, `1.1.7` | 2 | 33,3 |
 | Nguyễn Hải Nam | `1.1.3`, `1.2.1`, `1.2.2`, `1.2.3`, `1.2.4`, `1.3.1` | 6 | 57,2 |
 | Dương Việt Anh | `1.1.4`, `1.3.3`, `1.3.4`, `1.4.1`, `1.4.4`, `1.4.5`, `1.4.7` | 7 | 87,5 |
 | Nguyễn Cẩm Vân | `1.1.5`, `1.5.1`, `1.5.2`, `1.5.3` | 4 | 40,5 |
 | Nguyễn Lê Anh Vũ | `1.1.1`, `1.1.6`, `1.3.2`, `1.4.2`, `1.4.3`, `1.4.6`, `1.5.4` | 7 | 102,0 |
 
-> Với kịch bản capacity **minh họa** 45 giờ/người tại tệp `01`, ba người R (Nguyễn Hải Nam, Dương Việt Anh, Nguyễn Lê Anh Vũ) có tổng E vượt 45 giờ, kể cả khi chưa trừ phần phối hợp của người khác. Kết luận quá tải, cũng như phương án leveling/smoothing, thuộc tệp `03_danh_gia_va_can_bang_nguon_luc.md` (Dương Việt Anh) và chỉ đưa ra sau khi từng người xác nhận giờ rảnh thực tế.
+| **Tổng** |  | **26** | **320,5** |
+
+> Demand này dùng tổng E đã làm tròn theo từng thành viên; capacity mới trong tệp `01` là kịch bản 27 giờ/người trong 6 tuần, chưa được từng người xác nhận. Tệp `03_danh_gia_va_can_bang_nguon_luc.md` cần đồng bộ và không coi phân bổ/leveling là quyết định chính thức cho tới khi nhóm xác nhận.
 
 ## 4. Công việc ẩn cần gắn với gói WBS
 
@@ -87,7 +107,7 @@ WBS mới không còn gói "Theo dõi tiến độ" riêng, nên phần họp v�
 
 | Công việc ẩn | Gói WBS nhận effort | Đã tính trong PERT? | Căn cứ / ghi chú |
 |---|---|---|---|
-| Họp định kỳ và cập nhật tiến độ | `1.1.7` | [x] | Khoảng 8 buổi × 0,5 giờ × 5 người = 20 giờ, nằm trong M = 24 giờ |
+| Họp định kỳ và cập nhật tiến độ | `1.1.7` | [x] | Hoài xác nhận 8 buổi × 0,5 giờ × 5 người = 20 person-hours; nằm trong O = 20 và M = 24 giờ |
 | Thu thập/làm sạch tài liệu và dữ liệu khảo sát | `1.2.1`–`1.2.2` | [x] | 9 nguồn khoảng 1 giờ/nguồn; 3–5 giáo viên khoảng 1 giờ/người + tổng hợp, ẩn danh |
 | Rà soát, xác nhận ưu tiên yêu cầu | `1.2.3` | [x] | 1 buổi nhóm khoảng 1 giờ × 4 người C |
 | Tích hợp hệ thống | `1.4.6`, `1.4.7` | [x] | Ghép giao diện – backend – AI – CSDL |
@@ -149,3 +169,4 @@ Hai Issue này không được cộng vào effort ở Mục 2–3.
 |---|---|---|---|
 | v0.1 | 09/12/2026 | Khung mẫu theo WBS cũ | Nguyễn Hải Nam |
 | v0.2 | 10/12/2026 | Đồng bộ 26 gói WBS mới và RACI; ghép Issue; điền PERT (gói của Nam: tự ước lượng; gói khác: đề xuất); tổng hợp bottom-up và dự phòng; chỉ ra 2 Issue chênh lệch | Nguyễn Hải Nam |
+| v0.3 | 14/12/2026 | Cập nhật effort họp 1.1.7 theo xác nhận của R; tính lại E, sigma, tổng và dự phòng; các R khác vẫn chờ xác nhận | Nguyễn Thị Thu Hoài / Nguyễn Hải Nam |

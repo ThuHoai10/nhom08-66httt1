@@ -4,7 +4,7 @@
 - **Học phần:** Quản lý dự án công nghệ thông tin (QLDACNTT)
 - **Đề tài:** Nghiên cứu và xây dựng nền tảng Web tích hợp AI hỗ trợ giáo viên phổ thông soạn kế hoạch bài dạy, bài giảng và hoạt động chuyên môn
 - **Người phụ trách:** Nguyễn Lê Anh Vũ (`Zenom3224` – Thành viên Dev/Docs)
-- **Căn cứ:** `02_tuyen_bo_pham_vi.md` (Mục 5, Mục 6), `03_wbs_phan_ra_cong_viec.md`, `01_dac_ta_yeu_cau.md` (`NFR-SEC-02`, `NFR-AI-05`), `03_phan_cong_va_can_bang_tai.md` (tổng ước lượng PERT 320,3 giờ)
+- **Căn cứ:** `02_tuyen_bo_pham_vi.md` (Mục 5, Mục 6), `03_wbs_phan_ra_cong_viec.md`, `01_dac_ta_yeu_cau.md` (`NFR-SEC-02`, `NFR-AI-05`), `02_bang_uoc_luong_pert_wbs.md` (tổng E PERT 320,5 giờ, còn chờ R xác nhận)
 
 > **Trạng thái tài liệu:** Bản dự thảo `v0.1` (ngày 14/12/2026) phục vụ Task 03. Các lựa chọn công nghệ triển khai và nhà cung cấp API AI là **phương án đề xuất**, chờ Tech Lead (`Dương Việt Anh`) và cả nhóm chốt tại gói WBS `1.3.4` (Issue `#16`).
 
@@ -22,35 +22,18 @@ Theo tuyên bố phạm vi (`02_tuyen_bo_pham_vi.md`, Mục 6), dự án tuân t
 
 ## 2. Dự toán nguồn lực nhân sự (Effort & Chi phí quy đổi)
 
-Tổng khối lượng ước lượng kỳ vọng theo phương pháp PERT cho 26 gói WBS là **320,3 giờ công** (`person-hours`), phân bổ trong khoảng 10 tuần học phần (trung bình ~6,4 giờ/tuần/thành viên, phù hợp giả định 6–8 giờ/tuần tại `02_tuyen_bo_pham_vi.md`):
+Tổng khối lượng ước lượng kỳ vọng theo PERT cho 26 gói WBS hiện là **320,5 giờ công** (`person-hours`), còn chờ phần lớn R xác nhận. Khoảng thực hiện dự kiến trong file `01` là 6 tuần; nếu chia đều, nhu cầu trung bình tương đương 10,7 giờ công/tuần/thành viên. Đây cao hơn giả định capacity hiện tại 6 giờ rảnh/tuần/người sau khi áp dụng Focus Factor 0,75, nên cần nhóm rà tính khả thi; số giờ không được hiểu là lịch đã cam kết.
 
 | STT | Thành viên | Vai trò | Số gói WBS (R) | Tổng giờ PERT $E$ (giờ) | Tỷ trọng (%) | Chi phí tiền mặt (VNĐ) | Chi phí cơ hội tham chiếu* (VNĐ) |
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: |
-| 1 | Nguyễn Thị Thu Hoài | Nhóm trưởng (PM) | 2 | 33,0 | 10,3% | 0 | 1.650.000 |
-| 2 | Nguyễn Hải Nam | Business Analyst (BA) | 6 | 57,1 | 17,8% | 0 | 2.855.000 |
-| 3 | Dương Việt Anh | Tech Lead | 7 | 87,6 | 27,3% | 0 | 4.380.000 |
+| 1 | Nguyễn Thị Thu Hoài | Nhóm trưởng (PM) | 2 | 33,3 | 10,4% | 0 | 1.665.000 |
+| 2 | Nguyễn Hải Nam | Business Analyst (BA) | 6 | 57,2 | 17,8% | 0 | 2.860.000 |
+| 3 | Dương Việt Anh | Tech Lead | 7 | 87,5 | 27,3% | 0 | 4.375.000 |
 | 4 | Nguyễn Cẩm Vân | QA / Risk | 4 | 40,5 | 12,6% | 0 | 2.025.000 |
-| 5 | Nguyễn Lê Anh Vũ | Dev / Docs | 7 | 102,1 | 31,9% | 0 | 5.105.000 |
-| **Tổng** | **5 thành viên** | | **26** | **320,3** | **100%** | **0** | **16.015.000** |
+| 5 | Nguyễn Lê Anh Vũ | Dev / Docs | 7 | 102,0 | 31,8% | 0 | 5.100.000 |
+| **Tổng** | **5 thành viên** | | **26** | **320,5** | **100%** | **0** | **16.025.000** |
 
-*\*Ghi chú:* Mức đơn giá giả định `50.000 VNĐ/giờ` (mức tham chiếu thực tập sinh/sinh viên CNTT) chỉ dùng để lượng hóa quy mô công sức thực hiện đồ án, **không phải khoản chi thực tế**. Tải công việc của Dev/Docs (`102,1 giờ`) và Tech Lead (`87,6 giờ`) đang cao hơn mức trung bình `64,1 giờ/người`, nhóm sẽ rà soát cân bằng tải trước khi bước vào giai đoạn `1.4`.
-
----
-
-## 2. Dự toán nguồn lực nhân sự (Effort & Chi phí quy đổi)
-
-Tổng khối lượng ước lượng kỳ vọng theo phương pháp PERT cho 26 gói WBS là **320,3 giờ công** (`person-hours`), phân bổ trong khoảng 10 tuần học phần (trung bình ~6,4 giờ/tuần/thành viên, phù hợp giả định 6–8 giờ/tuần tại `02_tuyen_bo_pham_vi.md`):
-
-| STT | Thành viên | Vai trò | Số gói WBS (R) | Tổng giờ PERT $E$ (giờ) | Tỷ trọng (%) | Chi phí tiền mặt (VNĐ) | Chi phí cơ hội tham chiếu* (VNĐ) |
-| :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: |
-| 1 | Nguyễn Thị Thu Hoài | Nhóm trưởng (PM) | 2 | 33,0 | 10,3% | 0 | 1.650.000 |
-| 2 | Nguyễn Hải Nam | Business Analyst (BA) | 6 | 57,1 | 17,8% | 0 | 2.855.000 |
-| 3 | Dương Việt Anh | Tech Lead | 7 | 87,6 | 27,3% | 0 | 4.380.000 |
-| 4 | Nguyễn Cẩm Vân | QA / Risk | 4 | 40,5 | 12,6% | 0 | 2.025.000 |
-| 5 | Nguyễn Lê Anh Vũ | Dev / Docs | 7 | 102,1 | 31,9% | 0 | 5.105.000 |
-| **Tổng** | **5 thành viên** | | **26** | **320,3** | **100%** | **0** | **16.015.000** |
-
-*\*Ghi chú:* Mức đơn giá giả định `50.000 VNĐ/giờ` (mức tham chiếu thực tập sinh/sinh viên CNTT) chỉ dùng để lượng hóa quy mô công sức thực hiện đồ án, **không phải khoản chi thực tế**. Tải công việc của Dev/Docs (`102,1 giờ`) và Tech Lead (`87,6 giờ`) đang cao hơn mức trung bình `64,1 giờ/người`, nhóm sẽ rà soát cân bằng tải trước khi bước vào giai đoạn `1.4`.
+*Ghi chú:* Mức đơn giá giả định `50.000 VNĐ/giờ` chỉ dùng để lượng hóa quy mô công sức, **không phải khoản chi thực tế**. Effort giữa các thành viên đang lệch; Dev/Docs (`102,0 giờ`) và Tech Lead (`87,5 giờ`) cao hơn mức trung bình khoảng `64,1 giờ/người`. Nhóm cần rà soát sau khi các R xác nhận PERT và giờ khả dụng.
 
 ---
 
@@ -76,6 +59,8 @@ Nhóm đề xuất 2 phương án hạ tầng chạy demo để Tech Lead và c�
 | **Phương án A (Ưu tiên – Baseline):** Localhost hoặc PaaS Free Tier | Chạy trực tiếp trên máy tính khi demo (theo cam kết `D5`), hoặc deploy miễn phí: **Vercel** (Frontend) + **Render / Railway Free** (Backend FastAPI) + **Neon / Supabase Free** (PostgreSQL) | Chi phí `0 VNĐ`, đúng ràng buộc ngân sách, đủ cho 1–3 tài khoản demo | Render Free tự ngủ sau 15 phút không truy cập (cold start 30–50 giây); Neon/Supabase giới hạn ~500 MB lưu trữ | **0 VNĐ** |
 | **Phương án B (Dự phòng):** Thuê VPS tối thiểu 1 tháng cuối kỳ | 1 VPS cấu hình cơ bản (1–2 vCPU, 1–2 GB RAM, 20 GB SSD) chạy Docker Compose (Frontend + FastAPI + PostgreSQL) trong 30 ngày nghiệm thu | Không bị cold start khi trình bày trực tiếp trước giảng viên, chủ động cấu hình | Phát sinh chi phí thuê máy chủ 1 tháng (~100.000 – 150.000 VNĐ) | **100.000 – 150.000 VNĐ** |
 
+> Các mức phí tại bảng này và kịch bản ngân sách bên dưới chỉ là **dự trù sơ bộ để lập kế hoạch**, chưa phải báo giá hoặc giá đã được kiểm tra tại thời điểm mua. Tech Lead cần xác minh nhà cung cấp, cấu hình, hạn mức và giá hiện hành; nhóm phải thống nhất trước khi phát sinh chi phí.
+
 ---
 
 ## 4. Dự toán chi phí dịch vụ AI (LLM API)
@@ -89,30 +74,30 @@ Mỗi lượt gọi AI cho 3 luồng (Kế hoạch bài dạy, Bài giảng, Ho�
 
 | Giai đoạn sử dụng | Số lượt gọi ước tính | Tổng token ước tính | Ghi chú |
 | :--- | :-: | :-: | :--- |
-| Phát triển và tinh chỉnh Prompt (`1.4.3`–`1.4.7`) | 80 – 120 lượt | ~250.000 tokens | Thử nghiệm 3 luồng và xử lý lỗi/timeout |
-| Kiểm thử chức năng & đánh giá chất lượng (`1.5.1`–`1.5.3`) | 40 – 60 lượt | ~125.000 tokens | Tối thiểu 10 test case + kiểm thử hồi quy |
-| Demo và dự phòng buổi báo cáo (`1.5.4`) | 20 – 30 lượt | ~65.000 tokens | Trình bày trực tiếp 3 luồng chính |
-| **Tổng cộng toàn dự án** | **140 – 210 lượt** | **~440.000 – 500.000 tokens** | Rất thấp so với hạn mức thử nghiệm phổ biến |
+| Phát triển và tinh chỉnh Prompt (`1.4.3`–`1.4.7`) | 80 – 120 lượt | ~200.000 – 300.000 tokens | 2.500 tokens/lượt; thử nghiệm 3 luồng và xử lý lỗi/timeout |
+| Kiểm thử chức năng & đánh giá chất lượng (`1.5.1`–`1.5.3`) | 40 – 60 lượt | ~100.000 – 150.000 tokens | 2.500 tokens/lượt; tối thiểu 10 test case + kiểm thử hồi quy |
+| Demo và dự phòng buổi báo cáo (`1.5.4`) | 20 – 30 lượt | ~50.000 – 75.000 tokens | 2.500 tokens/lượt; trình bày trực tiếp 3 luồng chính |
+| **Tổng cộng toàn dự án** | **140 – 210 lượt** | **~350.000 – 525.000 tokens** | Kịch bản ngân sách làm tròn khoảng 500.000 tokens |
 
 ### 4.2. So sánh phương án nhà cung cấp AI (đề xuất cho gói `1.3.4`)
 
 | Nhà cung cấp / Mô hình đề xuất | Gói cước & Hạn mức | Chi phí ước tính cho ~500.000 tokens | Lưu ý kỹ thuật & Ranh giới dữ liệu (`02_dau_vao_dau_ra...`) |
 | :--- | :--- | :-: | :--- |
-| **Phương án AI-1 (Ưu tiên):** Google Gemini API (`gemini-2.5-flash` / `gemini-2.0-flash`) | Có gói miễn phí (Free Tier) trên Google AI Studio với giới hạn số lượt/phút (RPM) và lượt/ngày (RPD) | **0 VNĐ** | Hỗ trợ tiếng Việt tốt, tốc độ phản hồi nhanh (< 60s theo `NFR-PERF-01`). **Bắt buộc** tuân thủ `NFR-SEC-01` (không gửi dữ liệu cá nhân học sinh vì gói miễn phí có thể dùng dữ liệu để cải thiện dịch vụ theo điều khoản nhà cung cấp). |
-| **Phương án AI-2 (Dự phòng):** OpenAI API (`gpt-4o-mini`) hoặc nhà cung cấp trả theo token | Trả trước tối thiểu (`$5` nạp ban đầu; đơn giá thực tế ~$0,15/1M input tokens và ~$0,60/1M output tokens) | **~0,25 USD (~6.500 VNĐ)** tiêu thụ thực tế *(cần nạp tối thiểu ~$5 ≈ 130.000 VNĐ)* | Ổn định cao, API không dùng dữ liệu để huấn luyện mặc định; chỉ dùng nếu Phương án AI-1 bị giới hạn quota vào sát ngày demo. |
+| **Phương án AI-1 (Ưu tiên, chưa chốt):** Google Gemini API (mô hình Flash phù hợp tại thời điểm triển khai) | Free Tier có giới hạn RPM/RPD và điều khoản sử dụng cần kiểm tra lại trước khi chốt | **Dự kiến 0 VNĐ** | Tech Lead cần kiểm tra giá, quota, phiên bản model và chính sách dữ liệu hiện hành; không gửi dữ liệu cá nhân học sinh. |
+| **Phương án AI-2 (Dự phòng, chưa chốt):** OpenAI API hoặc nhà cung cấp trả theo token | Tính theo giá input/output và mức nạp tối thiểu tại thời điểm nhóm chọn | **Chưa chốt** | Cập nhật đơn giá/chi phí theo trang giá chính thức khi quyết định nhà cung cấp; chỉ kích hoạt nếu nhóm thống nhất ngân sách. |
 
 ---
 
 ## 5. Tổng hợp ngân sách và quỹ dự phòng
 
-| Khoản mục | Kịch bản 1: Baseline (100% Free Tier / Local Demo) | Kịch bản 2: Dự phòng (Có dùng gói trả phí / VPS demo) | Điều kiện kích hoạt |
+| Khoản mục | Kịch bản 1: Baseline (100% Free Tier / Local Demo) | Kịch bản 2: Dự phòng (dự trù sơ bộ, chưa xác minh giá) | Điều kiện kích hoạt |
 | :--- | :-: | :-: | :--- |
-| 1. Chi phí nhân lực thực hiện (320,3 giờ) | 0 VNĐ | 0 VNĐ | Sinh viên tự thực hiện trong học phần |
+| 1. Chi phí nhân lực thực hiện (320,5 giờ) | 0 VNĐ | 0 VNĐ | Sinh viên tự thực hiện trong học phần |
 | 2. Công cụ phát triển, GitHub, CSDL cục bộ | 0 VNĐ | 0 VNĐ | Sử dụng gói miễn phí và mã nguồn mở |
-| 3. Hạ tầng chạy Demo (`D5`, `D7`) | 0 VNĐ | 120.000 VNĐ | Chỉ thuê VPS 1 tháng nếu mạng/PaaS Free không ổn định |
-| 4. Dịch vụ AI API (~500.000 tokens) | 0 VNĐ | 130.000 VNĐ | Chỉ nạp credit API trả phí nếu hết quota miễn phí |
-| 5. Quỹ dự phòng phát sinh (~10%) | 0 VNĐ | 25.000 VNĐ | Xử lý chênh lệch tỷ giá hoặc tài nguyên bổ sung |
-| **Tổng cộng ngân sách** | **0 VNĐ** | **275.000 VNĐ** *(~55.000 VNĐ/người)* | **Kịch bản 2 chỉ chi khi cả 5 thành viên thống nhất** |
+| 3. Hạ tầng chạy Demo (`D5`, `D7`) | 0 VNĐ | ~120.000 VNĐ | Mức giữa của khoảng 100.000–150.000 VNĐ; chỉ thuê VPS nếu phương án miễn phí không đáp ứng và nhóm duyệt |
+| 4. Dịch vụ AI API (~500.000 tokens) | 0 VNĐ nếu Free Tier đáp ứng | ~130.000 VNĐ dự trù | Khoản giữ chỗ, chưa quy đổi từ bảng giá nhà cung cấp; chỉ chi sau khi xác minh giá/quota và được nhóm duyệt |
+| 5. Quỹ dự phòng phát sinh (~10%) | 0 VNĐ | ~25.000 VNĐ | Tạm tính 10% của khoản dự phòng VPS/API 250.000 VNĐ |
+| **Tổng cộng ngân sách dự trù** | **0 VNĐ** | **~275.000 VNĐ** *(~55.000 VNĐ/người)* | **Ước tính sơ bộ, không phải ngân sách đã duyệt; chỉ chi khi cả 5 thành viên thống nhất** |
 
 ---
 
@@ -130,7 +115,7 @@ Liên kết trực tiếp với rủi ro **`R-04`** trong `03_phan_cong_va_can_b
 
 ## 7. Checklist kiểm tra và xác nhận phiên bản
 
-- [x] Khớp tổng số giờ công PERT `320,3 giờ` cho 26 gói WBS trong hồ sơ nhóm.
+- [x] Dùng tổng số giờ công PERT hiện tại `320,5 giờ` cho 26 gói WBS; R vẫn cần xác nhận số liệu trước khi chốt dự toán.
 - [x] Phản ánh đúng ràng buộc ngân sách `0 VNĐ` (ưu tiên Free Tier) và phạm vi prototype trong `02_tuyen_bo_pham_vi.md`.
 - [x] Đánh dấu rõ các lựa chọn công nghệ/API là **phương án đề xuất**, chưa chốt cứng trước gói `1.3.4`.
 - [x] Bám sát yêu cầu bảo mật khóa API (`NFR-SEC-02`), ranh giới dữ liệu không PII học sinh (`NFR-SEC-01`) và giới hạn token/tần suất (`NFR-AI-05`).

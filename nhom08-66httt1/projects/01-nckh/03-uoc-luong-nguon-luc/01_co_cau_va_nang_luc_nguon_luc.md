@@ -1,15 +1,15 @@
 # 01. Cơ cấu và năng lực nguồn lực
 
-> **Trạng thái:** Bản cơ sở để nhóm xác nhận và hoàn thiện Task03. Nội dung được đối chiếu với baseline Task01 và báo cáo ánh xạ Task02 tại [`bao_cao_anh_xa_github_projects.md`](../02-github-projects/bao_cao_anh_xa_github_projects.md). Vai trò và số gói WBS dưới đây lấy từ RACI; chưa được hiểu là phân công/assignee đã xác nhận trên GitHub Projects.
+> **Trạng thái:** Bản ước lượng nguồn lực Task03 theo dữ liệu nhóm trưởng cung cấp ngày 14/12/2026. Nhóm trưởng xác nhận thời gian dự án kết thúc **02/01/2027**; giờ rảnh và điểm kỹ năng vẫn là giả định kế hoạch, chưa được xác nhận riêng bởi từng thành viên. Đối chiếu WBS với Task01 và ma trận Task02 tại [`02_bang_anh_xa_wbs_issues.md`](../02-github-projects/02_bang_anh_xa_wbs_issues.md).
 
 ## 1. Cơ cấu nguồn lực (RBS)
 
 | RBS | Nguồn lực | Đơn vị cần ghi nhận | Cơ sở hiện tại / việc cần xác nhận |
 |---|---|---|---|
-| 1 | Nhân lực | Person-hours; kỹ năng 1–5; giờ khả dụng/tuần; Focus Factor | 5 thành viên theo vai trò trong danh sách nhóm. Effort phải tính từ PERT ở file `02_bang_uoc_luong_pert_wbs.md`; chưa có tổng effort được xác nhận. |
-| 2 | Hạ tầng và thiết bị | Cấu hình CPU/RAM/GPU; giờ GPU; tháng thuê | Dự kiến dùng máy cá nhân và chạy thử/demo local. Từng thành viên cần xác nhận cấu hình; chỉ thuê hoặc dùng cloud khi giải pháp được chọn yêu cầu. |
-| 3 | Phần mềm, API và dữ liệu | Tài khoản; lượt gọi/token; dung lượng; giấy phép | Git/GitHub, IDE và thư viện mã nguồn mở; nhà cung cấp API AI và nguồn dữ liệu chưa được chốt. Dùng dữ liệu minh họa/ẩn danh, không đưa khóa API lên repository. |
-| 4 | Ngân sách và dự phòng | VNĐ; chi phí trực tiếp; dự phòng 10–20% | Ưu tiên công cụ miễn phí. Trần API, chi phí hosting/khảo sát và dự phòng cần được nhóm xác nhận; chi tiết lập tại `05_du_toan_chi_phi_va_ha_tang.md` nếu nhóm sử dụng file này. |
+| 1 | Nhân lực | Person-hours; kỹ năng 1–5; giờ khả dụng/tuần; Focus Factor | 5 thành viên theo `danhsachnhom.md`; kế hoạch tạm dùng 6 giờ/tuần/người và Focus Factor 0,75. Phải thay bằng số giờ từng người xác nhận trước khi chốt baseline. |
+| 2 | Hạ tầng và thiết bị | Cấu hình CPU/RAM/GPU; giờ GPU; tháng thuê | Phương án đề xuất là dùng laptop cá nhân và chạy demo local; chưa có thông số máy từng thành viên. Chỉ tính GPU/cloud/VPS nếu nhóm chọn phương án cần dùng. |
+| 3 | Phần mềm, API và dữ liệu | Tài khoản; lượt gọi/token; dung lượng; giấy phép | Dùng Git/GitHub và công cụ phát triển dự kiến trong `danhsachnhom.md`; nhà cung cấp API AI và nguồn dữ liệu chưa được nhóm chốt. Chỉ dùng dữ liệu minh họa/ẩn danh; không đưa khóa API hoặc dữ liệu cá nhân học sinh lên repository. |
+| 4 | Ngân sách và dự phòng | VNĐ; chi phí trực tiếp; dự phòng 10–20% | Kịch bản cơ sở ưu tiên công cụ miễn phí và demo local; khoản chi trả phí chỉ phát sinh khi nhóm thống nhất. Đối chiếu dự toán và dự phòng trong `05_du_toan_chi_phi_va_ha_tang.md`. |
 
 ### 1.1. Liên kết với Task02
 
@@ -36,63 +36,70 @@ Vì Task01 chỉ có 26 mã WBS nhưng Issue list có 28 Issue, hiện còn chê
 
 Số gói khác nhau chưa chứng minh tải công việc mất cân bằng. Kết luận tải chỉ được đưa ra sau khi có E theo PERT và giờ khả dụng đã xác nhận; nếu một người vượt ngưỡng, nhóm điều chỉnh effort/phân công RACI cùng người phụ trách và cập nhật nhất quán ở Task02. Hai Issue chênh lệch phải được phân loại riêng, không cộng vào tải WBS cho tới khi xác định chúng là đầu việc in-scope được phê duyệt.
 
-## 2. Quỹ giờ khả dụng (Capacity)
+## 2. Thời gian và quỹ giờ khả dụng (Capacity)
 
-Công thức: `Available Hours = số tuần × giờ rảnh/tuần × Focus Factor`. Chưa có lịch học/thi, lịch cá nhân và ngày bắt đầu/kết thúc được các thành viên xác nhận. Bảng dưới đây là **kịch bản minh họa**, không phải capacity baseline: giả sử 10 tuần, 6 giờ rảnh/tuần/người và Focus Factor `0.75`.
+**Khoảng thực hiện dự kiến:** 23/11/2026–02/01/2027. Nhóm trưởng xác nhận ngày kết thúc là năm 2027. Khoảng này dài **40 ngày trôi qua (5 tuần 5 ngày)**, được tính thành **6 tuần kế hoạch**.
 
-| Thành viên | Vai trò | Số tuần (giả định) | Giờ rảnh/tuần (giả định) | Focus Factor | Available (giả định, giờ) | Cần xác nhận |
+Nhóm trưởng cho biết tuần **21/12–27/12/2026** có thể bận vì thi giữa kỳ, nhưng vẫn có thể làm ít hơn; **thứ Tư và thứ Bảy** cũng là những ngày thường bận học, không phải ngày nghỉ hoàn toàn. Tạm áp dụng lịch này như ràng buộc chung của nhóm; từng thành viên có thể điều chỉnh nếu lịch cá nhân khác. Focus Factor **0,75** được chọn theo thống nhất với nhóm trưởng. Giờ rảnh 6 giờ/tuần/người được giữ từ giả định bản trước và xem là **mức trung bình trong cả giai đoạn**, đã tính đến việc có tuần/ngày bận hơn; đây chưa phải số giờ được từng thành viên xác nhận.
+
+Công thức: `Available Hours = số tuần × giờ rảnh/tuần × Focus Factor`. Focus Factor `0,75` nghĩa là dự kiến khoảng 75% quỹ giờ dành cho dự án trở thành thời gian tập trung hữu ích; phần còn lại dành cho gián đoạn, trao đổi và chuyển đổi giữa các việc.
+
+| Thành viên | Vai trò | Số tuần kế hoạch | Giờ/tuần (giả định) | Focus Factor | Capacity kịch bản (giờ) | Ghi chú lịch |
 |---|---|---:|---:|---:|---:|---|
-| Nguyễn Thị Thu Hoài | PM | 10 | 6 | 0.75 | 45 | Lịch học/thi, thời gian cá nhân, tuần bắt đầu/kết thúc |
-| Nguyễn Hải Nam | BA | 10 | 6 | 0.75 | 45 | Lịch học/thi, thời gian cá nhân, tuần bắt đầu/kết thúc |
-| Dương Việt Anh | Tech Lead | 10 | 6 | 0.75 | 45 | Lịch học/thi, thời gian cá nhân, tuần bắt đầu/kết thúc |
-| Nguyễn Cẩm Vân | QA/Risk | 10 | 6 | 0.75 | 45 | Lịch học/thi, thời gian cá nhân, tuần bắt đầu/kết thúc |
-| Nguyễn Lê Anh Vũ | Dev/Docs | 10 | 6 | 0.75 | 45 | Lịch học/thi, thời gian cá nhân, tuần bắt đầu/kết thúc |
-| **Tổng minh họa** |  |  |  |  | **225** | Không dùng làm số liệu thực tế trước khi từng người xác nhận. |
+| Nguyễn Thị Thu Hoài | PM | 6 | 6 (trung bình, giả định) | 0,75 | 27,0 | Đã tính như mức trung bình; xác nhận lại nếu tuần thi làm giảm nhiều hơn |
+| Nguyễn Hải Nam | BA | 6 | 6 (trung bình, giả định) | 0,75 | 27,0 | Lịch bận chung tạm áp dụng; xác nhận theo lịch cá nhân |
+| Dương Việt Anh | Tech Lead | 6 | 6 (trung bình, giả định) | 0,75 | 27,0 | Lịch bận chung tạm áp dụng; xác nhận theo lịch cá nhân |
+| Nguyễn Cẩm Vân | QA/Risk | 6 | 6 (trung bình, giả định) | 0,75 | 27,0 | Lịch bận chung tạm áp dụng; xác nhận theo lịch cá nhân |
+| Nguyễn Lê Anh Vũ | Dev/Docs | 6 | 6 (trung bình, giả định) | 0,75 | 27,0 | Lịch bận chung tạm áp dụng; xác nhận theo lịch cá nhân |
+| **Tổng kịch bản** |  |  |  |  | **135,0** | Có thể thấp hơn nếu tuần thi giảm giờ rảnh trung bình. |
 
-Chưa tính Utilization vì các giá trị E trong bảng PERT còn phải được từng người ước lượng. Sau khi có E và capacity thực tế, tính `Utilization = tổng E được giao / Available Hours × 100%` cho từng người và theo giai đoạn. Không dùng tỷ lệ số issue thay cho tỷ lệ effort.
+Kế hoạch nên ưu tiên phiên làm việc dài vào các ngày ít vướng lịch học; không mặc định thứ Tư, thứ Bảy hoặc tuần 21–27/12 là không làm được. Nếu giờ rảnh thực tế trung bình thấp hơn 6 giờ/tuần trong giai đoạn thi, cập nhật Capacity bằng số giờ thấp hơn thay vì loại bỏ cả tuần.
+
+Theo PERT hiện tại, nhu cầu toàn dự án khoảng **320,5 giờ**, cao hơn đáng kể so với kịch bản capacity 135 giờ (chênh lệch 185,5 giờ). Mức 6 giờ/tuần được hiểu là trung bình cả giai đoạn, có xét việc tuần thi/ngày học có thể làm giảm giờ làm; nếu giờ thực tế thấp hơn thì khoảng cách sẽ lớn hơn. Kết quả cảnh báo rằng **khung thời gian và giả định 6 giờ/tuần có thể không đủ**; nhóm cần xác nhận lại giờ rảnh hoặc kế hoạch thực hiện.
 
 ## 3. Ma trận kỹ năng (thang 1–5)
 
-Thang tham chiếu: 1 = mới làm quen; 2 = cần hướng dẫn; 3 = làm việc độc lập ở mức cơ bản; 4 = thành thạo; 5 = có thể hướng dẫn người khác. Các điểm `*` là **giá trị khởi tạo theo vai trò**, chưa phải tự đánh giá và chưa đủ căn cứ để chốt năng lực.
+Thang tham chiếu: 1 = mới làm quen; 2 = cần hướng dẫn; 3 = làm việc độc lập ở mức cơ bản; 4 = thành thạo; 5 = có thể hướng dẫn người khác. Theo yêu cầu nhóm trưởng, điểm dưới đây là **ước lượng ban đầu theo vai trò được phân công**, không phải kết quả tự đánh giá hoặc minh chứng kinh nghiệm cá nhân. Task03 checklist yêu cầu lập Skill Matrix và nêu Skill Gap/SPOF; không yêu cầu đính kèm bài tập/dự án cá nhân. Nhóm có thể điều chỉnh điểm nếu thành viên thấy mô tả vai trò chưa phản ánh đúng năng lực.
 
 | Thành viên | PM/điều phối | BA/nghiên cứu | Kiến trúc/backend | Frontend | AI/prompt | QA/rủi ro | Tài liệu/demo |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Nguyễn Thị Thu Hoài (PM) | 3* | 2* | 1* | 1* | 1* | 2* | 3* |
-| Nguyễn Hải Nam (BA) | 2* | 3* | 1* | 1* | 2* | 2* | 3* |
-| Dương Việt Anh (Tech Lead) | 2* | 2* | 3* | 2* | 2* | 2* | 2* |
-| Nguyễn Cẩm Vân (QA/Risk) | 2* | 2* | 1* | 1* | 2* | 3* | 2* |
-| Nguyễn Lê Anh Vũ (Dev/Docs) | 2* | 2* | 2* | 3* | 2* | 2* | 3* |
+| Nguyễn Thị Thu Hoài (PM) | 3 | 2 | 1 | 1 | 1 | 2 | 3 |
+| Nguyễn Hải Nam (BA) | 2 | 3 | 1 | 1 | 2 | 2 | 3 |
+| Dương Việt Anh (Tech Lead) | 2 | 2 | 3 | 2 | 2 | 2 | 2 |
+| Nguyễn Cẩm Vân (QA/Risk) | 2 | 2 | 1 | 1 | 2 | 3 | 2 |
+| Nguyễn Lê Anh Vũ (Dev/Docs) | 2 | 2 | 2 | 3 | 2 | 2 | 3 |
 
-Mỗi thành viên cần tự rà soát điểm của mình và bổ sung căn cứ như môn học, bài tập hoặc sản phẩm đã làm. Không dùng điểm tạm để kết luận một cá nhân có/không có năng lực thực tế.
+Điểm được suy ra từ vai trò để hoàn thiện bản ước lượng; nhóm không gán hoặc bịa minh chứng bài tập/dự án. Nếu giảng viên yêu cầu self-assessment, từng thành viên cần tự xác nhận điểm của mình trước khi dùng ma trận làm baseline.
 
 ### Khoảng trống kỹ năng và điểm nghẽn cần theo dõi
 
-| Rủi ro / điểm nghẽn dự kiến | WBS liên quan | Biện pháp đề xuất |
-|---|---|---|
-| Chưa xác nhận kinh nghiệm tích hợp API AI và đánh giá nội dung | `1.4.3`–`1.4.5`, `1.4.7`, `1.5.3` | Ghép cặp Tech Lead với người thực hiện; QA xây tiêu chí kiểm tra; ghi rõ giới hạn và nguồn tham khảo. |
-| Gói kiến trúc/tích hợp tập trung ở Tech Lead theo RACI | `1.3.3`–`1.3.4`, `1.4.1`, `1.4.4`–`1.4.5`, `1.4.7` | Bố trí người dự phòng cùng rà sơ đồ, hướng dẫn chạy và quy trình xử lý lỗi; xác nhận lại tải sau PERT. |
-| Giao diện, một số luồng AI và tài liệu bàn giao có nhiều đầu việc ở Dev/Docs | `1.3.2`, `1.4.2`–`1.4.3`, `1.4.6`, `1.5.4` | Tech Lead backup kỹ thuật; PM/BA rà tài liệu và nghiệm thu theo checklist; điều chuyển nếu Utilization vượt ngưỡng. |
-| Nghiên cứu/khảo sát/đặc tả tập trung ở BA theo RACI | `1.2.1`–`1.2.4`, `1.3.1` | PM hỗ trợ tiếp cận người tham gia; thành viên dự phòng ghi biên bản và kiểm tra truy vết yêu cầu. |
-| Kiểm thử và đánh giá tập trung ở QA/Risk | `1.5.1`–`1.5.3` | Dev chạy hồi quy theo test case; Tech Lead hỗ trợ phân tích lỗi; thành viên khác rà kết quả trước bàn giao. |
+| Skill Gap / SPOF dự kiến | WBS liên quan | Người dự phòng đề xuất | Hành động hỗ trợ/đào tạo |
+|---|---|---|---|
+| Kiến trúc và tích hợp AI tập trung ở Tech Lead; kỹ năng AI/prompt chưa có người được chấm trên mức cơ bản | `1.3.3`–`1.3.4`, `1.4.1`, `1.4.4`–`1.4.5`, `1.4.7` | Nguyễn Lê Anh Vũ phối hợp Dương Việt Anh | Pair review kiến trúc/API; ghi hướng dẫn chạy, xử lý timeout/quota; Vũ thực hành theo checklist trước khi nhận phần tích hợp độc lập. |
+| Frontend, thao tác bản nháp và một số luồng AI tập trung ở Dev/Docs | `1.3.2`, `1.4.2`–`1.4.3`, `1.4.6`, `1.5.4` | Dương Việt Anh | Chia sẻ cấu trúc giao diện và quy trình build; Tech Lead review PR/tài liệu chạy để có thể hỗ trợ khi Vũ bận. |
+| Khảo sát, truy vết và đặc tả yêu cầu tập trung ở BA | `1.2.1`–`1.2.4`, `1.3.1` | Nguyễn Thị Thu Hoài; Nguyễn Cẩm Vân hỗ trợ rà câu hỏi/dữ liệu | Dùng biểu mẫu chung để ghi nguồn, kết quả và giới hạn; PM hỗ trợ điều phối lịch, QA rà ẩn danh và tiêu chí thu thập. |
+| Kiểm thử và đánh giá chất lượng tập trung ở QA/Risk | `1.5.1`–`1.5.3` | Nguyễn Hải Nam và Nguyễn Lê Anh Vũ | QA hướng dẫn cách chạy test case; BA/Dev chạy hồi quy theo checklist, Vân giữ quyền tổng hợp và kết luận QA. |
+| Điều phối và quyết định quản lý tập trung ở PM | `1.1.2`, `1.1.7` và các quyết định phạm vi | Nguyễn Hải Nam hỗ trợ ghi biên bản/trạng thái | Duy trì log quyết định, mốc và người thay thế khi PM bận; vấn đề phạm vi vẫn theo thẩm quyền RACI/Task01. |
 
-Đây là rủi ro dự kiến dựa trên phân vai, chưa phải kết luận về kỹ năng cá nhân. Xác định Skill Gap/SPOF cuối cùng sau khi thành viên xác nhận ma trận kỹ năng và các gói có rủi ro cao trong PERT.
+Các người dự phòng và hoạt động trên là **đề xuất theo vai trò**, không tự đổi RACI hoặc giao việc chính thức. Nhóm trưởng cần xin ý kiến người liên quan trước khi áp dụng; cập nhật RACI, PERT và Project nếu nhóm thống nhất đổi phân công.
 
 ## 4. Công việc phối hợp và nguồn lực phi nhân lực
 
 Các việc phối hợp cần được tính vào effort của gói tương ứng, tránh bỏ sót hoặc đếm hai lần: họp/điều phối trong `1.1.7`; thu thập tài liệu và khảo sát trong `1.2.1`–`1.2.2`; tích hợp trong `1.4.6`–`1.4.7`; chuẩn bị dữ liệu test, chạy kiểm thử và sửa lỗi trong `1.5.1`–`1.5.3`; báo cáo, hướng dẫn, slide/demo trong `1.5.4`. Người ước lượng ghi rõ phần phối hợp đã tính trong Basis of Estimates ở file PERT.
 
-| Nhóm nguồn lực | Cách xác minh trước khi chốt |
-|---|---|
-| Thiết bị / compute | Ghi CPU, RAM, GPU và khả năng chạy prototype trên máy từng người; chỉ tính giờ GPU/cloud nếu phương án kỹ thuật thực sự cần. |
-| Phần mềm / API | Liệt kê công cụ, giấy phép, tài khoản và hạn mức; xác nhận API AI trước khi ước lượng lượt gọi/token và chi phí. |
-| Dữ liệu | Ghi nguồn, quyền sử dụng, dung lượng và công sức làm sạch/ẩn danh; không mặc định đã có khảo sát hoặc bộ dữ liệu. |
-| Ngân sách | Tách chi phí trực tiếp và dự phòng rủi ro 10–20%; ghi đơn giá/giả định ở tệp dự toán, không tự ghi chi phí đã phát sinh khi chưa có chứng từ. |
+| Nhóm nguồn lực | Baseline/đề xuất hiện có | Việc cần xác nhận |
+|---|---|---|
+| Thiết bị / compute | Dự kiến 5 laptop cá nhân; prototype ưu tiên chạy local, không mặc định cần GPU rời hoặc cloud. | Mỗi người xác nhận khả năng chạy stack dự kiến (React/Vite, Python/FastAPI, PostgreSQL); Tech Lead quyết định nếu cần GPU/cloud. |
+| Phần mềm / API | Git/GitHub, VS Code và phần mềm mã nguồn mở; API AI chưa chốt, dự toán lựa chọn miễn phí làm baseline và phương án trả phí làm dự phòng. | Tech Lead xác nhận nhà cung cấp, hạn mức, phiên bản và chi phí trước khi đưa vào kiến trúc; không commit khóa API. |
+| Dữ liệu | Dùng dữ liệu minh họa/ẩn danh; không dùng dữ liệu cá nhân học sinh. | BA xác nhận nguồn, quyền sử dụng, số lượng và công sức làm sạch; không coi khảo sát là đã có nếu chưa thu thập. |
+| Ngân sách | Dự toán cơ sở ưu tiên 0 VNĐ; chi phí VPS/API chỉ là kịch bản dự phòng trong file `05_du_toan_chi_phi_va_ha_tang.md`. | Nhóm thống nhất mức trần và phê duyệt trước mọi khoản chi; ghi chi phí thực tế khi có chứng từ. |
 
 ## 5. Việc cần xác nhận để hoàn thiện baseline
 
-- Mỗi thành viên xác nhận giờ khả dụng theo tuần sau khi trừ lịch học, lịch thi và bận cá nhân; chốt số tuần và Focus Factor trong khoảng `0.70–0.80`.
-- Mỗi thành viên xác nhận ma trận kỹ năng bằng căn cứ phù hợp; thống nhất người dự phòng cho các gói có điểm nghẽn.
+- Từng thành viên xác nhận số giờ rảnh trung bình thực tế mỗi tuần; riêng tuần 21–27/12 và các ngày thứ Tư/thứ Bảy chỉ giảm giờ khả dụng theo lịch cá nhân, không tính bằng 0 mặc định.
+- Focus Factor `0.75` là giá trị nhóm trưởng đã chọn cho kịch bản; chỉ đổi nếu dữ liệu thực tế của nhóm cho thấy cần điều chỉnh trong khoảng `0.70–0.80`.
+- Ma trận kỹ năng hiện là ước lượng theo vai trò; nếu giảng viên yêu cầu tự đánh giá, từng thành viên xác nhận hoặc đề nghị chỉnh điểm. Nhóm thống nhất các backup đề xuất trước khi dùng làm phân công.
 - Người có tên ở cột R lập O/M/P và Basis of Estimates cho các WBS được giao trong file PERT; nhóm kiểm tra công việc ẩn và tránh đếm trùng effort.
 - Đối chiếu 26 mã với mục công việc Task02; điền link/ID và assignee thực tế sau khi xác minh Project. Báo cáo Task02 hiện chưa xác nhận những trường này.
 - Sau cân bằng tải, cập nhật E và ngày đã thống nhất lên Project; kiểm tra lại Capacity, Utilization và chênh lệch giữa các thành viên trước khi nộp.
-- Xác nhận cấu hình máy, phương án API/dữ liệu và mức chi tối đa; không đưa secret hoặc dữ liệu cá nhân nhạy cảm lên GitHub.
+- Xác nhận khả năng chạy trên laptop, phương án API/dữ liệu và mức chi tối đa; không đưa secret hoặc dữ liệu cá nhân nhạy cảm lên GitHub.
