@@ -34,3 +34,20 @@ Tổng khối lượng ước lượng kỳ vọng theo phương pháp PERT cho 
 | **Tổng** | **5 thành viên** | | **26** | **320,3** | **100%** | **0** | **16.015.000** |
 
 *\*Ghi chú:* Mức đơn giá giả định `50.000 VNĐ/giờ` (mức tham chiếu thực tập sinh/sinh viên CNTT) chỉ dùng để lượng hóa quy mô công sức thực hiện đồ án, **không phải khoản chi thực tế**. Tải công việc của Dev/Docs (`102,1 giờ`) và Tech Lead (`87,6 giờ`) đang cao hơn mức trung bình `64,1 giờ/người`, nhóm sẽ rà soát cân bằng tải trước khi bước vào giai đoạn `1.4`.
+
+---
+
+## 2. Dự toán nguồn lực nhân sự (Effort & Chi phí quy đổi)
+
+Tổng khối lượng ước lượng kỳ vọng theo phương pháp PERT cho 26 gói WBS là **320,3 giờ công** (`person-hours`), phân bổ trong khoảng 10 tuần học phần (trung bình ~6,4 giờ/tuần/thành viên, phù hợp giả định 6–8 giờ/tuần tại `02_tuyen_bo_pham_vi.md`):
+
+| STT | Thành viên | Vai trò | Số gói WBS (R) | Tổng giờ PERT $E$ (giờ) | Tỷ trọng (%) | Chi phí tiền mặt (VNĐ) | Chi phí cơ hội tham chiếu* (VNĐ) |
+| :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: |
+| 1 | Nguyễn Thị Thu Hoài | Nhóm trưởng (PM) | 2 | 33,0 | 10,3% | 0 | 1.650.000 |
+| 2 | Nguyễn Hải Nam | Business Analyst (BA) | 6 | 57,1 | 17,8% | 0 | 2.855.000 |
+| 3 | Dương Việt Anh | Tech Lead | 7 | 87,6 | 27,3% | 0 | 4.380.000 |
+| 4 | Nguyễn Cẩm Vân | QA / Risk | 4 | 40,5 | 12,6% | 0 | 2.025.000 |
+| 5 | Nguyễn Lê Anh Vũ | Dev / Docs | 7 | 102,1 | 31,9% | 0 | 5.105.000 |
+| **Tổng** | **5 thành viên** | | **26** | **320,3** | **100%** | **0** | **16.015.000** |
+
+*\*Ghi chú:* Mức đơn giá giả định `50.000 VNĐ/giờ` (mức tham chiếu thực tập sinh/sinh viên CNTT) chỉ dùng để lượng hóa quy mô công sức thực hiện đồ án, **không phải khoản chi thực tế**. Tải công việc của Dev/Docs (`102,1 giờ`) và Tech Lead (`87,6 giờ`) đang cao hơn mức trung bình `64,1 giờ/người`, nhóm sẽ rà soát cân bằng tải trước khi bước vào giai đoạn `1.4`.
