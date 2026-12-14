@@ -119,4 +119,4 @@ WBS chia phạm vi đã nêu tại `02_tuyen_bo_pham_vi.md` thành **26 gói cô
 - Phân công RACI: [04_raci_va_kiem_soat_pham_vi.md](./04_raci_va_kiem_soat_pham_vi.md)
 - Kiểm soát thay đổi: [05_kiem_soat_thay_doi_pham_vi.md](./05_kiem_soat_thay_doi_pham_vi.md)
 - Ước lượng nguồn lực: [02_bang_uoc_luong_pert_wbs.md](../03-uoc-luong-nguon-luc/02_bang_uoc_luong_pert_wbs.md)
-- Ánh xạ Task02: [bao_cao_anh_xa_github_projects.md](../02-github-projects/bao_cao_anh_xa_github_projects.md)
+- Ánh xạ Task02: [02_bang_anh_xa_wbs_issues.md](../02-github-projects/02_bang_anh_xa_wbs_issues.md)
