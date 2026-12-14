@@ -14,7 +14,7 @@ R là người thực hiện chịu trách nhiệm; A là người duyệt đầ
 | Nguyễn Hải Nam | `NguyenHNam241` | BA | 6 | 57,1 | Đã rà soát các Issue #6, #9–#13; cần xác nhận Estimate trên Project |
 | Dương Việt Anh | `VietAnh2301` | Tech Lead | 7 | 87,6 | Chờ R xác nhận ước lượng |
 | Nguyễn Cẩm Vân | `CamVan3` | QA/Risk | 4 | 40,5 | Chờ R xác nhận ước lượng |
-| Nguyễn Lê Anh Vũ | `Zenom3224` | Dev/Docs | 7 | 102,1 | Chờ R xác nhận ước lượng |
+| Nguyễn Lê Anh Vũ | `Zenom3224` | Dev/Docs | 7 | 102,1 | Đã rà soát và xác nhận Estimate 7 gói (#1, #7, #14, #18, #19, #22, #28); sẵn sàng điều phối bớt 1 gói giai đoạn 1.4 nếu nhóm cân bằng tải |
 | **Tổng** |  |  | **26** | **320,3** | PERT v0.2; số liệu sơ bộ |
 
 ### Nhận xét cân bằng tải
