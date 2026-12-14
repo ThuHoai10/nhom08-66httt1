@@ -114,7 +114,7 @@ Task02 yêu cầu cả 5 thành viên tự cập nhật Issue thuộc WBS mình 
 | Nguyễn Hải Nam | Có | Xác nhận Estimate các gói mình là R và hoàn tất Issue được chọn cho mô phỏng |
 | Dương Việt Anh | Chưa thấy | Tự cập nhật Issue WBS của mình và commit `[task02]` bằng tài khoản cá nhân |
 | Nguyễn Cẩm Vân | Chưa thấy | Tự cập nhật Issue WBS của mình và commit `[task02]` bằng tài khoản cá nhân |
-| Nguyễn Lê Anh Vũ | Chưa thấy | Tự cập nhật Issue WBS của mình và commit `[task02]` bằng tài khoản cá nhân |
+| Nguyễn Lê Anh Vũ | Có (`[task02]`) | Đã cập nhật 7 Issue WBS (`#1, #7, #14, #18, #19, #22, #28`), chọn `#14` mô phỏng vòng đời và commit phần việc bằng tài khoản `Zenom3224` |
 
 ## Kết luận Checklist 3
 
