@@ -51,3 +51,27 @@ Tổng khối lượng ước lượng kỳ vọng theo phương pháp PERT cho 
 | **Tổng** | **5 thành viên** | | **26** | **320,3** | **100%** | **0** | **16.015.000** |
 
 *\*Ghi chú:* Mức đơn giá giả định `50.000 VNĐ/giờ` (mức tham chiếu thực tập sinh/sinh viên CNTT) chỉ dùng để lượng hóa quy mô công sức thực hiện đồ án, **không phải khoản chi thực tế**. Tải công việc của Dev/Docs (`102,1 giờ`) và Tech Lead (`87,6 giờ`) đang cao hơn mức trung bình `64,1 giờ/người`, nhóm sẽ rà soát cân bằng tải trước khi bước vào giai đoạn `1.4`.
+
+---
+
+## 3. Dự toán hạ tầng phát triển và triển khai Demo
+
+### 3.1. Công cụ phát triển và quản lý dự án
+
+| Hạng mục | Công cụ / Nền tảng dự kiến | Mục đích sử dụng | Gói sử dụng | Chi phí (VNĐ) |
+| :--- | :--- | :--- | :--- | :-: |
+| Máy trạm phát triển | 5 laptop cá nhân của thành viên (Windows 10/11) | Lập trình, chạy thử cục bộ, soạn tài liệu | Tài sản sẵn có | 0 |
+| Quản lý mã nguồn & dự án | Git, GitHub (`ThuHoai10/nhom08-66httt1`), GitHub Projects v2 | Lưu trữ tài liệu/code, Issues, Board/Table/Roadmap | GitHub Free | 0 |
+| Môi trường lập trình | VS Code, Node.js 24 LTS, Python 3.12+, PostgreSQL 16+ | Phát triển Frontend, Backend và CSDL cục bộ | Mã nguồn mở | 0 |
+| Thiết kế wireframe & sơ đồ | Mermaid (Markdown), Draw.io / Figma Free | Vẽ luồng nghiệp vụ (`1.3.1`), wireframe (`1.3.2`), kiến trúc (`1.3.3`) | Free Tier | 0 |
+| Khảo sát nhu cầu giáo viên | Google Forms (`05_khao_sat_giao_vien.md`) | Thu thập ý kiến ẩn danh tối thiểu 3 giáo viên (`1.2.2`) | Miễn phí | 0 |
+| **Cộng mục 3.1** | | | | **0** |
+
+### 3.2. Phương án hạ tầng chạy Prototype khi nghiệm thu (`D5`, `D7`)
+
+Nhóm đề xuất 2 phương án hạ tầng chạy demo để Tech Lead và cả nhóm lựa chọn tại `1.3.4`:
+
+| Phương án | Kiến trúc triển khai | Ưu điểm | Hạn chế / Rủi ro | Chi phí dự kiến |
+| :--- | :--- | :--- | :--- | :-: |
+| **Phương án A (Ưu tiên – Baseline):** Localhost hoặc PaaS Free Tier | Chạy trực tiếp trên máy tính khi demo (theo cam kết `D5`), hoặc deploy miễn phí: **Vercel** (Frontend) + **Render / Railway Free** (Backend FastAPI) + **Neon / Supabase Free** (PostgreSQL) | Chi phí `0 VNĐ`, đúng ràng buộc ngân sách, đủ cho 1–3 tài khoản demo | Render Free tự ngủ sau 15 phút không truy cập (cold start 30–50 giây); Neon/Supabase giới hạn ~500 MB lưu trữ | **0 VNĐ** |
+| **Phương án B (Dự phòng):** Thuê VPS tối thiểu 1 tháng cuối kỳ | 1 VPS cấu hình cơ bản (1–2 vCPU, 1–2 GB RAM, 20 GB SSD) chạy Docker Compose (Frontend + FastAPI + PostgreSQL) trong 30 ngày nghiệm thu | Không bị cold start khi trình bày trực tiếp trước giảng viên, chủ động cấu hình | Phát sinh chi phí thuê máy chủ 1 tháng (~100.000 – 150.000 VNĐ) | **100.000 – 150.000 VNĐ** |
