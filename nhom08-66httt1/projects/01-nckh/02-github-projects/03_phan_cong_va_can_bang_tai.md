@@ -29,6 +29,7 @@ Phiếu Task02 yêu cầu mỗi Issue đi qua: nhận việc và bình luận x�
 |---|---|---|---|---|---|
 | [#8 – WBS 1.1.7](https://github.com/ThuHoai10/nhom08-66httt1/issues/8) | Nguyễn Thị Thu Hoài (`ThuHoai10`); đồng Assignee: `NguyenHNam241` | Chờ commit thực tế có `Refs #8` | Chưa thấy trong ảnh; nếu chưa có, bình luận ngày thực hiện thật, không ghi lùi ngày | Chờ A rà checklist nghiệm thu và lưu bình luận review | Ảnh xác nhận Project Status `In Progress`, Issue Status `Todo`; mục rủi ro chưa tick. Hoài xác nhận đã nhập Labels/Priority và Estimate 24,7 giờ |
 | Chọn Issue đang mở của một R khác | R của Issue được chọn | Chờ R đó tạo và cung cấp SHA có `Refs #id` | Chờ liên kết bình luận nhận việc | Chờ A rà và liên kết bình luận review | Chưa chọn Issue; không dùng Issue đã Done |
+| [#14 – WBS 1.3.2](https://github.com/ThuHoai10/nhom08-66httt1/issues/14) | Nguyễn Lê Anh Vũ (`Zenom3224`) | Commit `[task02]` trên nhánh `nhom08-66httt1` (`Refs #14`) | [Bình luận xác nhận #14](https://github.com/ThuHoai10/nhom08-66httt1/issues/14) | Chờ Tech Lead (`VietAnh2301`) duyệt AC sau khi hoàn tất wireframe | Đã nhận việc, chuyển `In Progress`, xác nhận Estimate 12,3 giờ và phụ thuộc `#11, #12, #13` |
 
 Không ghi các Issue Done phát sinh sau mốc báo cáo Task02 thành kết quả lịch sử. Nếu nhóm hoàn thành mô phỏng theo phiếu hiện tại, ghi rõ ngày thực hiện và dùng đúng hai Issue được chọn; không suy diễn lịch sử từ trạng thái hiện nay.
 
@@ -54,6 +55,7 @@ Các owner dưới đây đề xuất theo vai trò hiện có; PM xác nhận v
 |---|---|---|---|
 | R-01 | Thành viên thiếu thời gian do lịch học hoặc công việc cá nhân, làm chậm gói WBS. | Nguyễn Thị Thu Hoài (PM) | R báo sớm khi bị vướng; PM rà backlog/ưu tiên và đề xuất điều chỉnh theo thống nhất nhóm. |
 | R-02 | Estimate chưa chính xác hoặc tải tập trung ở một số thành viên. | R của từng gói; PM theo dõi tổng thể | R xác nhận E; PM rà tổng tải định kỳ và chỉ điều chuyển khi thành viên liên quan thống nhất. |
+| [#14 – WBS 1.3.2](https://github.com/ThuHoai10/nhom08-66httt1/issues/14) | Nguyễn Lê Anh Vũ (`Zenom3224`) | Commit `[task02]` trên nhánh `nhom08-66httt1` (`Refs #14`) | [Bình luận xác nhận #14](https://github.com/ThuHoai10/nhom08-66httt1/issues/14) | Chờ Tech Lead (`VietAnh2301`) duyệt AC sau khi hoàn tất wireframe | Đã nhận việc, chuyển `In Progress`, xác nhận Estimate 12,3 giờ và phụ thuộc `#11, #12, #13` |
 | R-03 | Không tiếp cận đủ giáo viên để khảo sát nhu cầu. | Nguyễn Hải Nam (BA) | Liên hệ sớm qua các kênh phù hợp; nếu không đủ mẫu, xin GVHD chấp thuận phương án thay thế và ghi rõ giới hạn. |
 | R-04 | API AI bị giới hạn/lỗi hoặc lộ khóa truy cập. | Dương Việt Anh (Tech Lead) | Thử tích hợp sớm, xử lý lỗi/timeout, giữ khóa ngoài mã nguồn và giới hạn dữ liệu gửi đi. |
 | R-05 | Yêu cầu phát sinh làm tăng phạm vi hoặc ảnh hưởng thời gian. | Nguyễn Thị Thu Hoài (PM) | Tạo CR, đánh giá tác động WBS/thời gian/nhân lực; không triển khai trước khi được phê duyệt. |
