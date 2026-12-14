@@ -75,3 +75,28 @@ Nhóm đề xuất 2 phương án hạ tầng chạy demo để Tech Lead và c�
 | :--- | :--- | :--- | :--- | :-: |
 | **Phương án A (Ưu tiên – Baseline):** Localhost hoặc PaaS Free Tier | Chạy trực tiếp trên máy tính khi demo (theo cam kết `D5`), hoặc deploy miễn phí: **Vercel** (Frontend) + **Render / Railway Free** (Backend FastAPI) + **Neon / Supabase Free** (PostgreSQL) | Chi phí `0 VNĐ`, đúng ràng buộc ngân sách, đủ cho 1–3 tài khoản demo | Render Free tự ngủ sau 15 phút không truy cập (cold start 30–50 giây); Neon/Supabase giới hạn ~500 MB lưu trữ | **0 VNĐ** |
 | **Phương án B (Dự phòng):** Thuê VPS tối thiểu 1 tháng cuối kỳ | 1 VPS cấu hình cơ bản (1–2 vCPU, 1–2 GB RAM, 20 GB SSD) chạy Docker Compose (Frontend + FastAPI + PostgreSQL) trong 30 ngày nghiệm thu | Không bị cold start khi trình bày trực tiếp trước giảng viên, chủ động cấu hình | Phát sinh chi phí thuê máy chủ 1 tháng (~100.000 – 150.000 VNĐ) | **100.000 – 150.000 VNĐ** |
+
+---
+
+## 4. Dự toán chi phí dịch vụ AI (LLM API)
+
+### 4.1. Ước tính lưu lượng sử dụng trong suốt dự án
+
+Mỗi lượt gọi AI cho 3 luồng (Kế hoạch bài dạy, Bài giảng, Hoạt động chuyên môn) có kích thước trung bình ước tính:
+* **Đầu vào (System Prompt + Ngữ cảnh tối đa 3.000 ký tự):** ~`900 – 1.200 tokens`.
+* **Đầu ra (Bản nháp có cấu trúc Markdown):** ~`1.200 – 1.800 tokens`.
+* **Tổng trung bình mỗi lượt gọi:** ~`2.500 tokens/lượt`.
+
+| Giai đoạn sử dụng | Số lượt gọi ước tính | Tổng token ước tính | Ghi chú |
+| :--- | :-: | :-: | :--- |
+| Phát triển và tinh chỉnh Prompt (`1.4.3`–`1.4.7`) | 80 – 120 lượt | ~250.000 tokens | Thử nghiệm 3 luồng và xử lý lỗi/timeout |
+| Kiểm thử chức năng & đánh giá chất lượng (`1.5.1`–`1.5.3`) | 40 – 60 lượt | ~125.000 tokens | Tối thiểu 10 test case + kiểm thử hồi quy |
+| Demo và dự phòng buổi báo cáo (`1.5.4`) | 20 – 30 lượt | ~65.000 tokens | Trình bày trực tiếp 3 luồng chính |
+| **Tổng cộng toàn dự án** | **140 – 210 lượt** | **~440.000 – 500.000 tokens** | Rất thấp so với hạn mức thử nghiệm phổ biến |
+
+### 4.2. So sánh phương án nhà cung cấp AI (đề xuất cho gói `1.3.4`)
+
+| Nhà cung cấp / Mô hình đề xuất | Gói cước & Hạn mức | Chi phí ước tính cho ~500.000 tokens | Lưu ý kỹ thuật & Ranh giới dữ liệu (`02_dau_vao_dau_ra...`) |
+| :--- | :--- | :-: | :--- |
+| **Phương án AI-1 (Ưu tiên):** Google Gemini API (`gemini-2.5-flash` / `gemini-2.0-flash`) | Có gói miễn phí (Free Tier) trên Google AI Studio với giới hạn số lượt/phút (RPM) và lượt/ngày (RPD) | **0 VNĐ** | Hỗ trợ tiếng Việt tốt, tốc độ phản hồi nhanh (< 60s theo `NFR-PERF-01`). **Bắt buộc** tuân thủ `NFR-SEC-01` (không gửi dữ liệu cá nhân học sinh vì gói miễn phí có thể dùng dữ liệu để cải thiện dịch vụ theo điều khoản nhà cung cấp). |
+| **Phương án AI-2 (Dự phòng):** OpenAI API (`gpt-4o-mini`) hoặc nhà cung cấp trả theo token | Trả trước tối thiểu (`$5` nạp ban đầu; đơn giá thực tế ~$0,15/1M input tokens và ~$0,60/1M output tokens) | **~0,25 USD (~6.500 VNĐ)** tiêu thụ thực tế *(cần nạp tối thiểu ~$5 ≈ 130.000 VNĐ)* | Ổn định cao, API không dùng dữ liệu để huấn luyện mặc định; chỉ dùng nếu Phương án AI-1 bị giới hạn quota vào sát ngày demo. |
