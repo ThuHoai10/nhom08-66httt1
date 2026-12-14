@@ -113,3 +113,30 @@ Mỗi lượt gọi AI cho 3 luồng (Kế hoạch bài dạy, Bài giảng, Ho�
 | 4. Dịch vụ AI API (~500.000 tokens) | 0 VNĐ | 130.000 VNĐ | Chỉ nạp credit API trả phí nếu hết quota miễn phí |
 | 5. Quỹ dự phòng phát sinh (~10%) | 0 VNĐ | 25.000 VNĐ | Xử lý chênh lệch tỷ giá hoặc tài nguyên bổ sung |
 | **Tổng cộng ngân sách** | **0 VNĐ** | **275.000 VNĐ** *(~55.000 VNĐ/người)* | **Kịch bản 2 chỉ chi khi cả 5 thành viên thống nhất** |
+
+---
+
+## 6. Kiểm soát rủi ro chi phí và hạ tầng
+
+Liên kết trực tiếp với rủi ro **`R-04`** trong `03_phan_cong_va_can_bang_tai.md`:
+
+| Mã rủi ro | Tình huống rủi ro | Biện pháp phòng ngừa và kiểm soát | Người theo dõi |
+| :--- | :--- | :--- | :--- |
+| **CF-01** | Gọi lặp API vô hạn khi lập trình hoặc kiểm thử làm hết hạn mức miễn phí trong ngày | Áp dụng giới hạn độ dài đầu vào (`≤ 3.000 ký tự`), giới hạn số lượt gọi/phút trên backend (`NFR-AI-05`), dùng dữ liệu mock khi test giao diện frontend | Dương Việt Anh (Tech Lead), Nguyễn Lê Anh Vũ |
+| **CF-02** | Lộ khóa API trên GitHub dẫn đến bị bên thứ ba chiếm dụng quota/chi phí | Lưu khóa duy nhất trong `.env` (đã chặn bởi `.gitignore`), cung cấp `.env.example` giá trị rỗng, rà soát commit trước khi push (`NFR-SEC-02`) | Dương Việt Anh, Nguyễn Cẩm Vân (QA/Risk) |
+| **CF-03** | Dịch vụ PaaS miễn phí bị ngủ đông (cold start) hoặc lỗi mạng đúng lúc nghiệm thu | Chuẩn bị sẵn bản chạy cục bộ (`localhost`) đã cài đủ môi trường và dữ liệu mẫu trên laptop trình chiếu làm phương án dự phòng tức thời | Nguyễn Lê Anh Vũ, Dương Việt Anh |
+
+---
+
+## 7. Checklist kiểm tra và xác nhận phiên bản
+
+- [x] Khớp tổng số giờ công PERT `320,3 giờ` cho 26 gói WBS trong hồ sơ nhóm.
+- [x] Phản ánh đúng ràng buộc ngân sách `0 VNĐ` (ưu tiên Free Tier) và phạm vi prototype trong `02_tuyen_bo_pham_vi.md`.
+- [x] Đánh dấu rõ các lựa chọn công nghệ/API là **phương án đề xuất**, chưa chốt cứng trước gói `1.3.4`.
+- [x] Bám sát yêu cầu bảo mật khóa API (`NFR-SEC-02`), ranh giới dữ liệu không PII học sinh (`NFR-SEC-01`) và giới hạn token/tần suất (`NFR-AI-05`).
+- [ ] Tech Lead (`Dương Việt Anh`) rà soát phương án hạ tầng và nhà cung cấp AI.
+- [ ] Nhóm trưởng (`Nguyễn Thị Thu Hoài`) rà soát đồng bộ với bảng PERT và báo cáo tổng hợp Task 03.
+
+| Phiên bản | Ngày | Nội dung cập nhật | Người thực hiện | Người rà soát |
+| :-: | :-: | :--- | :--- | :--- |
+| `v0.1` | 14/12/2026 | Lập dự toán chi phí nhân lực quy đổi, hạ tầng demo, lưu lượng token AI và cơ chế kiểm soát ngân sách | Nguyễn Lê Anh Vũ | Dương Việt Anh, Nguyễn Thị Thu Hoài |
