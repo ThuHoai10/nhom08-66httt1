@@ -6,6 +6,7 @@ Thư mục này phục vụ việc **thu thập và tổng hợp** khảo sát t
 |---|---|
 | `tao_google_form.gs` | Tự tạo Google Form đúng 19 câu hỏi và lời mời ở Mục 2–3, kèm câu hỏi đồng ý tham gia |
 | `tong_hop_ket_qua.py` | Đọc tệp CSV tải từ Google Forms và sinh sẵn bảng Mục 6.1, 6.2 cùng danh sách câu trả lời mở cho 6.3 |
+| `du_lieu_mo_phong.csv`, `ket_qua_mo_phong.md` | Dữ liệu **giả định** (MP1–MP5) để chạy thử quy trình tổng hợp và làm mẫu trình bày. Không phải kết quả thật |
 | `.gitignore` | Chặn commit tệp `.csv` hoặc `.xlsx` chứa câu trả lời gốc |
 
 Người thực hiện: Nguyễn Hải Nam (R/A của Issue #10).

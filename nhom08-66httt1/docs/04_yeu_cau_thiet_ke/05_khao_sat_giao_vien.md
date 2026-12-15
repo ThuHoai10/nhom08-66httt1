@@ -107,6 +107,8 @@ Dùng khi giáo viên tiện trao đổi trực tiếp. Người phỏng vấn g
 > ⚠️ **Để trống cho đến khi có dữ liệu thật.** Mỗi dòng ứng với một giáo viên đã đồng ý tham gia. Không điền số liệu ước đoán.
 >
 > Bảng 6.1 và 6.2 được sinh từ tệp CSV của Google Forms bằng [`khao_sat/tong_hop_ket_qua.py`](khao_sat/tong_hop_ket_qua.py) (Bước 4 trong [`khao_sat/README.md`](khao_sat/README.md)). Tệp CSV gốc không đưa lên GitHub.
+>
+> Bản chạy thử quy trình bằng **dữ liệu giả định** (không phải kết quả thật, không dùng làm căn cứ) ở [`khao_sat/ket_qua_mo_phong.md`](khao_sat/ket_qua_mo_phong.md).
 
 ### 6.1. Danh sách người tham gia (đã ẩn danh)
 
@@ -176,4 +178,5 @@ Theo tiêu chí của Issue #10, nếu không khả thi phải ghi rõ giới h�
 |---|---|---|---|
 | v0.1 | 10/12/2026 | Bộ công cụ khảo sát, phương pháp, giới hạn, mẫu tổng hợp | Nguyễn Hải Nam |
 | v0.2 | 15/12/2026 | Bổ sung bộ công cụ `khao_sat/` (tạo Google Form tự động, tin nhắn mời, script tổng hợp); chuẩn hóa phương án không dấu phẩy | Nguyễn Hải Nam |
+| v0.3 | 15/12/2026 | Thêm bản chạy thử quy trình tổng hợp bằng dữ liệu mô phỏng có ghi nhãn (`khao_sat/ket_qua_mo_phong.md`); Mục 6 vẫn chờ dữ liệu thật | Nguyễn Hải Nam |
 | v1.0 | [Sau khi thu thập] | Điền kết quả và đối chiếu yêu cầu | Nguyễn Hải Nam |
