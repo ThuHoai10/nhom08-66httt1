@@ -138,3 +138,4 @@ Bảng này bổ sung vai trò theo từng bước CR; nội dung cần thống 
 - Mỗi cập nhật cơ sở ghi rõ phiên bản hoặc ngày hiệu lực và đối chiếu thay đổi giữa tài liệu cũ/mới.
 - Thành viên không được khởi tạo công việc nằm ngoài WBS nếu chưa cập nhật cơ sở phạm vi qua CR.
 - PM chịu trách nhiệm bảo đảm thay đổi được thông báo tới toàn nhóm và các bên liên quan có ảnh hưởng.
+> Đã rà soát ma trận RACI và quy trình kiểm soát phạm vi; Issue #3 được Nguyễn Cẩm Vân hoàn thiện.
