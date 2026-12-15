@@ -1,0 +1,5 @@
+# Câu trả lời gốc có thể chứa thông tin cá nhân: không commit
+*.csv
+*.xlsx
+*.zip
+ket_qua_tong_hop.md

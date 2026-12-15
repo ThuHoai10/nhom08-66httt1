@@ -33,6 +33,8 @@
 
 ## 3. Bảng hỏi (dùng cho Google Forms)
 
+Phương án được viết không có dấu phẩy để khớp với tệp xuất từ Google Forms. Form được tạo tự động bằng [`khao_sat/tao_google_form.gs`](khao_sat/tao_google_form.gs) (hướng dẫn ở [`khao_sat/README.md`](khao_sat/README.md)); không sửa tên câu hỏi trên form.
+
 Ký hiệu: (1 lựa chọn) = chọn một; (nhiều lựa chọn) = chọn nhiều; (mở) = trả lời tự do. Cột "Phục vụ" ghi yêu cầu hoặc quyết định mà câu hỏi giúp kiểm chứng.
 
 ### Phần A – Thông tin chung (không định danh)
@@ -49,28 +51,28 @@ Ký hiệu: (1 lựa chọn) = chọn một; (nhiều lựa chọn) = chọn nhi
 | Mã | Câu hỏi | Phương án | Phục vụ |
 |---|---|---|---|
 | B1 | Trung bình mỗi tuần Thầy/Cô dành bao nhiêu giờ để soạn kế hoạch bài dạy và bài giảng? | Dưới 2 / 2–5 / 6–10 / Trên 10 giờ (1 lựa chọn) | Xác minh mức tốn thời gian |
-| B2 | Công việc nào tốn thời gian nhất? | Viết mục tiêu / Thiết kế hoạt động học tập / Chuẩn bị học liệu, ví dụ / Soạn bài giảng, trình chiếu / Chuẩn bị hoạt động chuyên môn / Khác (nhiều lựa chọn, tối đa 2) | Ưu tiên luồng |
+| B2 | Công việc nào tốn thời gian nhất? | Viết mục tiêu bài học / Thiết kế hoạt động học tập / Chuẩn bị học liệu và ví dụ / Soạn bài giảng/trình chiếu / Chuẩn bị hoạt động chuyên môn / Khác (nhiều lựa chọn, tối đa 2) | Ưu tiên luồng |
 | B3 | Thầy/Cô thường gặp khó khăn gì khi soạn kế hoạch bài dạy? | (mở) | Nhu cầu, yêu cầu mới |
-| B4 | Thầy/Cô soạn theo mẫu nào? | Theo Phụ lục IV Công văn 5512 / Mẫu riêng của trường, tổ / Không theo mẫu cố định / Khác (1 lựa chọn) | Cấu trúc đầu ra Luồng 1 (FR-KHBD-02) |
-| B5 | Thầy/Cô thường chuẩn bị những loại hoạt động chuyên môn nào? | Sinh hoạt tổ theo nghiên cứu bài học / Chuyên đề / Dự giờ, rút kinh nghiệm / Hoạt động trải nghiệm / Khác (nhiều lựa chọn) | Trường `activity_type` (Luồng 3) |
+| B4 | Thầy/Cô soạn theo mẫu nào? | Theo Phụ lục IV Công văn 5512 / Mẫu riêng của trường/tổ / Không theo mẫu cố định / Khác (1 lựa chọn) | Cấu trúc đầu ra Luồng 1 (FR-KHBD-02) |
+| B5 | Thầy/Cô thường chuẩn bị những loại hoạt động chuyên môn nào? | Sinh hoạt tổ theo nghiên cứu bài học / Chuyên đề / Dự giờ và rút kinh nghiệm / Hoạt động trải nghiệm / Khác (nhiều lựa chọn) | Trường `activity_type` (Luồng 3) |
 
 ### Phần C – Sử dụng AI
 
 | Mã | Câu hỏi | Phương án | Phục vụ |
 |---|---|---|---|
 | C1 | Thầy/Cô đã từng dùng công cụ AI (ChatGPT, Gemini, Copilot, …) cho công việc giảng dạy chưa? | Thường xuyên / Thỉnh thoảng / Đã thử 1–2 lần / Chưa bao giờ (1 lựa chọn) | Mức sẵn sàng (đối chiếu nguồn B4) |
-| C2 | Nếu đã dùng, Thầy/Cô dùng AI để làm gì? | Soạn kế hoạch bài dạy / Soạn bài giảng / Tạo câu hỏi, đề kiểm tra / Tìm ý tưởng hoạt động / Khác (nhiều lựa chọn) | Ưu tiên luồng |
-| C3 | Vấn đề lớn nhất khi dùng AI để soạn bài là gì? | Nội dung sai hoặc không chính xác / Không đúng chương trình, khối lớp / Phải viết câu lệnh dài / Phải sửa nhiều / Lo ngại về dữ liệu / Khác (nhiều lựa chọn) | NFR-AI-03…07, FR-CTX |
+| C2 | Nếu đã dùng, Thầy/Cô dùng AI để làm gì? | Soạn kế hoạch bài dạy / Soạn bài giảng / Tạo câu hỏi/đề kiểm tra / Tìm ý tưởng hoạt động / Khác (nhiều lựa chọn) | Ưu tiên luồng |
+| C3 | Vấn đề lớn nhất khi dùng AI để soạn bài là gì? | Nội dung sai hoặc không chính xác / Không đúng chương trình/khối lớp / Phải viết câu lệnh dài / Phải sửa nhiều / Lo ngại về dữ liệu / Khác (nhiều lựa chọn) | NFR-AI-03…07, FR-CTX |
 | C4 | Thầy/Cô có sẵn sàng dùng một công cụ tạo **bản nháp** để mình tự kiểm tra và chỉnh sửa không? | Rất sẵn sàng / Sẵn sàng / Phân vân / Không sẵn sàng (1 lựa chọn) | Giả định chính của dự án |
 
 ### Phần D – Nhu cầu với công cụ dự kiến
 
 | Mã | Câu hỏi | Phương án | Phục vụ |
 |---|---|---|---|
-| D1 | Xếp hạng mức hữu ích của 3 chức năng (1 = hữu ích nhất) | Bản nháp kế hoạch bài dạy / Dàn ý, nội dung bài giảng / Gợi ý hoạt động chuyên môn (xếp hạng) | Ưu tiên ba luồng |
-| D2 | Thông tin nào Thầy/Cô sẵn sàng nhập để AI tạo bản nháp phù hợp hơn? | Môn, khối lớp / Tên bài, chủ đề / Mục tiêu bài học / Thời lượng / Đặc điểm chung của lớp / Thiết bị sẵn có (nhiều lựa chọn) | Trường đầu vào (tệp `02`, Mục 1) |
+| D1 | Xếp hạng mức hữu ích của 3 chức năng (1 = hữu ích nhất) | Bản nháp kế hoạch bài dạy / Dàn ý/nội dung bài giảng / Gợi ý hoạt động chuyên môn (xếp hạng) | Ưu tiên ba luồng |
+| D2 | Thông tin nào Thầy/Cô sẵn sàng nhập để AI tạo bản nháp phù hợp hơn? | Môn học và khối lớp / Tên bài/chủ đề / Mục tiêu bài học / Thời lượng / Đặc điểm chung của lớp / Thiết bị sẵn có (nhiều lựa chọn) | Trường đầu vào (tệp `02`, Mục 1) |
 | D3 | Thao tác nào **bắt buộc** phải có? | Sửa trực tiếp nội dung / Lưu và mở lại / Tạo lại phương án khác / Tải xuống Word / Sao chép nhanh (nhiều lựa chọn) | FR-ED-01…07 (xác nhận mức Must/Could) |
-| D4 | Mức độ chi tiết mong muốn của bài giảng? | Dàn ý ngắn / Nội dung chi tiết / Cả hai, tự chọn (1 lựa chọn) | FR-BG-02 |
+| D4 | Mức độ chi tiết mong muốn của bài giảng? | Dàn ý ngắn / Nội dung chi tiết / Cả hai – tự chọn (1 lựa chọn) | FR-BG-02 |
 | D5 | Điều gì khiến Thầy/Cô **không tin tưởng** hoặc không dùng một công cụ như vậy? | (mở) | Rủi ro, NFR |
 | D6 | Góp ý khác cho nhóm? | (mở) | — |
 
@@ -103,6 +105,8 @@ Dùng khi giáo viên tiện trao đổi trực tiếp. Người phỏng vấn g
 ## 6. Kết quả khảo sát (chờ thu thập)
 
 > ⚠️ **Để trống cho đến khi có dữ liệu thật.** Mỗi dòng ứng với một giáo viên đã đồng ý tham gia. Không điền số liệu ước đoán.
+>
+> Bảng 6.1 và 6.2 được sinh từ tệp CSV của Google Forms bằng [`khao_sat/tong_hop_ket_qua.py`](khao_sat/tong_hop_ket_qua.py) (Bước 4 trong [`khao_sat/README.md`](khao_sat/README.md)). Tệp CSV gốc không đưa lên GitHub.
 
 ### 6.1. Danh sách người tham gia (đã ẩn danh)
 
@@ -162,7 +166,7 @@ Theo tiêu chí của Issue #10, nếu không khả thi phải ghi rõ giới h�
 
 | Đầu việc / tiêu chí | Trạng thái |
 |---|---|
-| Chuẩn bị câu hỏi hoặc công cụ khảo sát | ✅ Mục 2–5 |
+| Chuẩn bị câu hỏi hoặc công cụ khảo sát | ✅ Mục 2–5; form tạo tự động và script tổng hợp ở `khao_sat/` |
 | Thu thập ý kiến giáo viên | ⏳ Chưa thực hiện, cần điền Mục 6 |
 | Ẩn danh thông tin cá nhân | ✅ Quy trình ở Mục 1; mã GV ở Mục 6 |
 | Ghi rõ phương pháp và giới hạn | ✅ Mục 1, Mục 7 |
@@ -171,4 +175,5 @@ Theo tiêu chí của Issue #10, nếu không khả thi phải ghi rõ giới h�
 | Phiên bản | Ngày | Nội dung | Người thực hiện |
 |---|---|---|---|
 | v0.1 | 10/12/2026 | Bộ công cụ khảo sát, phương pháp, giới hạn, mẫu tổng hợp | Nguyễn Hải Nam |
+| v0.2 | 15/12/2026 | Bổ sung bộ công cụ `khao_sat/` (tạo Google Form tự động, tin nhắn mời, script tổng hợp); chuẩn hóa phương án không dấu phẩy | Nguyễn Hải Nam |
 | v1.0 | [Sau khi thu thập] | Điền kết quả và đối chiếu yêu cầu | Nguyễn Hải Nam |
