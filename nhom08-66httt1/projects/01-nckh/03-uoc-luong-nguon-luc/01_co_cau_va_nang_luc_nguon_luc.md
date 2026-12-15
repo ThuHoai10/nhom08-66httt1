@@ -1,6 +1,6 @@
 # 01. Cơ cấu và năng lực nguồn lực
 
-> **Trạng thái:** Bản ước lượng nguồn lực Task03 theo dữ liệu nhóm trưởng cung cấp ngày 14/12/2026. Nhóm trưởng xác nhận thời gian dự án kết thúc **02/01/2027**; giờ rảnh và điểm kỹ năng vẫn là giả định kế hoạch, chưa được xác nhận riêng bởi từng thành viên, **trừ Nguyễn Hải Nam** (xác nhận ngày 15/12/2026: tổng 30 giờ rảnh cả dự án, bận thi tuần 14–20/12/2026, giữ điểm kỹ năng, đồng ý làm người dự phòng). Đối chiếu WBS với Task01 và ma trận Task02 tại [`02_bang_anh_xa_wbs_issues.md`](../02-github-projects/02_bang_anh_xa_wbs_issues.md).
+> **Trạng thái:** Bản ước lượng nguồn lực Task03 theo dữ liệu nhóm trưởng cung cấp ngày 14/12/2026. Nhóm trưởng xác nhận thời gian dự án kết thúc **02/01/2027**. Nguyễn Hải Nam xác nhận ngày 15/12/2026 tổng 30 giờ rảnh cả dự án, bận thi tuần 14–20/12/2026, giữ điểm kỹ năng và đồng ý làm người dự phòng. Nguyễn Cẩm Vân xác nhận ngày 15/12/2026 mức trung bình 6 giờ/tuần và Focus Factor 0,75 tại [Issue #3](https://github.com/ThuHoai10/nhom08-66httt1/issues/3#issuecomment-7740081388); giờ rảnh và điểm kỹ năng của ba thành viên còn lại vẫn là giả định kế hoạch. Đối chiếu WBS với Task01 và ma trận Task02 tại [`02_bang_anh_xa_wbs_issues.md`](../02-github-projects/02_bang_anh_xa_wbs_issues.md).
 
 ## 1. Cơ cấu nguồn lực (RBS)
 
@@ -49,7 +49,7 @@ Công thức: `Available Hours = số tuần × giờ rảnh/tuần × Focus Fac
 | Nguyễn Thị Thu Hoài | PM | 6 | 6 (trung bình, giả định) | 0,75 | 27,0 | Đã tính như mức trung bình; xác nhận lại nếu tuần thi làm giảm nhiều hơn |
 | Nguyễn Hải Nam | BA | 6 | 5 (trung bình; **tổng 30 giờ cả dự án**, Nam xác nhận ngày 15/12/2026) | 0,75 | 22,5 | Bận thi tuần 14–20/12/2026; Capacity = 30 × 0,75 |
 | Dương Việt Anh | Tech Lead | 6 | 6 (trung bình, giả định) | 0,75 | 27,0 | Lịch bận chung tạm áp dụng; xác nhận theo lịch cá nhân |
-| Nguyễn Cẩm Vân | QA/Risk | 6 | 6 (trung bình, giả định) | 0,75 | 27,0 | Lịch bận chung tạm áp dụng; xác nhận theo lịch cá nhân |
+| Nguyễn Cẩm Vân | QA/Risk | 6 | 6 (trung bình, **đã xác nhận**) | 0,75 | 27,0 | Xác nhận ngày 15/12/2026; có thể giảm giờ trong tuần thi và các ngày học bận |
 | Nguyễn Lê Anh Vũ | Dev/Docs | 6 | 6 (trung bình, giả định) | 0,75 | 27,0 | Lịch bận chung tạm áp dụng; xác nhận theo lịch cá nhân |
 | **Tổng kịch bản** |  |  |  |  | **130,5** | 4 người theo giả định 27 giờ + Nam 22,5 giờ đã xác nhận. Có thể thấp hơn nếu tuần thi giảm giờ rảnh trung bình. |
 
