@@ -151,7 +151,29 @@ flowchart LR
 - **`1.3.3` Sơ đồ chức năng/luồng xử lý (Dương Việt Anh):** dùng B3, E2 và ranh giới dữ liệu ở tệp `02`, Mục 4.
 - **`1.5.1` Bộ kiểm thử (Nguyễn Cẩm Vân):** mỗi luồng tối thiểu 1 ca thành công (B1→B6), cùng các ca E1, E2, E3, E4.
 
+## 7. Rà soát trước khi gửi duyệt
+
+### 7.1. Tự rà soát của người thực hiện (R)
+
+| Hạng mục | Kết quả |
+|---|---|
+| Mã yêu cầu trích dẫn trong tệp này (FR-…, NFR-…) đều có trong `01_dac_ta_yeu_cau.md` | ✅ Đã đối chiếu tự động, không có mã thiếu |
+| Trường đầu vào ở B2 khớp `02_dau_vao_dau_ra_va_ranh_gioi_du_lieu.md`, Mục 1 | ✅ |
+| Không có bước nào yêu cầu dữ liệu cá nhân học sinh (E1b, NFR-SEC-01) | ✅ |
+| 4 sơ đồ Mermaid hiển thị được trên GitHub | ✅ Đã kiểm tra bằng mermaid-cli |
+| Bao phủ tiêu chí hoàn thành của Issue #13 | ✅ Mục 5 |
+
+### 7.2. Danh mục duyệt cho người phê duyệt (A – Dương Việt Anh, Tech Lead)
+
+- [ ] Các bước B1–B6 khả thi với kiến trúc dự kiến ở `1.3.4` (một lần gọi AI cho mỗi lần tạo, backend giữ khóa API).
+- [ ] Ngưỡng chờ 60 giây ở E2 phù hợp với dịch vụ AI nhóm chọn.
+- [ ] Nhánh E3 (kết quả thiếu phần) kiểm tra được ở backend hoặc frontend.
+- [ ] Phần bàn giao ở Mục 6 đủ đầu vào cho `1.3.2`, `1.3.3` và `1.5.1`.
+
+Duyệt bằng comment trên Issue #13. Nếu cần sửa, người duyệt ghi rõ mục cần sửa; người thực hiện sửa và gửi lại.
+
 | Phiên bản | Ngày | Nội dung | Người thực hiện / duyệt |
 |---|---|---|---|
 | v0.1 | 10/12/2026 | Mô tả ba luồng và nhánh lỗi | Nguyễn Hải Nam |
+| v0.2 | 15/12/2026 | Tự rà soát và thêm danh mục duyệt (Mục 7), gửi Tech Lead duyệt | Nguyễn Hải Nam |
 | v1.0 | [Chờ duyệt] | Tech Lead duyệt | [Dương Việt Anh] |
