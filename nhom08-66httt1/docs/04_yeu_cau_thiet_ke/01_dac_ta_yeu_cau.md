@@ -165,7 +165,7 @@
 
 ## 5. Việc còn mở
 
-- [ ] Đối chiếu yêu cầu với kết quả khảo sát giáo viên (`1.2.2`). Thêm cột "Nguồn KS" cho yêu cầu nào được giáo viên xác nhận hoặc đề xuất mới.
+- [x] Đối chiếu yêu cầu với kết quả khảo sát giáo viên (`1.2.2`): xem `05_khao_sat_giao_vien.md`, Mục 6.4 (15/12/2026). Đề xuất chính: nâng FR-ED-05 lên Must; chưa cần Change Request xuất Word; không phát sinh yêu cầu mới.
 - [ ] Nhóm rà soát và chốt cột ưu tiên. Ghi ngày và người xác nhận vào bảng dưới.
 - [ ] QA (Nguyễn Cẩm Vân) dùng cột "Tiêu chí kiểm tra" làm đầu vào cho bộ kiểm thử `1.5.1`.
 
