@@ -4,7 +4,7 @@
 - **Căn cứ WBS:** `01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md` (26 gói cấp cuối); **R/A:** `04_raci_va_kiem_soat_pham_vi.md`; **Issue:** GitHub Issues #1–#28
 - **Phiên bản:** v0.3 – 14/12/2026
 
-> **Trạng thái số liệu:** Các gói có R là Nguyễn Hải Nam do Nam tự ước lượng (cột "Người ước lượng"). Các gói còn lại là **đề xuất của BA** dựa trên khối lượng đầu ra trong từ điển WBS, và **chờ người R xác nhận hoặc sửa**. Theo hướng dẫn, mỗi người R chịu trách nhiệm số liệu gói của mình. Khi sửa O/M/P, cập nhật lại E, sigma và các dòng tổng ở Mục 3.
+> **Trạng thái số liệu:** Các gói có R là Nguyễn Hải Nam do Nam tự ước lượng (cột "Người ước lượng") và **đã được Nam xác nhận giữ nguyên ngày 15/12/2026** (tổng E 57,2 giờ). Các gói còn lại là **đề xuất của BA** dựa trên khối lượng đầu ra trong từ điển WBS, và **chờ người R xác nhận hoặc sửa**. Theo hướng dẫn, mỗi người R chịu trách nhiệm số liệu gói của mình. Khi sửa O/M/P, cập nhật lại E, sigma và các dòng tổng ở Mục 3.
 
 ## 1. Hướng dẫn điền
 
@@ -92,7 +92,7 @@ E của gói có nhiều người tham gia được tính trọn cho người R.
 | Thành viên | Gói WBS có tên ở cột R | Số gói | Tổng E (giờ) |
 |---|---|:-:|---:|
 | Nguyễn Thị Thu Hoài | `1.1.2`, `1.1.7` | 2 | 33,3 |
-| Nguyễn Hải Nam | `1.1.3`, `1.2.1`, `1.2.2`, `1.2.3`, `1.2.4`, `1.3.1` | 6 | 57,2 |
+| Nguyễn Hải Nam | `1.1.3`, `1.2.1`, `1.2.2`, `1.2.3`, `1.2.4`, `1.3.1` | 6 | 57,2 (đã xác nhận) |
 | Dương Việt Anh | `1.1.4`, `1.3.3`, `1.3.4`, `1.4.1`, `1.4.4`, `1.4.5`, `1.4.7` | 7 | 87,5 |
 | Nguyễn Cẩm Vân | `1.1.5`, `1.5.1`, `1.5.2`, `1.5.3` | 4 | 40,5 |
 | Nguyễn Lê Anh Vũ | `1.1.1`, `1.1.6`, `1.3.2`, `1.4.2`, `1.4.3`, `1.4.6`, `1.5.4` | 7 | 102,0 |

@@ -1,6 +1,6 @@
 # 01. Cơ cấu và năng lực nguồn lực
 
-> **Trạng thái:** Bản ước lượng nguồn lực Task03 theo dữ liệu nhóm trưởng cung cấp ngày 14/12/2026. Nhóm trưởng xác nhận thời gian dự án kết thúc **02/01/2027**; giờ rảnh và điểm kỹ năng vẫn là giả định kế hoạch, chưa được xác nhận riêng bởi từng thành viên. Đối chiếu WBS với Task01 và ma trận Task02 tại [`02_bang_anh_xa_wbs_issues.md`](../02-github-projects/02_bang_anh_xa_wbs_issues.md).
+> **Trạng thái:** Bản ước lượng nguồn lực Task03 theo dữ liệu nhóm trưởng cung cấp ngày 14/12/2026. Nhóm trưởng xác nhận thời gian dự án kết thúc **02/01/2027**; giờ rảnh và điểm kỹ năng vẫn là giả định kế hoạch, chưa được xác nhận riêng bởi từng thành viên, **trừ Nguyễn Hải Nam** (xác nhận ngày 15/12/2026: tổng 30 giờ rảnh cả dự án, bận thi tuần 14–20/12/2026, giữ điểm kỹ năng, đồng ý làm người dự phòng). Đối chiếu WBS với Task01 và ma trận Task02 tại [`02_bang_anh_xa_wbs_issues.md`](../02-github-projects/02_bang_anh_xa_wbs_issues.md).
 
 ## 1. Cơ cấu nguồn lực (RBS)
 
@@ -47,15 +47,15 @@ Công thức: `Available Hours = số tuần × giờ rảnh/tuần × Focus Fac
 | Thành viên | Vai trò | Số tuần kế hoạch | Giờ/tuần (giả định) | Focus Factor | Capacity kịch bản (giờ) | Ghi chú lịch |
 |---|---|---:|---:|---:|---:|---|
 | Nguyễn Thị Thu Hoài | PM | 6 | 6 (trung bình, giả định) | 0,75 | 27,0 | Đã tính như mức trung bình; xác nhận lại nếu tuần thi làm giảm nhiều hơn |
-| Nguyễn Hải Nam | BA | 6 | 6 (trung bình, giả định) | 0,75 | 27,0 | Lịch bận chung tạm áp dụng; xác nhận theo lịch cá nhân |
+| Nguyễn Hải Nam | BA | 6 | 5 (trung bình; **tổng 30 giờ cả dự án**, Nam xác nhận ngày 15/12/2026) | 0,75 | 22,5 | Bận thi tuần 14–20/12/2026; Capacity = 30 × 0,75 |
 | Dương Việt Anh | Tech Lead | 6 | 6 (trung bình, giả định) | 0,75 | 27,0 | Lịch bận chung tạm áp dụng; xác nhận theo lịch cá nhân |
 | Nguyễn Cẩm Vân | QA/Risk | 6 | 6 (trung bình, giả định) | 0,75 | 27,0 | Lịch bận chung tạm áp dụng; xác nhận theo lịch cá nhân |
 | Nguyễn Lê Anh Vũ | Dev/Docs | 6 | 6 (trung bình, giả định) | 0,75 | 27,0 | Lịch bận chung tạm áp dụng; xác nhận theo lịch cá nhân |
-| **Tổng kịch bản** |  |  |  |  | **135,0** | Có thể thấp hơn nếu tuần thi giảm giờ rảnh trung bình. |
+| **Tổng kịch bản** |  |  |  |  | **130,5** | 4 người theo giả định 27 giờ + Nam 22,5 giờ đã xác nhận. Có thể thấp hơn nếu tuần thi giảm giờ rảnh trung bình. |
 
 Kế hoạch nên ưu tiên phiên làm việc dài vào các ngày ít vướng lịch học; không mặc định thứ Tư, thứ Bảy hoặc tuần 21–27/12 là không làm được. Nếu giờ rảnh thực tế trung bình thấp hơn 6 giờ/tuần trong giai đoạn thi, cập nhật Capacity bằng số giờ thấp hơn thay vì loại bỏ cả tuần.
 
-Theo PERT hiện tại, nhu cầu toàn dự án khoảng **320,5 giờ**, cao hơn đáng kể so với kịch bản capacity 135 giờ (chênh lệch 185,5 giờ). Mức 6 giờ/tuần được hiểu là trung bình cả giai đoạn, có xét việc tuần thi/ngày học có thể làm giảm giờ làm; nếu giờ thực tế thấp hơn thì khoảng cách sẽ lớn hơn. Kết quả cảnh báo rằng **khung thời gian và giả định 6 giờ/tuần có thể không đủ**; nhóm cần xác nhận lại giờ rảnh hoặc kế hoạch thực hiện.
+Theo PERT hiện tại, nhu cầu toàn dự án khoảng **320,5 giờ**, cao hơn đáng kể so với kịch bản capacity 130,5 giờ (chênh lệch 190,0 giờ; đã thay capacity của Nam bằng số xác nhận 22,5 giờ). Mức 6 giờ/tuần được hiểu là trung bình cả giai đoạn, có xét việc tuần thi/ngày học có thể làm giảm giờ làm; nếu giờ thực tế thấp hơn thì khoảng cách sẽ lớn hơn. Kết quả cảnh báo rằng **khung thời gian và giả định 6 giờ/tuần có thể không đủ**; nhóm cần xác nhận lại giờ rảnh hoặc kế hoạch thực hiện.
 
 ## 3. Ma trận kỹ năng (thang 1–5)
 
@@ -64,12 +64,12 @@ Thang tham chiếu: 1 = mới làm quen; 2 = cần hướng dẫn; 3 = làm vi�
 | Thành viên | PM/điều phối | BA/nghiên cứu | Kiến trúc/backend | Frontend | AI/prompt | QA/rủi ro | Tài liệu/demo |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Nguyễn Thị Thu Hoài (PM) | 3 | 2 | 1 | 1 | 1 | 2 | 3 |
-| Nguyễn Hải Nam (BA) | 2 | 3 | 1 | 1 | 2 | 2 | 3 |
+| Nguyễn Hải Nam (BA) ✔ | 2 | 3 | 1 | 1 | 2 | 2 | 3 |
 | Dương Việt Anh (Tech Lead) | 2 | 2 | 3 | 2 | 2 | 2 | 2 |
 | Nguyễn Cẩm Vân (QA/Risk) | 2 | 2 | 1 | 1 | 2 | 3 | 2 |
 | Nguyễn Lê Anh Vũ (Dev/Docs) | 2 | 2 | 2 | 3 | 2 | 2 | 3 |
 
-Điểm được suy ra từ vai trò để hoàn thiện bản ước lượng; nhóm không gán hoặc bịa minh chứng bài tập/dự án. Nếu giảng viên yêu cầu self-assessment, từng thành viên cần tự xác nhận điểm của mình trước khi dùng ma trận làm baseline.
+Điểm được suy ra từ vai trò để hoàn thiện bản ước lượng; nhóm không gán hoặc bịa minh chứng bài tập/dự án. Nếu giảng viên yêu cầu self-assessment, từng thành viên cần tự xác nhận điểm của mình trước khi dùng ma trận làm baseline. ✔ = thành viên đã tự xác nhận giữ nguyên điểm (Nguyễn Hải Nam, 15/12/2026).
 
 ### Khoảng trống kỹ năng và điểm nghẽn cần theo dõi
 
@@ -78,8 +78,8 @@ Thang tham chiếu: 1 = mới làm quen; 2 = cần hướng dẫn; 3 = làm vi�
 | Kiến trúc và tích hợp AI tập trung ở Tech Lead; kỹ năng AI/prompt chưa có người được chấm trên mức cơ bản | `1.3.3`–`1.3.4`, `1.4.1`, `1.4.4`–`1.4.5`, `1.4.7` | Nguyễn Lê Anh Vũ phối hợp Dương Việt Anh | Pair review kiến trúc/API; ghi hướng dẫn chạy, xử lý timeout/quota; Vũ thực hành theo checklist trước khi nhận phần tích hợp độc lập. |
 | Frontend, thao tác bản nháp và một số luồng AI tập trung ở Dev/Docs | `1.3.2`, `1.4.2`–`1.4.3`, `1.4.6`, `1.5.4` | Dương Việt Anh | Chia sẻ cấu trúc giao diện và quy trình build; Tech Lead review PR/tài liệu chạy để có thể hỗ trợ khi Vũ bận. |
 | Khảo sát, truy vết và đặc tả yêu cầu tập trung ở BA | `1.2.1`–`1.2.4`, `1.3.1` | Nguyễn Thị Thu Hoài; Nguyễn Cẩm Vân hỗ trợ rà câu hỏi/dữ liệu | Dùng biểu mẫu chung để ghi nguồn, kết quả và giới hạn; PM hỗ trợ điều phối lịch, QA rà ẩn danh và tiêu chí thu thập. |
-| Kiểm thử và đánh giá chất lượng tập trung ở QA/Risk | `1.5.1`–`1.5.3` | Nguyễn Hải Nam và Nguyễn Lê Anh Vũ | QA hướng dẫn cách chạy test case; BA/Dev chạy hồi quy theo checklist, Vân giữ quyền tổng hợp và kết luận QA. |
-| Điều phối và quyết định quản lý tập trung ở PM | `1.1.2`, `1.1.7` và các quyết định phạm vi | Nguyễn Hải Nam hỗ trợ ghi biên bản/trạng thái | Duy trì log quyết định, mốc và người thay thế khi PM bận; vấn đề phạm vi vẫn theo thẩm quyền RACI/Task01. |
+| Kiểm thử và đánh giá chất lượng tập trung ở QA/Risk | `1.5.1`–`1.5.3` | Nguyễn Hải Nam (**đã đồng ý**, 15/12/2026) và Nguyễn Lê Anh Vũ | QA hướng dẫn cách chạy test case; BA/Dev chạy hồi quy theo checklist, Vân giữ quyền tổng hợp và kết luận QA. |
+| Điều phối và quyết định quản lý tập trung ở PM | `1.1.2`, `1.1.7` và các quyết định phạm vi | Nguyễn Hải Nam hỗ trợ ghi biên bản/trạng thái (**đã đồng ý**, 15/12/2026) | Duy trì log quyết định, mốc và người thay thế khi PM bận; vấn đề phạm vi vẫn theo thẩm quyền RACI/Task01. |
 
 Các người dự phòng và hoạt động trên là **đề xuất theo vai trò**, không tự đổi RACI hoặc giao việc chính thức. Nhóm trưởng cần xin ý kiến người liên quan trước khi áp dụng; cập nhật RACI, PERT và Project nếu nhóm thống nhất đổi phân công.
 

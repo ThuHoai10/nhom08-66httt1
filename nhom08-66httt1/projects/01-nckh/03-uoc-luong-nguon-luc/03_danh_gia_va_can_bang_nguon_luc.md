@@ -47,16 +47,18 @@ Capacity kịch bản của mỗi thành viên:
 
 6 × 6 × 0,75 = **27 giờ/người**.
 
+Riêng Nguyễn Hải Nam đã xác nhận ngày 15/12/2026 tổng giờ rảnh cả dự án là 30 giờ: 30 × 0,75 = **22,5 giờ**.
+
 ### 2.2. Bảng Demand và Capacity
 
 | Thành viên | Vai trò | Demand E (giờ) | Capacity kịch bản (giờ) | Utilization kịch bản |
 |---|---|---:|---:|---:|
 | Nguyễn Thị Thu Hoài | PM | 33,3 | 27 | 123,3% |
-| Nguyễn Hải Nam | BA | 57,2 | 27 | 211,9% |
+| Nguyễn Hải Nam | BA | 57,2 | 22,5 (đã xác nhận) | 254,2% |
 | Dương Việt Anh | Tech Lead | 87,5 | 27 | 324,1% |
 | Nguyễn Cẩm Vân | QA/Risk | 40,5 | 27 | 150,0% |
 | Nguyễn Lê Anh Vũ | Dev/Docs | 102,0 | 27 | 377,8% |
-| **Tổng** | | **320,5** | **135** | **237,4%** |
+| **Tổng** | | **320,5** | **130,5** | **245,6%** |
 
 Công thức tính mức sử dụng nguồn lực:
 
@@ -68,7 +70,7 @@ Ví dụ đối với Tech Lead:
 
 ### 2.3. Nhận xét kết quả
 
-- Tổng nhu cầu PERT hiện tại là 320,5 giờ; tổng Capacity theo kịch bản 6 tuần là 135 giờ, thiếu 185,5 giờ.
+- Tổng nhu cầu PERT hiện tại là 320,5 giờ; tổng Capacity theo kịch bản 6 tuần là 130,5 giờ, thiếu 190,0 giờ.
 - Tất cả thành viên đều vượt 100% Utilization theo kịch bản này; Dev/Docs và Tech Lead có mức cao nhất.
 - Đây là cảnh báo về độ vênh giữa ước lượng và giờ rảnh giả định, không phải kết luận quá tải thực tế vì từng người chưa xác nhận capacity và đa số R chưa xác nhận PERT.
 
@@ -83,7 +85,7 @@ Dựa trên kết quả ước lượng PERT và Capacity giả định, tải c
 | Thành viên | Demand (giờ) | Capacity kịch bản (giờ) | Chênh lệch (Demand - Capacity) | Đánh giá theo kịch bản |
 |---|---:|---:|---:|---|
 | Nguyễn Thị Thu Hoài | 33,3 | 27 | +6,3 | Vượt capacity kịch bản |
-| Nguyễn Hải Nam | 57,2 | 27 | +30,2 | Vượt capacity kịch bản |
+| Nguyễn Hải Nam | 57,2 | 22,5 | +34,7 | Vượt capacity (capacity đã xác nhận) |
 | Dương Việt Anh | 87,5 | 27 | +60,5 | Vượt capacity kịch bản cao |
 | Nguyễn Cẩm Vân | 40,5 | 27 | +13,5 | Vượt capacity kịch bản |
 | Nguyễn Lê Anh Vũ | 102,0 | 27 | +75,0 | Vượt capacity kịch bản cao nhất |
@@ -187,7 +189,7 @@ Một số thông tin cần được nhóm tiếp tục xác nhận để hoàn 
 
 ### 5.4. Kết luận
 
-Qua đánh giá, tổng nhu cầu PERT là 320,5 giờ, trong khi Capacity theo kịch bản hiện tại là 135 giờ (6 tuần × 6 giờ/tuần × 0,75 × 5 người). Chênh lệch là 185,5 giờ. Kết quả chỉ phản ánh kịch bản, chưa phải dự báo cuối cùng vì giờ rảnh thực tế và PERT của các R chưa được xác nhận đầy đủ.
+Qua đánh giá, tổng nhu cầu PERT là 320,5 giờ, trong khi Capacity theo kịch bản hiện tại là 130,5 giờ (4 người × 27 giờ theo giả định 6 tuần × 6 giờ/tuần × 0,75, cộng 22,5 giờ Nam đã xác nhận). Chênh lệch là 190,0 giờ. Kết quả chỉ phản ánh kịch bản, chưa phải dự báo cuối cùng vì giờ rảnh thực tế và PERT của các R chưa được xác nhận đầy đủ.
 
 Nhóm cần xác nhận lại quỹ giờ thực tế, xem xét phương án cân bằng nguồn lực và thường xuyên theo dõi tiến độ để đảm bảo dự án được thực hiện hiệu quả.
 
@@ -262,8 +264,8 @@ Qua quá trình đánh giá, nhóm đã xác định được nhu cầu nhân l�
 Kết quả ước lượng ban đầu cho thấy:
 
 - Tổng nhu cầu công việc: 320,5 giờ theo tổng PERT cập nhật.
-- Quỹ giờ khả dụng theo kịch bản: 135 giờ (27 giờ/người × 5 người).
-- Phần thiếu hụt theo kịch bản: 185,5 giờ.
+- Quỹ giờ khả dụng theo kịch bản: 130,5 giờ (27 giờ/người × 4 người + 22,5 giờ của Nam đã xác nhận).
+- Phần thiếu hụt theo kịch bản: 190,0 giờ.
 - Một số vị trí có khối lượng công việc vượt quá năng lực dự kiến.
 
 Vì vậy, nhóm cần tiếp tục xác nhận thời gian thực tế của từng thành viên và thống nhất phương án cân bằng nguồn lực trước khi triển khai.
