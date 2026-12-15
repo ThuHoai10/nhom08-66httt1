@@ -72,13 +72,13 @@ def lam_sach(s):
 
 
 def dem_nhieu(gia_tri, phuong_an):
-    """Tách ô nhiều lựa chọn; phương án không chứa dấu phẩy nên so khớp chuỗi là đủ."""
+    """Tách ô nhiều lựa chọn (Google Forms nối bằng ", " hoặc ";"); phương án không chứa dấu phẩy/chấm phẩy nên so khớp chuỗi là đủ."""
     chon, con_lai = [], gia_tri
     for pa in phuong_an:
         if pa in con_lai:
             chon.append(pa)
             con_lai = con_lai.replace(pa, "", 1)
-    khac = con_lai.strip(" ,")
+    khac = con_lai.strip(" ,;")
     return chon, khac
 
 
