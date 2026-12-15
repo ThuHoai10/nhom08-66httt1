@@ -16,7 +16,8 @@
 | Cỡ mẫu tối thiểu | **3 giáo viên** (theo SMART OBJ-01 và tiêu chí của Issue #10). Mục tiêu mong muốn: 5–10 giáo viên. |
 | Cách chọn mẫu | Chọn mẫu thuận tiện (*convenience sampling*): giáo viên là người quen, giáo viên trường cũ của các thành viên, hoặc do GVHD giới thiệu. |
 | Hình thức | (1) **Bảng hỏi trực tuyến** (Google Forms) theo Mục 3, khoảng 10 phút; và/hoặc (2) **Phỏng vấn ngắn** 15–20 phút (gặp trực tiếp hoặc gọi video) theo Mục 4. |
-| Thời gian thu thập | [Điền khoảng ngày thực tế] |
+| Biểu mẫu trực tuyến | [Google Form](https://docs.google.com/forms/d/e/1FAIpQLSf1v_WLz-dAWf3crW0_FApwY9uRdan9K4pJsiBds8yL6GftqQ/viewform), tạo ngày 15/12/2026 bằng `khao_sat/tao_google_form.gs` |
+| Thời gian thu thập | Bắt đầu 15/12/2026; [điền ngày kết thúc] |
 | Đồng ý tham gia | Đọc lời mời ở Mục 2. Giáo viên đánh dấu đồng ý trước khi trả lời. Có quyền dừng bất cứ lúc nào. |
 | Ẩn danh | Không thu thập họ tên, tên trường, số điện thoại, email trong dữ liệu báo cáo. Mỗi người được gán mã **GV1, GV2, …**. Nếu cần liên hệ lại, thông tin liên lạc được lưu riêng, không đưa lên GitHub và xóa khi kết thúc học phần. |
 | Phân tích | Câu hỏi đóng: đếm số lượng và tỉ lệ (với mẫu nhỏ chỉ báo **số người**, không suy rộng). Câu hỏi mở: gom nhóm theo chủ đề (khó khăn, nhu cầu, lo ngại), trích dẫn ngắn có mã GV. |
