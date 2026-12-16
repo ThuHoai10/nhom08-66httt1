@@ -41,61 +41,66 @@ Quỹ giờ khả dụng (Capacity) được tính theo công thức:
 
 **Available Hours = Số tuần × Giờ rảnh mỗi tuần × Focus Factor**
 
-Theo kịch bản lập kế hoạch tại file `01_co_cau_va_nang_luc_nguon_luc.md`, thời gian dự án là 6 tuần, mức rảnh trung bình giả định 6 giờ/tuần/người và Focus Factor = 0,75. Mức 6 giờ/tuần đã được xem là trung bình qua tuần thi và các ngày học; cần thay bằng số thực tế từng thành viên xác nhận.
+Theo capacity toàn kỳ đã được các thành viên xác nhận tại file `01_co_cau_va_nang_luc_nguon_luc.md`, mỗi người có số giờ/tuần khác nhau; Focus Factor thống nhất là 0,75. Không dùng một mức 6 giờ/tuần chung cho toàn nhóm.
 
-Capacity kịch bản của mỗi thành viên:
+Capacity hiệu dụng toàn kỳ theo thành viên:
 
-6 × 6 × 0,75 = **27 giờ/người**.
-
-Riêng Nguyễn Hải Nam đã xác nhận ngày 15/12/2026 tổng giờ rảnh cả dự án là 30 giờ: 30 × 0,75 = **22,5 giờ**.
+- Hoài: 6 giờ/tuần × 6 tuần × 0,75 = **27,0 giờ**.
+- Nam: 30 giờ toàn kỳ × 0,75 = **22,5 giờ**.
+- Việt Anh: 7 giờ/tuần × 6 tuần × 0,75 = **31,5 giờ**.
+- Vân: 6 giờ/tuần × 6 tuần × 0,75 = **27,0 giờ**.
+- Anh Vũ: 6 giờ/tuần × 6 tuần × 0,75 = **27,0 giờ**.
+- **Tổng Capacity toàn kỳ: 135,0 giờ.**
 
 ### 2.2. Bảng Demand và Capacity
 
-| Thành viên | Vai trò | Demand E (giờ) | Capacity kịch bản (giờ) | Utilization kịch bản |
+| Thành viên | Vai trò | Demand E (giờ) | Capacity toàn kỳ đã xác nhận (giờ) | Mức tải so với capacity |
 |---|---|---:|---:|---:|
-| Nguyễn Thị Thu Hoài | PM | 33,3 | 27 | 123,3% |
-| Nguyễn Hải Nam | BA | 57,2 | 22,5 (đã xác nhận) | 254,2% |
-| Dương Việt Anh | Tech Lead | 87,5 | 27 | 324,1% |
-| Nguyễn Cẩm Vân | QA/Risk | 40,5 (PERT đã xác nhận) | 27 (đã xác nhận) | 150,0% |
-| Nguyễn Lê Anh Vũ | Dev/Docs | 102,0 | 27 | 377,8% |
-| **Tổng** | | **320,5** | **130,5** | **245,6%** |
+| Nguyễn Thị Thu Hoài | PM | 41,3 | 27,0 | 152,96% |
+| Nguyễn Hải Nam | BA | 57,2 | 22,5 | 254,22% |
+| Dương Việt Anh | Tech Lead | 87,5 | 31,5 | 277,78% |
+| Nguyễn Cẩm Vân | QA/Risk | 40,5 | 27,0 | 150,00% |
+| Nguyễn Lê Anh Vũ | Dev/Docs | 102,0 | 27,0 | 377,78% |
+| **Tổng** | | **328,5** | **135,0** | **243,33%** |
 
 Công thức tính mức sử dụng nguồn lực:
 
-**Utilization = Demand E / Available Hours × 100%**
+**Mức tải = Demand E / Capacity hiệu dụng toàn kỳ × 100%**
 
 Ví dụ đối với Tech Lead:
 
-87,5 / 27 × 100% = **324,1%**.
+87,5 / 31,5 × 100% = **277,78%**.
 
 ### 2.3. Nhận xét kết quả
 
-- Tổng nhu cầu PERT hiện tại là 320,5 giờ; tổng Capacity theo kịch bản 6 tuần là 130,5 giờ, thiếu 190,0 giờ.
-- Tất cả thành viên đều vượt 100% Utilization theo kịch bản này; Dev/Docs và Tech Lead có mức cao nhất.
-- Đây là cảnh báo về độ vênh giữa ước lượng PERT và giờ rảnh giả định hoặc đã xác nhận. Dữ liệu PERT của Nguyễn Hải Nam và Nguyễn Cẩm Vân đã được xác nhận; ba thành viên còn lại vẫn cần xác nhận O/M/P hoặc số liệu ước lượng. Capacity của Cẩm Vân đã được xác nhận là 27 giờ cả giai đoạn; Capacity của ba thành viên còn lại vẫn là kịch bản.
+Theo Demand còn lại khoảng 229,7 giờ trong 17 ngày lịch đến hạn 02/01/2027, nhóm cần bố trí bình quân **26–30 giờ/người/tuần trước Focus Factor** để hoàn thành phần còn lại và dự phòng khoảng 15%. Phép quy đổi chia đều 229,7 giờ (hoặc khoảng 264,2 giờ gồm dự phòng) cho 5 thành viên trong khoảng 17/7 tuần, sau đó tính Focus Factor 0,75: nhu cầu xấp xỉ 25,2–29,0 giờ/người/tuần. Nhóm trưởng đã duyệt đây là **mục tiêu kế hoạch cấp nhóm**; nó không thay đổi Capacity toàn kỳ đã duyệt là 135,0 giờ và không tự tạo cam kết giờ cá nhân. PM điều phối việc hỗ trợ và theo dõi khả năng thực hiện theo mục tiêu này.
 
-**Lưu ý về độ tin cậy:** Các tỷ lệ trên chỉ là kết quả phân tích theo Capacity giả định, chưa phải số liệu thực tế đã được các thành viên xác nhận. PERT hiện phân bổ toàn bộ E của mỗi gói cho người giữ vai trò R, kể cả phần công việc có phối hợp, nên tải của từng người có thể đang được tính theo hướng thận trọng. Cần xác nhận lại giờ rảnh, Focus Factor và O/M/P trước khi chốt Resource Baseline.
+- Tổng nhu cầu PERT hiện tại là 328,5 giờ; tổng Capacity hiệu dụng toàn kỳ đã xác nhận là 135,0 giờ, chênh lệch thiếu 193,5 giờ.
+- Tất cả thành viên đều vượt 100% mức tải so với Capacity toàn kỳ đã xác nhận; Dev/Docs và Tech Lead có mức cao nhất.
+- Đây là cảnh báo về độ vênh giữa Demand PERT 328,5 giờ và Capacity toàn kỳ 135,0 giờ đã xác nhận. Mức sử dụng chung là 243,33%; cần xem kết quả này là tín hiệu thiếu capacity, không phải bằng chứng rằng nhóm đã cân bằng tải.
+
+**Lưu ý về cách hiểu:** Các tỷ lệ so sánh dùng Capacity toàn kỳ đã được nhóm trưởng duyệt trong tệp `01`, sau khi áp dụng Focus Factor 0,75. Đây là tải theo baseline phân công R hiện hành, trước khi áp dụng các hoạt động hỗ trợ; PERT tính toàn bộ E cho người R kể cả gói có phối hợp nên tải cá nhân có thể đang được tính theo hướng thận trọng. Baseline PERT đã được nhóm trưởng duyệt; R báo PM khi khối lượng thực tế làm thay đổi estimate.
 
 ## 3. Phân tích tải công việc và điểm nghẽn nguồn lực (Resource Workload Analysis)
 
 ### 3.1. Phân tích tải công việc theo thành viên
 
-Dựa trên kết quả ước lượng PERT và Capacity giả định, tải công việc của các thành viên được đánh giá như sau:
+Dựa trên kết quả PERT và Capacity hiệu dụng toàn kỳ đã xác nhận, bảng sau so sánh tải theo người R; đây chưa phải bảng sau khi leveling:
 
-| Thành viên | Demand (giờ) | Capacity kịch bản (giờ) | Chênh lệch (Demand - Capacity) | Đánh giá theo kịch bản |
+| Thành viên | Demand (giờ) | Capacity toàn kỳ (giờ) | Chênh lệch (Demand - Capacity) | Đánh giá |
 |---|---:|---:|---:|---|
-| Nguyễn Thị Thu Hoài | 33,3 | 27 | +6,3 | Vượt capacity kịch bản |
-| Nguyễn Hải Nam | 57,2 | 22,5 | +34,7 | Vượt capacity (capacity đã xác nhận) |
-| Dương Việt Anh | 87,5 | 27 | +60,5 | Vượt capacity kịch bản cao |
-| Nguyễn Cẩm Vân | 40,5 | 27 | +13,5 | PERT đã xác nhận; vượt capacity |
-| Nguyễn Lê Anh Vũ | 102,0 | 27 | +75,0 | Vượt capacity kịch bản cao nhất |
+| Nguyễn Thị Thu Hoài | 41,3 | 27,0 | +14,3 | Vượt capacity |
+| Nguyễn Hải Nam | 57,2 | 22,5 | +34,7 | Vượt capacity |
+| Dương Việt Anh | 87,5 | 31,5 | +56,0 | Vượt capacity |
+| Nguyễn Cẩm Vân | 40,5 | 27,0 | +13,5 | Vượt capacity |
+| Nguyễn Lê Anh Vũ | 102,0 | 27,0 | +75,0 | Vượt capacity |
 
 Chênh lệch được tính theo công thức:
 
 **Workload Gap = Demand - Capacity**
 
-- Giá trị âm: Demand thấp hơn Capacity giả định.
-- Giá trị dương: Demand vượt Capacity giả định.
+- Giá trị âm: Demand thấp hơn Capacity đã xác nhận.
+- Giá trị dương: Demand vượt Capacity đã xác nhận.
 
 ### 3.2. Xác định các điểm nghẽn nguồn lực
 
@@ -108,13 +113,13 @@ Qua kết quả phân tích, nhóm nhận thấy một số vị trí có nguy c
 
 ### 3.3. Nhận định chung
 
-Kết quả phân tích cho thấy Demand cao hơn Capacity theo kịch bản 6 tuần. Đặc biệt, Tech Lead và Dev/Docs có chênh lệch lớn nhất. So với kịch bản 10 tuần cũ, capacity giảm từ 45 xuống 27 giờ/người do lịch thời gian được cập nhật; số giờ rảnh trung bình 6 giờ/tuần vẫn cần từng người xác nhận.
+Demand của cả 26 gói cao hơn Capacity toàn kỳ 135 giờ. Tech Lead và Dev/Docs có khoảng thiếu lớn nhất theo phân công R. Nhóm trưởng đã duyệt mục tiêu điều phối 26–30 giờ/người/tuần cho giai đoạn còn lại; PM theo dõi việc bố trí hỗ trợ và cập nhật năng lực thực tế trong quá trình thực hiện.
 
-Tuy nhiên, đây mới là kết quả phân tích sơ bộ dựa trên việc phân bổ toàn bộ thời gian ước lượng của mỗi gói WBS cho người chịu trách nhiệm R. Trước khi đưa ra quyết định điều chỉnh, nhóm cần xác nhận lại thời gian thực tế, mức độ tham gia của các thành viên phối hợp và phạm vi công việc theo RACI.
+Kết quả phân tích phân bổ toàn bộ thời gian ước lượng của mỗi gói WBS cho người chịu trách nhiệm R. Nhóm trưởng đã duyệt nguyên tắc phân bổ hỗ trợ, giữ nguyên R cho tới khi có thay đổi được ghi nhận trong RACI và GitHub Projects.
 
-Việc xác định điểm nghẽn là cơ sở để đề xuất phương án cân bằng nguồn lực ở phần tiếp theo. Chưa có số liệu sau leveling vì nhóm chưa chốt giờ khả dụng thực tế hoặc thay đổi phân công RACI.
+Việc xác định điểm nghẽn là cơ sở cho phương án cân bằng nguồn lực ở phần tiếp theo. Báo cáo chưa đưa số liệu sau leveling vì các thay đổi hỗ trợ/Assignee chưa được ghi thành phân công cụ thể và cập nhật vào RACI, GitHub Projects.
 
-## 4. Đề xuất phương án cân bằng nguồn lực (Resource Leveling)
+## 4. Phương án cân bằng nguồn lực đã được duyệt (Resource Leveling)
 
 ### 4.1. Mục tiêu cân bằng nguồn lực
 
@@ -124,7 +129,7 @@ Việc cân bằng nguồn lực nhằm:
 - Sử dụng hiệu quả thời gian và năng lực của các thành viên.
 - Đảm bảo chất lượng sản phẩm và tiến độ thực hiện dự án.
 
-### 4.2. Các phương án đề xuất
+### 4.2. Các phương án được nhóm trưởng duyệt
 
 | Vấn đề | Phương án đề xuất | Kết quả kỳ vọng |
 |---|---|---|
@@ -132,7 +137,9 @@ Việc cân bằng nguồn lực nhằm:
 | Dev/Docs có Demand cao nhất | Chia nhỏ các công việc tài liệu, chuẩn bị dữ liệu kiểm thử và cập nhật hướng dẫn để các thành viên khác có thể phối hợp. | Giảm áp lực công việc phụ trợ cho Dev/Docs. |
 | BA có nguy cơ quá tải | PM hỗ trợ điều phối khảo sát, tổng hợp lịch họp và thu thập ý kiến. | Hỗ trợ BA hoàn thành công việc đúng kế hoạch. |
 | QA/Risk cần đảm bảo thời gian kiểm thử | Dev hỗ trợ kiểm thử hồi quy; Tech Lead hỗ trợ phân tích lỗi kỹ thuật. QA vẫn giữ vai trò kiểm soát chất lượng. | Tăng khả năng phát hiện và xử lý lỗi. |
-| Một số thành viên còn Capacity theo kịch bản | Xem xét giao thêm các nhiệm vụ hỗ trợ phù hợp với kỹ năng và thời gian thực tế sau khi nhóm thống nhất. | Tận dụng tốt hơn nguồn lực hiện có. |
+| Tăng cường hỗ trợ theo mục tiêu 26–30 giờ/người/tuần | PM điều phối phần tài liệu, kiểm thử, chuẩn bị dữ liệu và rà soát kỹ thuật cho thành viên phù hợp; giữ nguyên R chính nếu chưa cập nhật RACI. | Tăng khả năng hoàn thành phần Demand còn lại trong thời hạn kế hoạch. |
+
+> Nhóm trưởng đã duyệt các hướng hỗ trợ trên làm phương án leveling ngày 17/12/2026. Việc phê duyệt phương án không có nghĩa các Assignee/RACI đã đổi hoặc tải sau leveling đã được xác nhận; các đầu việc hỗ trợ cụ thể cần được ghi vào Issue và Project khi phân công.
 
 ### 4.3. Nguyên tắc điều chỉnh và phân công
 
@@ -153,11 +160,11 @@ Sau khi nhóm thống nhất phương án điều chỉnh, cần:
 - Kiểm tra tiến độ các công việc có nguy cơ trở thành điểm nghẽn.
 - Đánh giá lại phương án nếu một thành viên tiếp tục vượt Capacity.
 
-**Lưu ý:** Các nội dung trên là phương án đề xuất, chưa phải quyết định phân công chính thức. Việc điều chỉnh chỉ được thực hiện sau khi các thành viên thống nhất.
+**Trạng thái:** Phương án hỗ trợ đã được nhóm trưởng duyệt. Khi giao một đầu việc cụ thể hoặc thay đổi người R, cập nhật Assignee, RACI, PERT và Project để phản ánh phân công thực tế.
 
 ### 4.5. Điều kiện áp dụng
 
-Các phương án cân bằng nguồn lực chỉ được triển khai sau khi các thành viên thống nhất về thời gian, năng lực và phạm vi công việc được điều chỉnh.
+Triển khai phương án theo mục tiêu kế hoạch đã duyệt; PM ghi nhận giờ khả dụng thực tế và điều chỉnh lịch/đầu việc nếu thành viên không đáp ứng được mức mục tiêu.
 ## 5. Theo dõi, kiểm soát và kết luận nguồn lực (Resource Monitoring & Control)
 
 ### 5.1. Theo dõi nguồn lực
@@ -178,9 +185,9 @@ Khi phát hiện công việc bị chậm tiến độ hoặc thành viên bị 
 - Điều chỉnh thứ tự ưu tiên công việc khi cần thiết.
 - Cập nhật lại bảng phân công, ước lượng PERT và GitHub Projects nếu có thay đổi được nhóm thống nhất.
 
-### 5.3. Các vấn đề cần xác nhận
+### 5.3. Theo dõi và cập nhật khi triển khai
 
-Một số thông tin cần được nhóm tiếp tục xác nhận để hoàn thiện kế hoạch nguồn lực:
+Baseline PERT, Capacity và phương án hỗ trợ đã được nhóm trưởng duyệt. Trong triển khai, PM theo dõi và cập nhật các dữ liệu vận hành sau:
 
 - Thời gian rảnh thực tế của từng thành viên.
 - Năng lực và mức độ phù hợp của từng thành viên với công việc được giao.
@@ -189,9 +196,9 @@ Một số thông tin cần được nhóm tiếp tục xác nhận để hoàn 
 
 ### 5.4. Kết luận
 
-Qua đánh giá, tổng nhu cầu PERT là 320,5 giờ, trong khi Capacity theo kịch bản hiện tại là 130,5 giờ (4 người × 27 giờ theo giả định 6 tuần × 6 giờ/tuần × 0,75, cộng 22,5 giờ Nam đã xác nhận). Chênh lệch là 190,0 giờ. Kết quả chỉ phản ánh kịch bản, chưa phải dự báo cuối cùng vì giờ rảnh thực tế và PERT của các R chưa được xác nhận đầy đủ.
+Qua đánh giá, tổng Demand PERT baseline được duyệt là 328,5 giờ và Capacity hiệu dụng toàn kỳ là 135,0 giờ (Hoài 27,0h + Nam 22,5h + Việt Anh 31,5h + Vân 27,0h + Anh Vũ 27,0h). Chênh lệch trước hỗ trợ là 193,5 giờ. Nhóm trưởng đã duyệt phương án leveling và mục tiêu tăng cường 26–30 giờ/người/tuần ở giai đoạn còn lại; PM tiếp tục phân công cụ thể và cập nhật số liệu sau hỗ trợ để theo dõi tiến độ.
 
-Nhóm cần xác nhận lại quỹ giờ thực tế, xem xét phương án cân bằng nguồn lực và thường xuyên theo dõi tiến độ để đảm bảo dự án được thực hiện hiệu quả.
+PM theo dõi giờ thực tế và mức độ hỗ trợ so với phương án đã duyệt; nếu capacity thực tế không đạt mục tiêu, báo nhóm trưởng để điều chỉnh lịch hoặc phạm vi và cập nhật các tài liệu liên quan.
 
 ## 6. Tiêu chí đánh giá hiệu quả cân bằng nguồn lực (Resource Leveling Evaluation)
 
@@ -263,9 +270,9 @@ Qua quá trình đánh giá, nhóm đã xác định được nhu cầu nhân l�
 
 Kết quả ước lượng ban đầu cho thấy:
 
-- Tổng nhu cầu công việc: 320,5 giờ theo tổng PERT cập nhật.
-- Quỹ giờ khả dụng theo kịch bản: 130,5 giờ (27 giờ/người × 4 người + 22,5 giờ của Nam đã xác nhận).
-- Phần thiếu hụt theo kịch bản: 190,0 giờ.
+- Tổng nhu cầu công việc: 328,5 giờ theo tổng PERT cập nhật.
+- Capacity hiệu dụng toàn kỳ đã xác nhận: 135,0 giờ (Hoài 27,0h + Nam 22,5h + Việt Anh 31,5h + Vân 27,0h + Anh Vũ 27,0h).
+- Chênh lệch giữa Demand toàn kỳ và Capacity đã xác nhận: 193,5 giờ.
 - Một số vị trí có khối lượng công việc vượt quá năng lực dự kiến.
 
 Vì vậy, nhóm cần tiếp tục xác nhận thời gian thực tế của từng thành viên và thống nhất phương án cân bằng nguồn lực trước khi triển khai.

@@ -1,15 +1,15 @@
 # 01. Cơ cấu và năng lực nguồn lực
 
-> **Trạng thái:** Cập nhật ngày 16/12/2026 để tách năng lực toàn kỳ khỏi năng lực còn lại đến **02/01/2027**. Nhóm trưởng xác nhận ngày kết thúc, mức 6 giờ/tuần và Focus Factor 0,75. Từ tối đa 107 giờ rảnh cá nhân trong chặng cuối, kế hoạch dành 15 giờ cho dự án (Capacity hiệu dụng 11,25 giờ), phân bổ 5h (16–20/12), 4h (21–27/12), 6h (28/12–02/01) để giảm tải tuần thi. Nhóm trưởng đồng ý hỗ trợ dự phòng, phạm vi cụ thể chờ nhóm thống nhất. Nguyễn Hải Nam xác nhận ngày 15/12 tổng 30 giờ rảnh toàn kỳ, bận thi tuần 14–20/12 và đồng ý làm người dự phòng. Nguyễn Cẩm Vân xác nhận ngày 15/12 mức trung bình 6 giờ/tuần và Focus Factor 0,75 tại [Issue #3](https://github.com/ThuHoai10/nhom08-66httt1/issues/3#issuecomment-7740081388); giờ còn lại của Nam và Vân chưa được xác nhận riêng. Giờ rảnh của Việt Anh và Anh Vũ vẫn là giả định. Đối chiếu WBS với Task01 và ma trận Task02 tại [`02_bang_anh_xa_wbs_issues.md`](../02-github-projects/02_bang_anh_xa_wbs_issues.md).
+> **Trạng thái:** Cập nhật ngày 17/12/2026. Nhóm trưởng duyệt Capacity toàn kỳ 135,0 giờ hiệu dụng: Hoài 27,0h; Nam 22,5h; Việt Anh 31,5h; Vân 27,0h; Anh Vũ 27,0h. Hoài xác nhận mức trung bình 6 giờ/tuần, Focus Factor 0,75; PM duyệt phân bổ 15 giờ làm việc cho Hoài trong chặng còn lại (trước Focus Factor), tương ứng 11,25 giờ hiệu dụng. Mục tiêu 26–30 giờ/người/tuần ở file `03` là chỉ tiêu điều phối được nhóm trưởng duyệt cho nhu cầu chung, không phải capacity cá nhân đồng đều; PM theo dõi và phân công hỗ trợ theo lịch thực tế. Hoài và Nam đồng ý làm dự phòng; đầu việc hỗ trợ cụ thể được ghi vào Issue khi phân công. Nguyễn Hải Nam xác nhận 30 giờ rảnh toàn kỳ; Nguyễn Cẩm Vân xác nhận 6 giờ/tuần và Focus Factor 0,75; Dương Việt Anh xác nhận 7 giờ/tuần; Nguyễn Lê Anh Vũ xác nhận 6 giờ/tuần. Đối chiếu WBS với Task01 và ma trận Task02 tại [`02_bang_anh_xa_wbs_issues.md`](../02-github-projects/02_bang_anh_xa_wbs_issues.md).
 
 ## 1. Cơ cấu nguồn lực (RBS)
 
 | RBS | Nguồn lực | Đơn vị cần ghi nhận | Cơ sở hiện tại / việc cần xác nhận |
 |---|---|---|---|
-| 1 | Nhân lực | Person-hours; kỹ năng 1–5; giờ khả dụng/tuần; Focus Factor | 5 thành viên theo `danhsachnhom.md`; kế hoạch tạm dùng 6 giờ/tuần/người và Focus Factor 0,75. Phải thay bằng số giờ từng người xác nhận trước khi chốt baseline. |
-| 2 | Hạ tầng và thiết bị | Cấu hình CPU/RAM/GPU; giờ GPU; tháng thuê | Phương án đề xuất là dùng laptop cá nhân và chạy demo local; chưa có thông số máy từng thành viên. Chỉ tính GPU/cloud/VPS nếu nhóm chọn phương án cần dùng. |
-| 3 | Phần mềm, API và dữ liệu | Tài khoản; lượt gọi/token; dung lượng; giấy phép | Dùng Git/GitHub và công cụ phát triển dự kiến trong `danhsachnhom.md`; nhà cung cấp API AI và nguồn dữ liệu chưa được nhóm chốt. Chỉ dùng dữ liệu minh họa/ẩn danh; không đưa khóa API hoặc dữ liệu cá nhân học sinh lên repository. |
-| 4 | Ngân sách và dự phòng | VNĐ; chi phí trực tiếp; dự phòng 10–20% | Kịch bản cơ sở ưu tiên công cụ miễn phí và demo local; khoản chi trả phí chỉ phát sinh khi nhóm thống nhất. Đối chiếu dự toán và dự phòng trong `05_du_toan_chi_phi_va_ha_tang.md`. |
+| 1 | Nhân lực | Person-hours; kỹ năng 1–5; giờ khả dụng/tuần; Focus Factor | Baseline được nhóm trưởng duyệt ngày 17/12/2026: Capacity hiệu dụng 135,0 giờ cho 5 thành viên, Focus Factor 0,75; từng mức cá nhân được liệt kê tại Mục 2. Mục tiêu 26–30 giờ/người/tuần ở chặng còn lại là kế hoạch tăng cường cấp nhóm, không thay thế Capacity toàn kỳ. |
+| 2 | Hạ tầng và thiết bị | Cấu hình CPU/RAM/GPU; giờ GPU; tháng thuê | Baseline được nhóm trưởng duyệt: dùng 5 laptop cá nhân, ưu tiên chạy demo local; VPS/cloud là phương án dự phòng theo dự toán file `05`. Cấu hình máy cụ thể được kiểm tra trước khi cài đặt/chạy demo. |
+| 3 | Phần mềm, API và dữ liệu | Tài khoản; lượt gọi/token; dung lượng; giấy phép | Nhóm trưởng duyệt định hướng dùng Git/GitHub, công cụ mã nguồn mở, ưu tiên Free Tier/local và dữ liệu minh họa/ẩn danh. Khối lượng dữ liệu và nhà cung cấp/quota API là thông số triển khai cần chốt trong các WBS tương ứng; không đưa khóa API hoặc dữ liệu cá nhân học sinh lên repository. |
+| 4 | Ngân sách và dự phòng | VNĐ; chi phí trực tiếp; dự phòng 10–20% | Nhóm trưởng duyệt phương án cơ sở 0 VNĐ và khoản dự phòng tối đa theo file `05`; đây là baseline ngân sách kế hoạch, không phải chứng từ chi phí hay báo giá dịch vụ. Chỉ phát sinh khoản chi sau khi đối chiếu giá thực tế và ghi nhận chi phí. |
 
 ### 1.1. Liên kết với Task02
 
@@ -57,7 +57,7 @@ Bảng dưới đây mô tả **capacity dự kiến cho toàn kỳ 23/11/2026�
 
 Kế hoạch nên ưu tiên phiên làm việc dài vào các ngày ít vướng lịch học; không mặc định thứ Tư, thứ Bảy hoặc tuần 21–27/12 là không làm được. Nếu giờ rảnh thực tế trung bình thấp hơn 6 giờ/tuần trong giai đoạn thi, cập nhật Capacity bằng số giờ thấp hơn thay vì loại bỏ cả tuần.
 
-Theo PERT hiện tại, Demand toàn kỳ là **328,5 giờ**; capacity toàn kỳ theo kịch bản là **130,5 giờ**, gồm 3 giả định × 27 giờ, Vân 27 giờ theo mức trung bình đã xác nhận và Nam 22,5 giờ đã xác nhận từ 30 giờ rảnh toàn kỳ. Chênh lệch 198,0 giờ là cảnh báo cho toàn kỳ, nhưng chưa cho biết khối lượng còn lại tại ngày rà soát vì một số WBS đã hoàn thành hoặc đang làm. Ngày 16/12 còn 18 ngày tính cả hai đầu mốc đến 02/01/2027; cần cập nhật bảng dưới đây bằng trạng thái Issue, giờ đã dùng và khả năng tham gia còn lại trước khi đánh giá tải cho chặng cuối.
+Theo PERT hiện tại, Demand toàn kỳ là **328,5 giờ**; Capacity toàn kỳ đã thống nhất là **135,0 giờ**, gồm Hoài 27,0h + Nam 22,5h + Việt Anh 31,5h + Vân 27,0h + Anh Vũ 27,0h. Chênh lệch toàn kỳ là **193,5 giờ**. Đây là cảnh báo về khả năng thực hiện phạm vi trong capacity đã thống nhất; không đồng nghĩa toàn bộ effort còn lại vì một số WBS đã hoàn thành. Bảng dưới đây tách giờ đã dùng và Demand còn lại để theo dõi chặng đến 02/01/2027.
 
 ### 2.1. Dữ liệu cần có để tính capacity và Demand còn lại
 
@@ -74,7 +74,7 @@ Với gói đã hoàn thành, ghi giờ thực tế nếu có time log; nếu kh
 
 Khi có số liệu, tính `Utilization còn lại = Demand còn lại / Capacity còn lại hiệu dụng × 100%`. Gói đang In Progress phải dùng effort còn lại do R đánh giá, không lấy nguyên E toàn gói nếu một phần việc đã thực hiện. Kết quả này là đầu vào cho bảng trước/sau cân bằng trong file `03_danh_gia_va_can_bang_nguon_luc.md`.
 
-> 107 giờ là tổng quỹ rảnh cá nhân mà Hoài báo có thể dùng cho công việc khác trong chặng cuối, không phải cam kết dành cho dự án. Theo đề nghị giảm tải trong tuần thi, tạm lập kế hoạch 15 giờ dự án cho 18 ngày còn lại, xấp xỉ giả định 6 giờ/tuần đã dùng ở kịch bản toàn kỳ; Capacity hiệu dụng = 15 × 0,75 = 11,25 giờ. Đây là mức phân bổ kế hoạch đề xuất, không phải giờ thực tế đã làm. Giờ đã dùng và Demand còn lại vẫn cần đối chiếu Issue/time log trước khi kết luận tải.
+> 107 giờ là tổng quỹ rảnh cá nhân Hoài báo có thể dùng cho công việc khác trong chặng cuối, không phải toàn bộ thời gian dành cho dự án. Nhóm trưởng duyệt phân bổ 15 giờ dự án cho Hoài trong 18 ngày còn lại; Capacity hiệu dụng = 15 × 0,75 = 11,25 giờ. Đây là kế hoạch được duyệt, không phải giờ thực tế đã làm. Giờ đã dùng và Demand còn lại được theo dõi qua Issue/time log khi triển khai.
 
 Khi rà tải, ưu tiên xem xét chuyển phần hỗ trợ có thể tách riêng—chuẩn bị tài liệu, dữ liệu kiểm thử, chạy hồi quy, tổng hợp báo cáo/slide—cho thành viên còn capacity và phù hợp kỹ năng. Nhóm trưởng đồng ý hỗ trợ dự phòng; phạm vi hỗ trợ cần được nhóm chốt theo đầu việc và kỹ năng, không tự đổi RACI/Assignee. Nếu chuyển trách nhiệm chính, nhóm phải thống nhất và cập nhật đồng bộ RACI, PERT, Issue/Assignee. Các gói kiến trúc và tích hợp kỹ thuật cần giữ người có chuyên môn làm R; có thể bố trí người dự phòng pair work cho phần phù hợp để giảm phụ thuộc.
 
@@ -110,10 +110,10 @@ Các việc phối hợp cần được tính vào effort của gói tương ứ
 
 | Nhóm nguồn lực | Baseline/đề xuất hiện có | Việc cần xác nhận |
 |---|---|---|
-| Thiết bị / compute | Dự kiến 5 laptop cá nhân; prototype ưu tiên chạy local, không mặc định cần GPU rời hoặc cloud. | Mỗi người xác nhận khả năng chạy stack dự kiến (React/Vite, Python/FastAPI, PostgreSQL); Tech Lead quyết định nếu cần GPU/cloud. |
-| Phần mềm / API | Git/GitHub, VS Code và phần mềm mã nguồn mở; API AI chưa chốt, dự toán lựa chọn miễn phí làm baseline và phương án trả phí làm dự phòng. | Tech Lead xác nhận nhà cung cấp, hạn mức, phiên bản và chi phí trước khi đưa vào kiến trúc; không commit khóa API. |
-| Dữ liệu | Dùng dữ liệu minh họa/ẩn danh; không dùng dữ liệu cá nhân học sinh. | BA xác nhận nguồn, quyền sử dụng, số lượng và công sức làm sạch; không coi khảo sát là đã có nếu chưa thu thập. |
-| Ngân sách | Dự toán cơ sở ưu tiên 0 VNĐ; chi phí VPS/API chỉ là kịch bản dự phòng trong file `05_du_toan_chi_phi_va_ha_tang.md`. | Nhóm thống nhất mức trần và phê duyệt trước mọi khoản chi; ghi chi phí thực tế khi có chứng từ. |
+| Thiết bị / compute | Baseline nhóm trưởng duyệt: 5 laptop cá nhân, ưu tiên local; không mặc định cần GPU rời hoặc cloud. | Kiểm tra tương thích stack trên máy dùng để demo; dùng phương án VPS nếu local/Free Tier không đáp ứng. Đây là kiểm tra triển khai, không còn là mục chờ phê duyệt kế hoạch. |
+| Phần mềm / API | Baseline nhóm trưởng duyệt: công cụ mã nguồn mở/Free Tier, API AI trong giới hạn dự toán file `05`; phương án trả phí là dự phòng. | Tech Lead chốt nhà cung cấp, quota và phiên bản ở WBS `1.3.4`, rồi kiểm tra hạn mức/điều khoản trước khi sử dụng; không commit khóa API. |
+| Dữ liệu | Baseline nhóm trưởng duyệt: dữ liệu minh họa hoặc ẩn danh; không dùng dữ liệu cá nhân học sinh. | BA ghi nguồn, quyền sử dụng, quy mô thực tế và các bước làm sạch khi khảo sát/chuẩn bị dữ liệu; không ghi dữ liệu chưa thu thập thành kết quả. |
+| Ngân sách | Nhóm trưởng duyệt phương án cơ sở 0 VNĐ cùng khoản dự phòng trong file `05`. | Trước khi phát sinh chi phí, đối chiếu giá/quota tại thời điểm mua và ghi lại khoản chi thực tế; sự phê duyệt baseline không đồng nghĩa đã mua dịch vụ. |
 
 ## 5. Việc cần xác nhận để hoàn thiện baseline
 
