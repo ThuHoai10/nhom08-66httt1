@@ -48,10 +48,10 @@ Công thức: `Available Hours = số tuần × giờ rảnh/tuần × Focus Fac
 |---|---|---:|---:|---:|---:|---|
 | Nguyễn Thị Thu Hoài | PM | 6 | 6 (trung bình, giả định) | 0,75 | 27,0 | Đã tính như mức trung bình; xác nhận lại nếu tuần thi làm giảm nhiều hơn |
 | Nguyễn Hải Nam | BA | 6 | 5 (trung bình; **tổng 30 giờ cả dự án**, Nam xác nhận ngày 15/12/2026) | 0,75 | 22,5 | Bận thi tuần 14–20/12/2026; Capacity = 30 × 0,75 |
-| Dương Việt Anh | Tech Lead | 6 | 6 (trung bình, giả định) | 0,75 | 27,0 | Lịch bận chung tạm áp dụng; xác nhận theo lịch cá nhân |
+| Dương Việt Anh | Tech Lead | 6 | 7 (trung bình, **đã xác nhận ngày 16/12/2026**) | 0,75 | 31,5 | Lịch bận chung tạm áp dụng; đã xác nhận 7 giờ/tuần |
 | Nguyễn Cẩm Vân | QA/Risk | 6 | 6 (trung bình, **đã xác nhận**) | 0,75 | 27,0 | Xác nhận ngày 15/12/2026; có thể giảm giờ trong tuần thi và các ngày học bận |
 | Nguyễn Lê Anh Vũ | Dev/Docs | 6 | 6 (trung bình, **đã xác nhận**) | 0,75 | 27,0 | Xác nhận ngày 16/12/2026; ưu tiên phiên dài cuối tuần/ngày trống lịch học |
-| **Tổng kịch bản** |  |  |  |  | **130,5** | 4 người theo giả định 27 giờ + Nam 22,5 giờ đã xác nhận. Có thể thấp hơn nếu tuần thi giảm giờ rảnh trung bình. |
+| **Tổng kịch bản** |  |  |  |  | **135,0** | Hoài 27 giờ (giả định) + Nam 22,5 giờ + Việt Anh 31,5 giờ + Vân 27 giờ + Vũ 27 giờ. |
 
 Kế hoạch nên ưu tiên phiên làm việc dài vào các ngày ít vướng lịch học; không mặc định thứ Tư, thứ Bảy hoặc tuần 21–27/12 là không làm được. Nếu giờ rảnh thực tế trung bình thấp hơn 6 giờ/tuần trong giai đoạn thi, cập nhật Capacity bằng số giờ thấp hơn thay vì loại bỏ cả tuần.
 
