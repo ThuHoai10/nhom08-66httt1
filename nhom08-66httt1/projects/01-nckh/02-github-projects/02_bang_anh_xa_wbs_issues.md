@@ -40,3 +40,5 @@
 - Issue #1 hiện được gán cho Nguyễn Thị Thu Hoài (`ThuHoai10`); R theo RACI Task01 là Nguyễn Lê Anh Vũ (`Zenom3224`). Báo cáo giữ riêng Assignee thực tế và RACI để không nhập nhằng. Phiếu Task02 yêu cầu Assignee là R, nên nhóm cần cập nhật RACI hoặc thống nhất lại phân công trên Project trước khi nộp.
 
 **Tổng:** 26 gói WBS hiện hành. Issue #4 và #25 cần PM quyết định gộp/đóng riêng.
+
+> **Ghi chú cập nhật sau Task02:** Estimate của Issue `#8` tại mốc báo cáo Task02 được ghi là **24,7 giờ**. Sau đó, nhóm trưởng đã cập nhật Estimate trên GitHub Project thành **33,0 giờ** theo bảng PERT Task03 (`O=28`, `M=32`, `P=42`, `E=33`), ngày 17/12/2026. Vì vậy, 24,7 giờ trong bảng là số liệu tại mốc Task02; 33,0 giờ là Estimate hiện hành trên Project.
