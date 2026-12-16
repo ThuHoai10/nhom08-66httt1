@@ -17,14 +17,14 @@
 | C11 | Có Skill Matrix, nêu Skill Gap/SPOF và phương án hỗ trợ/đào tạo/dự phòng cụ thể. | [x] | Tệp `01` có điểm kỹ năng ước lượng theo vai trò theo yêu cầu nhóm trưởng, cùng các khoảng trống, người backup và hành động pair/review. Đây là đánh giá khởi tạo theo vai trò, không phải tự đánh giá đã xác nhận; phương án backup chưa tự thay đổi RACI. |
 | C12 | Đánh giá tính khả thi dữ liệu, phần cứng/cloud và chi phí; có phương án dự phòng khả thi. | [ ] | Tệp `05` có kịch bản local/free và dự phòng VPS/API, cùng ranh giới dữ liệu và kiểm soát khóa API. Cần Tech Lead xác nhận cấu hình máy, lựa chọn dịch vụ/quota/giá hiện hành; BA xác nhận nguồn, quyền và khối lượng dữ liệu; nhóm xác nhận ngân sách trước khi coi số tiền là baseline. |
 | C13 | Estimate và Start Date/Target Date trên GitHub Projects khớp PERT sau khi nhóm chốt kế hoạch. | [ ] | Project #4 đã có URL, nhưng các trường Estimate, Start Date và Target Date chưa được đối chiếu trực tiếp với PERT cuối cùng và kết quả leveling. Cần lưu bằng chứng trên Project sau khi các R xác nhận. |
-| C14 | 100% thành viên tham gia ước lượng phần việc và có ít nhất một commit `[task03]` từ tài khoản cá nhân. | [x] | Cả 5 thành viên đều có commit liên quan Task03 trên nhánh `nhom08-66httt1`: Nguyễn Thị Thu Hoài (`c4abf07`), Nguyễn Hải Nam (`c2ea292`), Dương Việt Anh (`6135765`), Nguyễn Cẩm Vân (`332f706`) và Nguyễn Lê Anh Vũ (`0e72d58`). Commit `6135765` của Dương Việt Anh không ghi `[task03]` trong thông điệp nhưng thay đổi trực tiếp file đánh giá/cân bằng nguồn lực của Task03. |
+| C14 | 100% thành viên tham gia ước lượng phần việc và có ít nhất một commit `[task03]` từ tài khoản cá nhân. | [ ] | Cả 5 thành viên đều đã cập nhật tài liệu Task03 hoặc commit liên quan trên nhánh `nhom08-66httt1`: Nguyễn Thị Thu Hoài (`c4abf07`), Nguyễn Hải Nam (`c2ea292`), Dương Việt Anh (`6135765`), Nguyễn Cẩm Vân (`332f706`, `376a3ef`) và Nguyễn Lê Anh Vũ (`0e72d58`). Tuy nhiên commit `6135765` của Dương Việt Anh không có tiền tố `[task03]` trong thông điệp; vì vậy tiêu chí vẫn cần ghi nhận lại hoặc yêu cầu commit mới phù hợp quy ước. |
 | C15 | Không commit Task03 vào `main`, không sửa tệp gốc và không đưa tệp rác vào commit. | [x] | Các commit Task03 được ghi nhận trên nhánh `nhom08-66httt1`; không có commit Task03 trên `main`. Các thay đổi tập trung trong thư mục `projects/01-nckh/03-uoc-luong-nguon-luc/` và không có tệp rác trong commit. |
 
 ## Kết quả rà soát
 
-- **Tiêu chí đã xác nhận đáp ứng:** 11/15 (C01–C08, C11, C14–C15).
-- **Tiêu chí còn chờ xác nhận/thực hiện:** 4/15 (C09, C10, C12–C13).
-- **Rủi ro chính:** Capacity đã xác nhận một phần còn thấp hơn Demand PERT 320,5 giờ; phần lớn estimate chưa được người R xác nhận; hạ tầng, dữ liệu và chi phí chưa được xác minh; Project chưa đồng bộ sau khi chốt; chưa đủ commit `[task03]` của cả 5 thành viên.
+- **Tiêu chí đã xác nhận đáp ứng:** 10/15 (C01–C08, C11, C15).
+- **Tiêu chí còn chờ xác nhận/thực hiện:** 5/15 (C09, C10, C12–C14).
+- **Rủi ro chính:** Capacity đã xác nhận một phần còn thấp hơn Demand PERT 320,5 giờ; phần lớn estimate chưa được người R xác nhận; hạ tầng, dữ liệu và chi phí chưa được xác minh; Project chưa đồng bộ sau khi chốt; Dương Việt Anh chưa có commit Task03 với tiền tố `[task03]` trong thông điệp, dù commit `6135765` đã cập nhật trực tiếp tài liệu cân bằng tải.
 - **Việc tiếp theo:** Mỗi R xác nhận O/M/P và Basis of Estimates; từng thành viên cung cấp giờ rảnh thực tế; nhóm duyệt phương án leveling; Tech Lead/BA xác minh hạ tầng, API và dữ liệu; PM đồng bộ Project; QA rà lại bằng chứng trước khi đóng checklist.
 - **Người rà soát QA/Risk:** Nguyễn Cẩm Vân.
 - **Ngày rà soát:** 15/12/2026.
@@ -41,5 +41,5 @@
 
 - Nguyễn Cẩm Vân chịu trách nhiệm rà soát chất lượng hồ sơ Task03 và ghi nhận trạng thái các tiêu chí C01–C15.
 - Các mục chưa xác nhận không được tự động chuyển sang `[x]` khi tài liệu liên quan được tạo; cần có dữ liệu thực tế hoặc bằng chứng trên GitHub/commit.
-- Phần ước lượng của các gói WBS do Cẩm Vân phụ trách (`1.1.5`, `1.5.1`, `1.5.2`, `1.5.3`) vẫn cần Cẩm Vân xác nhận O/M/P và Basis of Estimates trong bảng PERT trước khi chốt baseline.
-- Nguyễn Cẩm Vân cần có ít nhất một commit `[task03]` bằng tài khoản cá nhân trên nhánh `nhom08-66httt1` để đáp ứng tiêu chí C14.
+- Phần ước lượng của các gói WBS do Cẩm Vân phụ trách (`1.1.5`, `1.5.1`, `1.5.2`, `1.5.3`) đã được Cẩm Vân xác nhận giữ nguyên O/M/P, Estimate và Basis of Estimates trên GitHub/commit Task03 ngày 16/12/2026.
+- Nguyễn Cẩm Vân đã có các commit Task03 bằng tài khoản cá nhân (`332f706`, `376a3ef`) trên nhánh `nhom08-66httt1`; Dương Việt Anh cần thêm một commit có tiền tố `[task03]` hoặc được nhóm ghi nhận rõ ràng để C14 đạt theo quy ước thông điệp commit.

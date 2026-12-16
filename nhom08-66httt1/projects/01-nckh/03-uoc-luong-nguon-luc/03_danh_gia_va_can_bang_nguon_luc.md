@@ -56,7 +56,7 @@ Riêng Nguyễn Hải Nam đã xác nhận ngày 15/12/2026 tổng giờ rảnh 
 | Nguyễn Thị Thu Hoài | PM | 33,3 | 27 | 123,3% |
 | Nguyễn Hải Nam | BA | 57,2 | 22,5 (đã xác nhận) | 254,2% |
 | Dương Việt Anh | Tech Lead | 87,5 | 27 | 324,1% |
-| Nguyễn Cẩm Vân | QA/Risk | 40,5 | 27 | 150,0% |
+| Nguyễn Cẩm Vân | QA/Risk | 40,5 (PERT đã xác nhận) | 27 (đã xác nhận) | 150,0% |
 | Nguyễn Lê Anh Vũ | Dev/Docs | 102,0 | 27 | 377,8% |
 | **Tổng** | | **320,5** | **130,5** | **245,6%** |
 
@@ -72,7 +72,7 @@ Ví dụ đối với Tech Lead:
 
 - Tổng nhu cầu PERT hiện tại là 320,5 giờ; tổng Capacity theo kịch bản 6 tuần là 130,5 giờ, thiếu 190,0 giờ.
 - Tất cả thành viên đều vượt 100% Utilization theo kịch bản này; Dev/Docs và Tech Lead có mức cao nhất.
-- Đây là cảnh báo về độ vênh giữa ước lượng và giờ rảnh giả định, không phải kết luận quá tải thực tế vì từng người chưa xác nhận capacity và đa số R chưa xác nhận PERT.
+- Đây là cảnh báo về độ vênh giữa ước lượng PERT và giờ rảnh giả định hoặc đã xác nhận. Dữ liệu PERT của Nguyễn Hải Nam và Nguyễn Cẩm Vân đã được xác nhận; ba thành viên còn lại vẫn cần xác nhận O/M/P hoặc số liệu ước lượng. Capacity của Cẩm Vân đã được xác nhận là 27 giờ cả giai đoạn; Capacity của ba thành viên còn lại vẫn là kịch bản.
 
 **Lưu ý về độ tin cậy:** Các tỷ lệ trên chỉ là kết quả phân tích theo Capacity giả định, chưa phải số liệu thực tế đã được các thành viên xác nhận. PERT hiện phân bổ toàn bộ E của mỗi gói cho người giữ vai trò R, kể cả phần công việc có phối hợp, nên tải của từng người có thể đang được tính theo hướng thận trọng. Cần xác nhận lại giờ rảnh, Focus Factor và O/M/P trước khi chốt Resource Baseline.
 
@@ -87,7 +87,7 @@ Dựa trên kết quả ước lượng PERT và Capacity giả định, tải c
 | Nguyễn Thị Thu Hoài | 33,3 | 27 | +6,3 | Vượt capacity kịch bản |
 | Nguyễn Hải Nam | 57,2 | 22,5 | +34,7 | Vượt capacity (capacity đã xác nhận) |
 | Dương Việt Anh | 87,5 | 27 | +60,5 | Vượt capacity kịch bản cao |
-| Nguyễn Cẩm Vân | 40,5 | 27 | +13,5 | Vượt capacity kịch bản |
+| Nguyễn Cẩm Vân | 40,5 | 27 | +13,5 | PERT đã xác nhận; vượt capacity |
 | Nguyễn Lê Anh Vũ | 102,0 | 27 | +75,0 | Vượt capacity kịch bản cao nhất |
 
 Chênh lệch được tính theo công thức:

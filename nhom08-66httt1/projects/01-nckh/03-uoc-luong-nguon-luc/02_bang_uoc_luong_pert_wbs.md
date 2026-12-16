@@ -4,7 +4,7 @@
 - **Căn cứ WBS:** `01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md` (26 gói cấp cuối); **R/A:** `04_raci_va_kiem_soat_pham_vi.md`; **Issue:** GitHub Issues #1–#28
 - **Phiên bản:** v0.3 – 14/12/2026
 
-> **Trạng thái số liệu:** Các gói có R là Nguyễn Hải Nam do Nam tự ước lượng (cột "Người ước lượng") và **đã được Nam xác nhận giữ nguyên ngày 15/12/2026** (tổng E 57,2 giờ). Các gói còn lại là **đề xuất của BA** dựa trên khối lượng đầu ra trong từ điển WBS, và **chờ người R xác nhận hoặc sửa**. Theo hướng dẫn, mỗi người R chịu trách nhiệm số liệu gói của mình. Khi sửa O/M/P, cập nhật lại E, sigma và các dòng tổng ở Mục 3.
+- **Trạng thái số liệu:** Các gói có R là Nguyễn Hải Nam do Nam tự ước lượng (cột "Người ước lượng") và **đã được Nam xác nhận giữ nguyên ngày 15/12/2026** (tổng E 57,2 giờ). Nguyễn Cẩm Vân đã xác nhận đầy đủ phần PERT của các gói do mình phụ trách `1.1.5`, `1.5.1`, `1.5.2`, `1.5.3` (tổng E 40,5 giờ) trên GitHub/commit Task03 ngày 16/12/2026. Các gói còn lại là **đề xuất của BA** dựa trên khối lượng đầu ra trong từ điển WBS, và **chờ người R xác nhận hoặc sửa**. Theo hướng dẫn, mỗi người R chịu trách nhiệm số liệu gói của mình. Khi sửa O/M/P, cập nhật lại E, sigma và các dòng tổng ở Mục 3.
 
 ## 1. Hướng dẫn điền
 
@@ -22,7 +22,7 @@
 | `1.1.2` | Chốt bối cảnh, mục tiêu SMART và các bên liên quan | Nguyễn Thị Thu Hoài | Nguyễn Thị Thu Hoài | 6 | 8 | 12 | 8,3 | 1,0 | Hồi cứu: đã Done. Tệp `01_tong_quan_va_muc_tieu.md` (7 mục, bảng SMART 3 mục tiêu, 6 stakeholder) + 2 lần chỉnh sửa. | Đề xuất – chờ Hoài xác nhận | [#2](https://github.com/ThuHoai10/nhom08-66httt1/issues/2) |
 | `1.1.3` | Lập tuyên bố phạm vi ba luồng AI và tiêu chí nghiệm thu | Nguyễn Hải Nam | Nguyễn Thị Thu Hoài | 6 | 9 | 13 | 9,2 | 1,2 | Hồi cứu: `02_tuyen_bo_pham_vi.md` gồm 7 deliverable có tiêu chí, In/Out-Scope, giả định, ràng buộc, bảng truy vết; tính cả phần PM rà soát và chỉnh sửa. | Nguyễn Hải Nam ước lượng | [#6](https://github.com/ThuHoai10/nhom08-66httt1/issues/6) |
 | `1.1.4` | Phân rã WBS ba cấp và lập từ điển cho 26 gói công việc | Dương Việt Anh | Dương Việt Anh | 8 | 12 | 18 | 12,3 | 1,7 | 26 gói, mỗi gói có mô tả/đầu ra/deliverable; đã phải phân rã lại 1 lần (rủi ro làm lại). | Đề xuất – chờ Việt Anh xác nhận | [#5](https://github.com/ThuHoai10/nhom08-66httt1/issues/5) |
-| `1.1.5` | Lập RACI cho 26 gói và quy tắc kiểm soát phạm vi | Nguyễn Cẩm Vân | Nguyễn Thị Thu Hoài | 5 | 8 | 12 | 8,2 | 1,2 | Ma trận 26 dòng × 5 người + bảng RACI cho quy trình CR; cần đồng bộ khi WBS đổi. | Đề xuất – chờ Cẩm Vân xác nhận | [#3](https://github.com/ThuHoai10/nhom08-66httt1/issues/3) |
+| `1.1.5` | Lập RACI cho 26 gói và quy tắc kiểm soát phạm vi | Nguyễn Cẩm Vân | Nguyễn Thị Thu Hoài | 5 | 8 | 12 | 8,2 | 1,2 | Ma trận 26 dòng × 5 người + bảng RACI cho quy trình CR; cần đồng bộ khi WBS đổi. | Nguyễn Cẩm Vân ước lượng – đã xác nhận ngày 16/12/2026 | [#3](https://github.com/ThuHoai10/nhom08-66httt1/issues/3) |
 | `1.1.6` | Thiết lập quy trình Change Request và sổ theo dõi thay đổi | Nguyễn Lê Anh Vũ | Nguyễn Thị Thu Hoài | 5 | 8 | 12 | 8,2 | 1,2 | Quy trình 8 bước, biểu mẫu CR, sổ theo dõi. | Đã xác nhận (Anh Vũ, 16/12/2026) | [#7](https://github.com/ThuHoai10/nhom08-66httt1/issues/7) |
 | `1.1.7` | Lập kế hoạch mốc, phân công, rủi ro và backlog dự án | Nguyễn Thị Thu Hoài | Nguyễn Thị Thu Hoài | 20 | 24 | 34 | 25,0 | 2,3 | Hoài xác nhận effort họp định kỳ là **20 person-hours** (8 buổi × 0,5 giờ × 5 người). O được nâng từ 18 lên 20 vì không thể thấp hơn phần họp đã xác nhận; M/P vẫn là đề xuất của BA, chờ R rà soát. | O và effort họp do Nguyễn Thị Thu Hoài xác nhận; M/P chờ R xác nhận | [#8](https://github.com/ThuHoai10/nhom08-66httt1/issues/8) |
 | `1.2.1` | Tổng hợp tài liệu nghiên cứu và giải pháp AI hỗ trợ giáo viên | Nguyễn Hải Nam | Nguyễn Hải Nam | 6 | 9 | 14 | 9,3 | 1,3 | Hồi cứu: `04_tong_hop_tai_lieu_nghien_cuu.md` – 9 nguồn (3 nhóm), mỗi nguồn có nội dung và giới hạn; khoảng 1 giờ/nguồn gồm tìm, đọc, ghi chú. | Nguyễn Hải Nam ước lượng | [#9](https://github.com/ThuHoai10/nhom08-66httt1/issues/9) |
@@ -40,9 +40,9 @@
 | `1.4.5` | Tạo gợi ý hoạt động chuyên môn theo chủ đề và mục tiêu | Dương Việt Anh | Dương Việt Anh | 8 | 12 | 20 | 12,7 | 2,0 | Tái sử dụng khung luồng 1; thêm số gợi ý và cấu trúc 6 thành phần. | Đề xuất – chờ Việt Anh xác nhận | [#21](https://github.com/ThuHoai10/nhom08-66httt1/issues/21) |
 | `1.4.6` | Tích hợp thao tác xem, chỉnh sửa, lưu hoặc loại bỏ bản nháp | Nguyễn Lê Anh Vũ | Dương Việt Anh | 12 | 18 | 28 | 18,7 | 2,7 | CRUD bản nháp, đăng nhập demo, phân quyền theo tài khoản (NFR-SEC-05), xác nhận rời trang. | Đã xác nhận (Anh Vũ, 16/12/2026) | [#22](https://github.com/ThuHoai10/nhom08-66httt1/issues/22) |
 | `1.4.7` | Tích hợp dịch vụ AI an toàn và xử lý lỗi/giới hạn API | Dương Việt Anh | Dương Việt Anh | 10 | 16 | 26 | 16,7 | 2,7 | Xử lý timeout/hạn mức/khóa sai, giới hạn lượt gọi, bảo vệ khóa API; gồm việc ẩn **tích hợp hệ thống**. | Đề xuất – chờ Việt Anh xác nhận | [#23](https://github.com/ThuHoai10/nhom08-66httt1/issues/23) |
-| `1.5.1` | Lập bộ kiểm thử cho ba luồng và các ca lỗi chính | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | 6 | 9 | 14 | 9,3 | 1,3 | Tối thiểu 10 ca (3 luồng × thành công + E1–E4), lấy tiêu chí kiểm tra từ đặc tả. | Đề xuất – chờ Cẩm Vân xác nhận | [#24](https://github.com/ThuHoai10/nhom08-66httt1/issues/24) |
-| `1.5.2` | Thực thi kiểm thử chức năng và lưu kết quả có minh chứng | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | 8 | 12 | 20 | 12,7 | 2,0 | Chạy ≥10 ca + 1–2 vòng hồi quy sau sửa lỗi; chụp minh chứng. | Đề xuất – chờ Cẩm Vân xác nhận | [#26](https://github.com/ThuHoai10/nhom08-66httt1/issues/26) |
-| `1.5.3` | Đánh giá chất lượng, giới hạn AI và tổng hợp cải tiến | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | 6 | 10 | 16 | 10,3 | 1,7 | Chấm đầu ra AI theo tiêu chí, có thể xin phản hồi giáo viên đã khảo sát. | Đề xuất – chờ Cẩm Vân xác nhận | [#27](https://github.com/ThuHoai10/nhom08-66httt1/issues/27) |
+| `1.5.1` | Lập bộ kiểm thử cho ba luồng và các ca lỗi chính | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | 6 | 9 | 14 | 9,3 | 1,3 | Tối thiểu 10 ca (3 luồng × thành công + E1–E4), lấy tiêu chí kiểm tra từ đặc tả. | Nguyễn Cẩm Vân ước lượng – đã xác nhận ngày 16/12/2026 | [#24](https://github.com/ThuHoai10/nhom08-66httt1/issues/24) |
+| `1.5.2` | Thực thi kiểm thử chức năng và lưu kết quả có minh chứng | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | 8 | 12 | 20 | 12,7 | 2,0 | Chạy ≥10 ca + 1–2 vòng hồi quy sau sửa lỗi; chụp minh chứng. | Nguyễn Cẩm Vân ước lượng – đã xác nhận ngày 16/12/2026 | [#26](https://github.com/ThuHoai10/nhom08-66httt1/issues/26) |
+| `1.5.3` | Đánh giá chất lượng, giới hạn AI và tổng hợp cải tiến | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | 6 | 10 | 16 | 10,3 | 1,7 | Chấm đầu ra AI theo tiêu chí, có thể xin phản hồi giáo viên đã khảo sát. | Nguyễn Cẩm Vân ước lượng – đã xác nhận ngày 16/12/2026 | [#27](https://github.com/ThuHoai10/nhom08-66httt1/issues/27) |
 | `1.5.4` | Hoàn thiện báo cáo, hướng dẫn, demo và bàn giao | Nguyễn Lê Anh Vũ | Nguyễn Thị Thu Hoài | 16 | 22 | 34 | 23,0 | 3,0 | Báo cáo PDF, slide, hướng dẫn chạy, 1–2 lần diễn tập demo (việc ẩn); nhiều người tham gia. | Đã xác nhận (Anh Vũ, 16/12/2026) | [#28](https://github.com/ThuHoai10/nhom08-66httt1/issues/28) |
 
 ### 2.1. Cảnh báo các gói có độ bất định cao
@@ -94,7 +94,7 @@ E của gói có nhiều người tham gia được tính trọn cho người R.
 | Nguyễn Thị Thu Hoài | `1.1.2`, `1.1.7` | 2 | 33,3 |
 | Nguyễn Hải Nam | `1.1.3`, `1.2.1`, `1.2.2`, `1.2.3`, `1.2.4`, `1.3.1` | 6 | 57,2 (đã xác nhận) |
 | Dương Việt Anh | `1.1.4`, `1.3.3`, `1.3.4`, `1.4.1`, `1.4.4`, `1.4.5`, `1.4.7` | 7 | 87,5 |
-| Nguyễn Cẩm Vân | `1.1.5`, `1.5.1`, `1.5.2`, `1.5.3` | 4 | 40,5 |
+| Nguyễn Cẩm Vân | `1.1.5`, `1.5.1`, `1.5.2`, `1.5.3` | 4 | 40,5 (đã xác nhận) |
 | Nguyễn Lê Anh Vũ | `1.1.1`, `1.1.6`, `1.3.2`, `1.4.2`, `1.4.3`, `1.4.6`, `1.5.4` | 7 | 102,0 |
 
 | **Tổng** |  | **26** | **320,5** |
