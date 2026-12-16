@@ -1,6 +1,6 @@
 # 01. Cơ cấu và năng lực nguồn lực
 
-> **Trạng thái:** Bản ước lượng nguồn lực Task03 theo dữ liệu nhóm trưởng cung cấp ngày 14/12/2026. Nhóm trưởng xác nhận thời gian dự án kết thúc **02/01/2027**. Nguyễn Hải Nam xác nhận ngày 15/12/2026 tổng 30 giờ rảnh cả dự án, bận thi tuần 14–20/12/2026, giữ điểm kỹ năng và đồng ý làm người dự phòng. Nguyễn Cẩm Vân xác nhận ngày 15/12/2026 mức trung bình 6 giờ/tuần và Focus Factor 0,75 tại [Issue #3](https://github.com/ThuHoai10/nhom08-66httt1/issues/3#issuecomment-7740081388); giờ rảnh và điểm kỹ năng của ba thành viên còn lại vẫn là giả định kế hoạch. Đối chiếu WBS với Task01 và ma trận Task02 tại [`02_bang_anh_xa_wbs_issues.md`](../02-github-projects/02_bang_anh_xa_wbs_issues.md).
+> **Trạng thái:** Cập nhật ngày 16/12/2026 để tách năng lực toàn kỳ khỏi năng lực còn lại đến **02/01/2027**. Nhóm trưởng xác nhận ngày kết thúc, Focus Factor 0,75 và báo có thể dành tối đa 107 giờ cho dự án trong chặng cuối (Capacity hiệu dụng 80,25 giờ); cần xác nhận 42 giờ dự án giai đoạn 28/12–02/01 có nằm ngoài 36 giờ bận đã nêu hay không. Nhóm trưởng đồng ý hỗ trợ dự phòng, phạm vi cụ thể chờ nhóm thống nhất. Nguyễn Hải Nam xác nhận ngày 15/12 tổng 30 giờ rảnh toàn kỳ, bận thi tuần 14–20/12 và đồng ý làm người dự phòng. Nguyễn Cẩm Vân xác nhận ngày 15/12 mức trung bình 6 giờ/tuần và Focus Factor 0,75 tại [Issue #3](https://github.com/ThuHoai10/nhom08-66httt1/issues/3#issuecomment-7740081388); giờ còn lại của Nam và Vân chưa được xác nhận riêng. Giờ rảnh của Việt Anh và Anh Vũ vẫn là giả định. Đối chiếu WBS với Task01 và ma trận Task02 tại [`02_bang_anh_xa_wbs_issues.md`](../02-github-projects/02_bang_anh_xa_wbs_issues.md).
 
 ## 1. Cơ cấu nguồn lực (RBS)
 
@@ -17,7 +17,7 @@ Task01 có **26 gói WBS cấp cuối**. Ảnh Issue list do nhóm cung cấp ch
 
 Vì Task01 chỉ có 26 mã WBS nhưng Issue list có 28 Issue, hiện còn chênh **2 Issue cần đối chiếu** với 26 mã WBS (có thể là Issue trùng hoặc đầu việc bổ sung; chưa đủ căn cứ để kết luận). Không suy ra phạm vi WBS tăng lên 28. Vì vậy:
 
-- Lập ước lượng cho đủ 26 gói WBS, kể cả `1.1.1` và `1.1.2` đã Done; dùng effort thực tế nếu có log, nếu không thì ghi PERT hồi cứu cùng căn cứ.
+- Bảng PERT toàn kỳ vẫn bao phủ 26 gói. Khi lập kế hoạch từ ngày rà soát trở đi, tách riêng effort thực tế đã dùng cho gói hoàn thành, effort còn lại của gói đang làm và E đầy đủ của gói chưa bắt đầu. Nếu không có time log, ghi rõ số giờ hoàn thành là ước lượng hồi cứu, không trình bày như số đo thực tế.
 - Đối chiếu tiêu đề và mã WBS của toàn bộ 28 Issue trước khi ghi link/ID; xác định rõ 2 Issue chênh lệch và không tính chúng thành gói WBS mới nếu chưa có phê duyệt thay đổi phạm vi.
 - Dùng cột `R` trong RACI Task01 làm người chịu trách nhiệm dự kiến khi lập PERT. Chỉ coi đó là assignee trên Project sau khi kiểm tra trực tiếp.
 - Sau khi nhóm xác nhận O/M/P và cân bằng nguồn lực, đồng bộ `Estimate` theo E và ngày mục tiêu lên các Issue tương ứng với 26 mã WBS; giữ lịch sử Done của `1.1.1` và `1.1.2`.
@@ -42,7 +42,9 @@ Số gói khác nhau chưa chứng minh tải công việc mất cân bằng. K�
 
 Nhóm trưởng cho biết tuần **21/12–27/12/2026** có thể bận vì thi giữa kỳ, nhưng vẫn có thể làm ít hơn; **thứ Tư và thứ Bảy** cũng là những ngày thường bận học, không phải ngày nghỉ hoàn toàn. Tạm áp dụng lịch này như ràng buộc chung của nhóm; từng thành viên có thể điều chỉnh nếu lịch cá nhân khác. Focus Factor **0,75** được chọn theo thống nhất với nhóm trưởng. Giờ rảnh 6 giờ/tuần/người được giữ từ giả định bản trước và xem là **mức trung bình trong cả giai đoạn**, đã tính đến việc có tuần/ngày bận hơn; đây chưa phải số giờ được từng thành viên xác nhận.
 
-Công thức: `Available Hours = số tuần × giờ rảnh/tuần × Focus Factor`. Focus Factor `0,75` nghĩa là dự kiến khoảng 75% quỹ giờ dành cho dự án trở thành thời gian tập trung hữu ích; phần còn lại dành cho gián đoạn, trao đổi và chuyển đổi giữa các việc.
+Công thức: `Capacity hiệu dụng = giờ có thể dành cho dự án × Focus Factor`. Focus Factor `0,75` nghĩa là dự kiến khoảng 75% quỹ giờ dành cho dự án trở thành thời gian tập trung hữu ích; phần còn lại dành cho gián đoạn, trao đổi và chuyển đổi giữa các việc.
+
+Bảng dưới đây mô tả **capacity dự kiến cho toàn kỳ 23/11/2026–02/01/2027**, không phải capacity còn lại từ ngày rà soát. Tổng PERT 320,5 giờ cũng là Demand toàn kỳ; chênh lệch với capacity toàn kỳ chỉ dùng để cảnh báo tính khả thi tổng thể. Không dùng trực tiếp hai tổng này để kết luận phần việc còn lại bị thiếu bao nhiêu giờ.
 
 | Thành viên | Vai trò | Số tuần kế hoạch | Giờ/tuần (giả định) | Focus Factor | Capacity kịch bản (giờ) | Ghi chú lịch |
 |---|---|---:|---:|---:|---:|---|
@@ -51,11 +53,30 @@ Công thức: `Available Hours = số tuần × giờ rảnh/tuần × Focus Fac
 | Dương Việt Anh | Tech Lead | 6 | 6 (trung bình, giả định) | 0,75 | 27,0 | Lịch bận chung tạm áp dụng; xác nhận theo lịch cá nhân |
 | Nguyễn Cẩm Vân | QA/Risk | 6 | 6 (trung bình, **đã xác nhận**) | 0,75 | 27,0 | Xác nhận ngày 15/12/2026; có thể giảm giờ trong tuần thi và các ngày học bận |
 | Nguyễn Lê Anh Vũ | Dev/Docs | 6 | 6 (trung bình, giả định) | 0,75 | 27,0 | Lịch bận chung tạm áp dụng; xác nhận theo lịch cá nhân |
-| **Tổng kịch bản** |  |  |  |  | **130,5** | 4 người theo giả định 27 giờ + Nam 22,5 giờ đã xác nhận. Có thể thấp hơn nếu tuần thi giảm giờ rảnh trung bình. |
+| **Tổng kịch bản** |  |  |  |  | **130,5** | 3 người theo giả định 27 giờ + Vân 27 giờ theo mức trung bình đã xác nhận + Nam 22,5 giờ đã xác nhận. Có thể thấp hơn nếu tuần thi làm giảm giờ rảnh thực tế. |
 
 Kế hoạch nên ưu tiên phiên làm việc dài vào các ngày ít vướng lịch học; không mặc định thứ Tư, thứ Bảy hoặc tuần 21–27/12 là không làm được. Nếu giờ rảnh thực tế trung bình thấp hơn 6 giờ/tuần trong giai đoạn thi, cập nhật Capacity bằng số giờ thấp hơn thay vì loại bỏ cả tuần.
 
-Theo PERT hiện tại, nhu cầu toàn dự án khoảng **320,5 giờ**, cao hơn đáng kể so với kịch bản capacity 130,5 giờ (chênh lệch 190,0 giờ; đã thay capacity của Nam bằng số xác nhận 22,5 giờ). Mức 6 giờ/tuần được hiểu là trung bình cả giai đoạn, có xét việc tuần thi/ngày học có thể làm giảm giờ làm; nếu giờ thực tế thấp hơn thì khoảng cách sẽ lớn hơn. Kết quả cảnh báo rằng **khung thời gian và giả định 6 giờ/tuần có thể không đủ**; nhóm cần xác nhận lại giờ rảnh hoặc kế hoạch thực hiện.
+Theo PERT hiện tại, Demand toàn kỳ là **320,5 giờ**; capacity toàn kỳ theo kịch bản là **130,5 giờ**, gồm 3 giả định × 27 giờ, Vân 27 giờ theo mức trung bình đã xác nhận và Nam 22,5 giờ đã xác nhận từ 30 giờ rảnh toàn kỳ. Chênh lệch 190,0 giờ là cảnh báo cho toàn kỳ, nhưng chưa cho biết khối lượng còn lại tại ngày rà soát vì một số WBS đã hoàn thành hoặc đang làm. Ngày 16/12 còn khoảng 17 ngày theo lịch đến 02/01/2027; cần cập nhật bảng dưới đây bằng trạng thái Issue, giờ đã dùng và khả năng tham gia còn lại trước khi đánh giá tải cho chặng cuối.
+
+### 2.1. Dữ liệu cần có để tính capacity và Demand còn lại
+
+Với gói đã hoàn thành, ghi giờ thực tế nếu có time log; nếu không có, nhóm R đưa ra số hồi cứu và ghi rõ đó là ước lượng. Với gói đang thực hiện, ghi phần effort còn lại do R đánh giá; với gói chưa bắt đầu, dùng E PERT hiện hành cho đến khi R xác nhận. Giờ khả dụng còn lại do mỗi thành viên tự xác nhận cho khoảng 16/12/2026–02/01/2027; áp dụng Focus Factor sau đó.
+
+| Thành viên | Trạng thái WBS/Issue đã làm đến 15/12 | Giờ đã dùng cho phần hoàn thành/đã làm (h; thực tế hoặc hồi cứu) | Demand còn lại (h; từ WBS chưa xong) | Giờ có thể dành từ 16/12 đến 02/01 (trước Focus Factor) | Capacity còn lại hiệu dụng (× 0,75) | Nguồn xác nhận/ngày |
+|---|---|---:|---:|---:|---:|---|
+| Nguyễn Thị Thu Hoài | Chờ đối chiếu Project | Chờ xác nhận | Chờ xác nhận | **107,0** | **80,3** | Nhóm trưởng xác nhận 16/12/2026; 24h (16–20/12) + 41h (21–27/12) + 42h (28/12–02/01) |
+| Nguyễn Hải Nam | Chờ đối chiếu Project | Chờ xác nhận | Chờ xác nhận | Chờ xác nhận; 30 giờ là tổng rảnh toàn kỳ, chưa phải số giờ còn lại | Chờ xác nhận | Nguyễn Hải Nam |
+| Dương Việt Anh | Chờ đối chiếu Project | Chờ xác nhận | Chờ xác nhận | Chờ xác nhận | Chờ xác nhận | Dương Việt Anh |
+| Nguyễn Cẩm Vân | Chờ đối chiếu Project | Chờ xác nhận | Chờ xác nhận | Chờ xác nhận | Chờ xác nhận | Nguyễn Cẩm Vân |
+| Nguyễn Lê Anh Vũ | Chờ đối chiếu Project | Chờ xác nhận | Chờ xác nhận | Chờ xác nhận | Chờ xác nhận | Nguyễn Lê Anh Vũ |
+| **Tổng** |  | **Chưa tính** | **Chưa tính** | **Chưa tính** | **Chưa tính** | Chốt sau khi đối chiếu trạng thái và xác nhận từng người |
+
+Khi có số liệu, tính `Utilization còn lại = Demand còn lại / Capacity còn lại hiệu dụng × 100%`. Gói đang In Progress phải dùng effort còn lại do R đánh giá, không lấy nguyên E toàn gói nếu một phần việc đã thực hiện. Kết quả này là đầu vào cho bảng trước/sau cân bằng trong file `03_danh_gia_va_can_bang_nguon_luc.md`.
+
+> Số 107 giờ của Hoài là mức tối đa theo lịch rảnh thành viên báo cho chặng cuối, cao hơn giả định trung bình 6 giờ/tuần dùng cho kịch bản toàn kỳ. Không ngoại suy mức này sang các tuần trước hoặc sang thành viên khác. Capacity hiệu dụng tạm tính = 107 × 0,75 = 80,25 giờ; cần xác nhận 42 giờ dự án cuối kỳ không bị tính chồng với 36 giờ bận. Giờ đã dùng và Demand còn lại vẫn cần đối chiếu Issue/time log trước khi kết luận tải.
+
+Khi rà tải, ưu tiên xem xét chuyển phần hỗ trợ có thể tách riêng—chuẩn bị tài liệu, dữ liệu kiểm thử, chạy hồi quy, tổng hợp báo cáo/slide—cho thành viên còn capacity và phù hợp kỹ năng. Nhóm trưởng đồng ý hỗ trợ dự phòng; phạm vi hỗ trợ cần được nhóm chốt theo đầu việc và kỹ năng, không tự đổi RACI/Assignee. Nếu chuyển trách nhiệm chính, nhóm phải thống nhất và cập nhật đồng bộ RACI, PERT, Issue/Assignee. Các gói kiến trúc và tích hợp kỹ thuật cần giữ người có chuyên môn làm R; có thể bố trí người dự phòng pair work cho phần phù hợp để giảm phụ thuộc.
 
 ## 3. Ma trận kỹ năng (thang 1–5)
 
