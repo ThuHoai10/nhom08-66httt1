@@ -1,5 +1,11 @@
-<
-thực hiện theo yêu cầu task03
+# 03. Đánh giá và cân bằng nguồn lực
+
+- **Người phụ trách:** Dương Việt Anh (Tech Lead)
+- **Căn cứ:** WBS/RACI Task01, PERT Task03 (`02_bang_uoc_luong_pert_wbs.md`) và capacity toàn kỳ đã xác nhận trong `01_co_cau_va_nang_luc_nguon_luc.md`.
+
+> **Trạng thái:** Cập nhật ngày 17/12/2026 theo capacity đã xác nhận của các thành viên tại `01_co_cau_va_nang_luc_nguon_luc.md` (Dương Việt Anh cập nhật mức 6 giờ/tuần, tương ứng 27,0 giờ hiệu dụng; tổng Capacity toàn kỳ là 130,5 giờ). Các phương án hỗ trợ/leveling và mục tiêu điều phối chặng còn lại giữ theo nội dung đã duyệt; chưa có bảng tải sau leveling do chưa ghi phân công hỗ trợ cụ thể vào Issue/RACI.
+
+## 1. Cơ sở và nguyên tắc đánh giá
 
 ### 1.1. Mục đích đánh giá
 
@@ -20,7 +26,7 @@ Việc đánh giá nguồn lực được thực hiện dựa trên các tài li
 - Không tự ý thay đổi người chịu trách nhiệm chính (R) trong RACI khi chưa được nhóm phê duyệt.
 - Các số liệu chưa được xác nhận phải để trống hoặc ghi rõ trạng thái chờ xác nhận.
 - Khi phát hiện quá tải, cần đề xuất phương án điều chỉnh và đánh giá ảnh hưởng đến tiến độ dự án.
- 
+
 ## 2. Đánh giá nhu cầu và quỹ giờ khả dụng (Demand & Capacity)
 
 ### 2.1. Cơ sở tính toán
@@ -47,10 +53,10 @@ Capacity hiệu dụng toàn kỳ theo thành viên:
 
 - Hoài: 6 giờ/tuần × 6 tuần × 0,75 = **27,0 giờ**.
 - Nam: 30 giờ toàn kỳ × 0,75 = **22,5 giờ**.
-- Việt Anh: 7 giờ/tuần × 6 tuần × 0,75 = **31,5 giờ**.
+- Việt Anh: 6 giờ/tuần × 6 tuần × 0,75 = **27,0 giờ**.
 - Vân: 6 giờ/tuần × 6 tuần × 0,75 = **27,0 giờ**.
 - Anh Vũ: 6 giờ/tuần × 6 tuần × 0,75 = **27,0 giờ**.
-- **Tổng Capacity toàn kỳ: 135,0 giờ.**
+- **Tổng Capacity toàn kỳ: 130,5 giờ.**
 
 ### 2.2. Bảng Demand và Capacity
 
@@ -58,10 +64,10 @@ Capacity hiệu dụng toàn kỳ theo thành viên:
 |---|---|---:|---:|---:|
 | Nguyễn Thị Thu Hoài | PM | 41,3 | 27,0 | 152,96% |
 | Nguyễn Hải Nam | BA | 57,2 | 22,5 | 254,22% |
-| Dương Việt Anh | Tech Lead | 87,5 | 31,5 | 277,78% |
+| Dương Việt Anh | Tech Lead | 87,5 | 27,0 | 324,07% |
 | Nguyễn Cẩm Vân | QA/Risk | 40,5 | 27,0 | 150,00% |
 | Nguyễn Lê Anh Vũ | Dev/Docs | 102,0 | 27,0 | 377,78% |
-| **Tổng** | | **328,5** | **135,0** | **243,33%** |
+| **Tổng** | | **328,5** | **130,5** | **251,72%** |
 
 Công thức tính mức sử dụng nguồn lực:
 
@@ -69,15 +75,15 @@ Công thức tính mức sử dụng nguồn lực:
 
 Ví dụ đối với Tech Lead:
 
-87,5 / 31,5 × 100% = **277,78%**.
+87,5 / 27,0 × 100% = **324,07%**.
 
 ### 2.3. Nhận xét kết quả
 
-Theo Demand còn lại khoảng 229,7 giờ trong 17 ngày lịch đến hạn 02/01/2027, nhóm cần bố trí bình quân **26–30 giờ/người/tuần trước Focus Factor** để hoàn thành phần còn lại và dự phòng khoảng 15%. Phép quy đổi chia đều 229,7 giờ (hoặc khoảng 264,2 giờ gồm dự phòng) cho 5 thành viên trong khoảng 17/7 tuần, sau đó tính Focus Factor 0,75: nhu cầu xấp xỉ 25,2–29,0 giờ/người/tuần. Nhóm trưởng đã duyệt đây là **mục tiêu kế hoạch cấp nhóm**; nó không thay đổi Capacity toàn kỳ đã duyệt là 135,0 giờ và không tự tạo cam kết giờ cá nhân. PM điều phối việc hỗ trợ và theo dõi khả năng thực hiện theo mục tiêu này.
+Theo Demand còn lại khoảng 229,7 giờ trong 17 ngày lịch đến hạn 02/01/2027, nhóm cần bố trí bình quân **26–30 giờ/người/tuần trước Focus Factor** để hoàn thành phần còn lại và dự phòng khoảng 15%. Phép quy đổi chia đều 229,7 giờ (hoặc khoảng 264,2 giờ gồm dự phòng) cho 5 thành viên trong khoảng 17/7 tuần, sau đó tính Focus Factor 0,75: nhu cầu xấp xỉ 25,2–29,0 giờ/người/tuần. Nhóm trưởng đã duyệt đây là **mục tiêu kế hoạch cấp nhóm**; nó không thay đổi Capacity toàn kỳ đã xác nhận là 130,5 giờ và không tự tạo cam kết giờ cá nhân. PM điều phối việc hỗ trợ và theo dõi khả năng thực hiện theo mục tiêu này.
 
-- Tổng nhu cầu PERT hiện tại là 328,5 giờ; tổng Capacity hiệu dụng toàn kỳ đã xác nhận là 135,0 giờ, chênh lệch thiếu 193,5 giờ.
+- Tổng nhu cầu PERT hiện tại là 328,5 giờ; tổng Capacity hiệu dụng toàn kỳ đã xác nhận là 130,5 giờ, chênh lệch thiếu 198,0 giờ.
 - Tất cả thành viên đều vượt 100% mức tải so với Capacity toàn kỳ đã xác nhận; Dev/Docs và Tech Lead có mức cao nhất.
-- Đây là cảnh báo về độ vênh giữa Demand PERT 328,5 giờ và Capacity toàn kỳ 135,0 giờ đã xác nhận. Mức sử dụng chung là 243,33%; cần xem kết quả này là tín hiệu thiếu capacity, không phải bằng chứng rằng nhóm đã cân bằng tải.
+- Đây là cảnh báo về độ vênh giữa Demand PERT 328,5 giờ và Capacity toàn kỳ 130,5 giờ đã xác nhận. Mức sử dụng chung là 251,72%; cần xem kết quả này là tín hiệu thiếu capacity, không phải bằng chứng rằng nhóm đã cân bằng tải.
 
 **Lưu ý về cách hiểu:** Các tỷ lệ so sánh dùng Capacity toàn kỳ đã được nhóm trưởng duyệt trong tệp `01`, sau khi áp dụng Focus Factor 0,75. Đây là tải theo baseline phân công R hiện hành, trước khi áp dụng các hoạt động hỗ trợ; PERT tính toàn bộ E cho người R kể cả gói có phối hợp nên tải cá nhân có thể đang được tính theo hướng thận trọng. Baseline PERT đã được nhóm trưởng duyệt; R báo PM khi khối lượng thực tế làm thay đổi estimate.
 
@@ -91,7 +97,7 @@ Dựa trên kết quả PERT và Capacity hiệu dụng toàn kỳ đã xác nh�
 |---|---:|---:|---:|---|
 | Nguyễn Thị Thu Hoài | 41,3 | 27,0 | +14,3 | Vượt capacity |
 | Nguyễn Hải Nam | 57,2 | 22,5 | +34,7 | Vượt capacity |
-| Dương Việt Anh | 87,5 | 31,5 | +56,0 | Vượt capacity |
+| Dương Việt Anh | 87,5 | 27,0 | +60,5 | Vượt capacity |
 | Nguyễn Cẩm Vân | 40,5 | 27,0 | +13,5 | Vượt capacity |
 | Nguyễn Lê Anh Vũ | 102,0 | 27,0 | +75,0 | Vượt capacity |
 
@@ -113,7 +119,7 @@ Qua kết quả phân tích, nhóm nhận thấy một số vị trí có nguy c
 
 ### 3.3. Nhận định chung
 
-Demand của cả 26 gói cao hơn Capacity toàn kỳ 135 giờ. Tech Lead và Dev/Docs có khoảng thiếu lớn nhất theo phân công R. Nhóm trưởng đã duyệt mục tiêu điều phối 26–30 giờ/người/tuần cho giai đoạn còn lại; PM theo dõi việc bố trí hỗ trợ và cập nhật năng lực thực tế trong quá trình thực hiện.
+Demand của cả 26 gói cao hơn Capacity toàn kỳ 130,5 giờ. Tech Lead và Dev/Docs có khoảng thiếu lớn nhất theo phân công R. Nhóm trưởng đã duyệt mục tiêu điều phối 26–30 giờ/người/tuần cho giai đoạn còn lại; PM theo dõi việc bố trí hỗ trợ và cập nhật năng lực thực tế trong quá trình thực hiện.
 
 Kết quả phân tích phân bổ toàn bộ thời gian ước lượng của mỗi gói WBS cho người chịu trách nhiệm R. Nhóm trưởng đã duyệt nguyên tắc phân bổ hỗ trợ, giữ nguyên R cho tới khi có thay đổi được ghi nhận trong RACI và GitHub Projects.
 
@@ -165,6 +171,7 @@ Sau khi nhóm thống nhất phương án điều chỉnh, cần:
 ### 4.5. Điều kiện áp dụng
 
 Triển khai phương án theo mục tiêu kế hoạch đã duyệt; PM ghi nhận giờ khả dụng thực tế và điều chỉnh lịch/đầu việc nếu thành viên không đáp ứng được mức mục tiêu.
+
 ## 5. Theo dõi, kiểm soát và kết luận nguồn lực (Resource Monitoring & Control)
 
 ### 5.1. Theo dõi nguồn lực
@@ -196,7 +203,7 @@ Baseline PERT, Capacity và phương án hỗ trợ đã được nhóm trưởn
 
 ### 5.4. Kết luận
 
-Qua đánh giá, tổng Demand PERT baseline được duyệt là 328,5 giờ và Capacity hiệu dụng toàn kỳ là 135,0 giờ (Hoài 27,0h + Nam 22,5h + Việt Anh 31,5h + Vân 27,0h + Anh Vũ 27,0h). Chênh lệch trước hỗ trợ là 193,5 giờ. Nhóm trưởng đã duyệt phương án leveling và mục tiêu tăng cường 26–30 giờ/người/tuần ở giai đoạn còn lại; PM tiếp tục phân công cụ thể và cập nhật số liệu sau hỗ trợ để theo dõi tiến độ.
+Qua đánh giá, tổng Demand PERT baseline được duyệt là 328,5 giờ và Capacity hiệu dụng toàn kỳ là 130,5 giờ (Hoài 27,0h + Nam 22,5h + Việt Anh 27,0h + Vân 27,0h + Anh Vũ 27,0h). Chênh lệch trước hỗ trợ là 198,0 giờ. Nhóm trưởng đã duyệt phương án leveling và mục tiêu tăng cường 26–30 giờ/người/tuần ở giai đoạn còn lại; PM tiếp tục phân công cụ thể và cập nhật số liệu sau hỗ trợ để theo dõi tiến độ.
 
 PM theo dõi giờ thực tế và mức độ hỗ trợ so với phương án đã duyệt; nếu capacity thực tế không đạt mục tiêu, báo nhóm trưởng để điều chỉnh lịch hoặc phạm vi và cập nhật các tài liệu liên quan.
 
@@ -271,8 +278,8 @@ Qua quá trình đánh giá, nhóm đã xác định được nhu cầu nhân l�
 Kết quả ước lượng ban đầu cho thấy:
 
 - Tổng nhu cầu công việc: 328,5 giờ theo tổng PERT cập nhật.
-- Capacity hiệu dụng toàn kỳ đã xác nhận: 135,0 giờ (Hoài 27,0h + Nam 22,5h + Việt Anh 31,5h + Vân 27,0h + Anh Vũ 27,0h).
-- Chênh lệch giữa Demand toàn kỳ và Capacity đã xác nhận: 193,5 giờ.
+- Capacity hiệu dụng toàn kỳ đã xác nhận: 130,5 giờ (Hoài 27,0h + Nam 22,5h + Việt Anh 27,0h + Vân 27,0h + Anh Vũ 27,0h).
+- Chênh lệch giữa Demand toàn kỳ và Capacity đã xác nhận: 198,0 giờ.
 - Một số vị trí có khối lượng công việc vượt quá năng lực dự kiến.
 
 Vì vậy, nhóm cần tiếp tục xác nhận thời gian thực tế của từng thành viên và thống nhất phương án cân bằng nguồn lực trước khi triển khai.
