@@ -50,14 +50,14 @@ Bảng dưới đây mô tả **capacity dự kiến cho toàn kỳ 23/11/2026�
 |---|---|---:|---:|---:|---:|---|
 | Nguyễn Thị Thu Hoài | PM | 6 | 6 (trung bình, đã xác nhận) | 0,75 | 27,0 | Xác nhận mức trung bình 6 giờ/tuần; lịch thi làm giảm phần giờ dự án có thể cam kết ở chặng cuối |
 | Nguyễn Hải Nam | BA | 6 | 5 (trung bình; **tổng 30 giờ cả dự án**, Nam xác nhận ngày 15/12/2026) | 0,75 | 22,5 | Bận thi tuần 14–20/12/2026; Capacity = 30 × 0,75 |
-| Dương Việt Anh | Tech Lead | 6 | 6 (trung bình, đã xác nhận ngày 17/12/2026) | 0,75 | 27,0 | Thành viên xác nhận có thể dành trung bình 6 giờ/tuần cho dự án |
+| Dương Việt Anh | Tech Lead | 6 | 28 (trung bình, đã xác nhận ngày 17/12/2026) | 0,75 | 126,0 | Thành viên xác nhận có thể dành trung bình 28 giờ/tuần cho dự án |
 | Nguyễn Cẩm Vân | QA/Risk | 6 | 6 (trung bình, **đã xác nhận**) | 0,75 | 27,0 | Xác nhận ngày 15/12/2026; có thể giảm giờ trong tuần thi và các ngày học bận |
 | Nguyễn Lê Anh Vũ | Dev/Docs | 6 | 6 (trung bình, đã xác nhận ngày 16/12/2026) | 0,75 | 27,0 | Thành viên đã xác nhận mức giờ và ưu tiên phiên dài cuối tuần/ngày trống lịch học |
-| **Tổng kịch bản** |  |  |  |  | **135,0** | Hoài 27h + Nam 22,5h + Việt Anh 31,5h + Vân 27h + Anh Vũ 27h. |
+| **Tổng kịch bản** |  |  |  |  | **229,5** | Hoài 27h + Nam 22,5h + Việt Anh 126,0h + Vân 27h + Anh Vũ 27h. |
 
 Kế hoạch nên ưu tiên phiên làm việc dài vào các ngày ít vướng lịch học; không mặc định thứ Tư, thứ Bảy hoặc tuần 21–27/12 là không làm được. Nếu giờ rảnh thực tế trung bình thấp hơn 6 giờ/tuần trong giai đoạn thi, cập nhật Capacity bằng số giờ thấp hơn thay vì loại bỏ cả tuần.
 
-Theo PERT hiện tại, Demand toàn kỳ là **328,5 giờ**; Capacity toàn kỳ đã thống nhất là **135,0 giờ**, gồm Hoài 27,0h + Nam 22,5h + Việt Anh 31,5h + Vân 27,0h + Anh Vũ 27,0h. Chênh lệch toàn kỳ là **193,5 giờ**. Đây là cảnh báo về khả năng thực hiện phạm vi trong capacity đã thống nhất; không đồng nghĩa toàn bộ effort còn lại vì một số WBS đã hoàn thành. Bảng dưới đây tách giờ đã dùng và Demand còn lại để theo dõi chặng đến 02/01/2027.
+Theo PERT hiện tại, Demand toàn kỳ là **328,5 giờ**; Capacity toàn kỳ đã thống nhất là **229,5 giờ**, gồm Hoài 27,0h + Nam 22,5h + Việt Anh 126,0h + Vân 27,0h + Anh Vũ 27,0h. Chênh lệch toàn kỳ là **99,0 giờ**. Đây là cảnh báo về khả năng thực hiện phạm vi trong capacity đã thống nhất; không đồng nghĩa toàn bộ effort còn lại vì một số WBS đã hoàn thành. Bảng dưới đây tách giờ đã dùng và Demand còn lại để theo dõi chặng đến 02/01/2027.
 
 ### 2.1. Dữ liệu cần có để tính capacity và Demand còn lại
 
