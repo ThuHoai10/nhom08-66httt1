@@ -70,7 +70,7 @@ Với gói đã hoàn thành, ghi giờ thực tế nếu có time log; nếu kh
 | Dương Việt Anh | `1.1.4` (#5) Done; các WBS R khác chưa hiện trạng thái trong ảnh | Giờ đã dùng chưa cung cấp | **75,2h** = tổng E 87,5h trừ E 12,3h của `1.1.4`; tạm tính các gói khác chưa bắt đầu | Chờ xác nhận | Chờ xác nhận | Ảnh Project cho `1.1.4`; E lấy từ bảng PERT, trạng thái các gói khác chờ đối chiếu |
 | Nguyễn Cẩm Vân | `1.1.5` (#3) Done; các WBS R khác chưa hiện trạng thái trong ảnh | Giờ đã dùng chưa cung cấp | **32,3h** = tổng E 40,5h trừ E 8,2h của `1.1.5`; tạm tính các gói khác chưa bắt đầu | Chờ xác nhận | Chờ xác nhận | Ảnh Project cho `1.1.5`; E lấy từ bảng PERT, trạng thái các gói khác chờ đối chiếu |
 | Nguyễn Lê Anh Vũ | `1.1.1` (#1) và `1.1.6` (#7) Done; các WBS R khác chưa hiện trạng thái trong ảnh | `1.1.1`: 8h theo nhóm trưởng; giờ đã dùng `1.1.6` chưa cung cấp | **90,6h** = tổng E 102h trừ E 3,2h `1.1.1` và E 8,2h `1.1.6`; tạm tính các gói khác chưa bắt đầu | Chờ xác nhận | Chờ xác nhận | Ảnh Project cho #1/#7, nhóm trưởng cung cấp 8h cho `1.1.1`; trạng thái các gói khác chờ đối chiếu |
-| **Tổng** | **10 WBS Done; Nam: `1.2.3` chờ xác nhận ưu tiên, `1.3.1` In Review; các gói còn lại chưa xác định trạng thái từ ảnh** | **Chưa đủ giờ thực tế/hồi cứu để cộng tổng** (đã có: Hoài 38h, Nam 24h) | **200,1h tạm tính** (Nam 2,0h đã xác nhận + Việt Anh 75,2h + Vân 32,3h + Anh Vũ 90,6h), giả định các gói không xuất hiện trong ảnh chưa bắt đầu | **Chưa đủ dữ liệu** (đã có: Hoài 15,0; Nam 6,0) | **Chưa đủ dữ liệu** (đã có: Hoài 11,3; Nam 4,5) | Ảnh Project, thông tin nhóm trưởng ngày 16/12 và xác nhận của Nam ngày 17/12; phải đối chiếu phần còn lại của Board trước khi chốt tổng |
+| **Tổng** | **10 WBS Done; Nam: `1.2.3` chờ xác nhận ưu tiên, `1.3.1` In Review; các gói còn lại chưa xác định trạng thái từ ảnh** | **Chưa đủ giờ thực tế/hồi cứu để cộng tổng** (đã có: Hoài 38h, Nam 24h, Anh Vũ 4h [phần tham gia `1.1.6`]) | **200,1h tạm tính** (Nam 2,0h đã xác nhận + Việt Anh 75,2h + Vân 32,3h + Anh Vũ 90,6h), giả định các gói không xuất hiện trong ảnh chưa bắt đầu | **Chưa đủ dữ liệu** (đã có: Hoài 15,0; Nam 6,0; Anh Vũ 15,0) | **Chưa đủ dữ liệu** (đã có: Hoài 11,3; Nam 4,5; Anh Vũ 11,3) | Ảnh Project, thông tin nhóm trưởng ngày 16/12 xác nhận của Nam và Anh Vũ ngày 17/12; phải đối chiếu phần còn lại của Board trước khi chốt tổng |
 
 Khi có số liệu, tính `Utilization còn lại = Demand còn lại / Capacity còn lại hiệu dụng × 100%`. Gói đang In Progress phải dùng effort còn lại do R đánh giá, không lấy nguyên E toàn gói nếu một phần việc đã thực hiện. Kết quả này là đầu vào cho bảng trước/sau cân bằng trong file `03_danh_gia_va_can_bang_nguon_luc.md`.
 
@@ -88,9 +88,9 @@ Thang tham chiếu: 1 = mới làm quen; 2 = cần hướng dẫn; 3 = làm vi�
 | Nguyễn Hải Nam (BA) ✔ | 2 | 3 | 1 | 1 | 2 | 2 | 3 |
 | Dương Việt Anh (Tech Lead) | 2 | 2 | 3 | 2 | 2 | 2 | 2 |
 | Nguyễn Cẩm Vân (QA/Risk) | 2 | 2 | 1 | 1 | 2 | 3 | 2 |
-| Nguyễn Lê Anh Vũ (Dev/Docs) | 2 | 2 | 2 | 3 | 2 | 2 | 3 |
+| Nguyễn Lê Anh Vũ (Dev/Docs) ✔ | 2 | 2 | 2 | 3 | 2 | 2 | 3 |
 
-Điểm được suy ra từ vai trò để hoàn thiện bản ước lượng; nhóm không gán hoặc bịa minh chứng bài tập/dự án. Nếu giảng viên yêu cầu self-assessment, từng thành viên cần tự xác nhận điểm của mình trước khi dùng ma trận làm baseline. ✔ = thành viên đã tự xác nhận giữ nguyên điểm (Nguyễn Hải Nam, 15/12/2026).
+Điểm được suy ra từ vai trò để hoàn thiện bản ước lượng; nhóm không gán hoặc bịa minh chứng bài tập/dự án. Nếu giảng viên yêu cầu self-assessment, từng thành viên cần tự xác nhận điểm của mình trước khi dùng ma trận làm baseline. ✔ = thành viên đã tự xác nhận giữ nguyên điểm (Nguyễn Hải Nam, 15/12/2026; Nguyễn Lê Anh Vũ, 17/12/2026).
 
 ### Khoảng trống kỹ năng và điểm nghẽn cần theo dõi
 
@@ -99,7 +99,7 @@ Thang tham chiếu: 1 = mới làm quen; 2 = cần hướng dẫn; 3 = làm vi�
 | Kiến trúc và tích hợp AI tập trung ở Tech Lead; kỹ năng AI/prompt chưa có người được chấm trên mức cơ bản | `1.3.3`–`1.3.4`, `1.4.1`, `1.4.4`–`1.4.5`, `1.4.7` | Nguyễn Lê Anh Vũ phối hợp Dương Việt Anh | Pair review kiến trúc/API; ghi hướng dẫn chạy, xử lý timeout/quota; Vũ thực hành theo checklist trước khi nhận phần tích hợp độc lập. |
 | Frontend, thao tác bản nháp và một số luồng AI tập trung ở Dev/Docs | `1.3.2`, `1.4.2`–`1.4.3`, `1.4.6`, `1.5.4` | Dương Việt Anh | Chia sẻ cấu trúc giao diện và quy trình build; Tech Lead review PR/tài liệu chạy để có thể hỗ trợ khi Vũ bận. |
 | Khảo sát, truy vết và đặc tả yêu cầu tập trung ở BA | `1.2.1`–`1.2.4`, `1.3.1` | Nguyễn Thị Thu Hoài; Nguyễn Cẩm Vân hỗ trợ rà câu hỏi/dữ liệu | Dùng biểu mẫu chung để ghi nguồn, kết quả và giới hạn; PM hỗ trợ điều phối lịch, QA rà ẩn danh và tiêu chí thu thập. |
-| Kiểm thử và đánh giá chất lượng tập trung ở QA/Risk | `1.5.1`–`1.5.3` | Nguyễn Hải Nam (**đã đồng ý**, 15/12/2026) và Nguyễn Lê Anh Vũ | QA hướng dẫn cách chạy test case; BA/Dev chạy hồi quy theo checklist, Vân giữ quyền tổng hợp và kết luận QA. |
+| Kiểm thử và đánh giá chất lượng tập trung ở QA/Risk | `1.5.1`–`1.5.3` | Nguyễn Hải Nam (**đã đồng ý**, 15/12/2026) và Nguyễn Lê Anh Vũ (**đã đồng ý**, 17/12/2026) | QA hướng dẫn cách chạy test case; BA/Dev chạy hồi quy theo checklist, Vân giữ quyền tổng hợp và kết luận QA. |
 | Điều phối và quyết định quản lý tập trung ở PM | `1.1.2`, `1.1.7` và các quyết định phạm vi | Nguyễn Hải Nam hỗ trợ ghi biên bản/trạng thái (**đã đồng ý**, 15/12/2026) | Duy trì log quyết định, mốc và người thay thế khi PM bận; vấn đề phạm vi vẫn theo thẩm quyền RACI/Task01. |
 
 Các người dự phòng và hoạt động trên là **đề xuất theo vai trò**, không tự đổi RACI hoặc giao việc chính thức. Nhóm trưởng cần xin ý kiến người liên quan trước khi áp dụng; cập nhật RACI, PERT và Project nếu nhóm thống nhất đổi phân công.
