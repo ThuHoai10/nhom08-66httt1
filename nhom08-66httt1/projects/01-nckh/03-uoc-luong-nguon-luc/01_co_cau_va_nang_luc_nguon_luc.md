@@ -50,7 +50,7 @@ Bảng dưới đây mô tả **capacity dự kiến cho toàn kỳ 23/11/2026�
 |---|---|---:|---:|---:|---:|---|
 | Nguyễn Thị Thu Hoài | PM | 6 | 6 (trung bình, đã xác nhận) | 0,75 | 27,0 | Xác nhận mức trung bình 6 giờ/tuần; lịch thi làm giảm phần giờ dự án có thể cam kết ở chặng cuối |
 | Nguyễn Hải Nam | BA | 6 | 5 (trung bình; **tổng 30 giờ cả dự án**, Nam xác nhận ngày 15/12/2026) | 0,75 | 22,5 | Bận thi tuần 14–20/12/2026; Capacity = 30 × 0,75 |
-| Dương Việt Anh | Tech Lead | 6 | 7 (trung bình, đã xác nhận ngày 16/12/2026) | 0,75 | 31,5 | Thành viên xác nhận 7 giờ/tuần ngày 16/12/2026 |
+|| Dương Việt Anh | Tech Lead | 6 | 6 (trung bình, đã xác nhận ngày 17/12/2026) | 0,75 | 27,0 | Thành viên xác nhận có thể dành trung bình 6 giờ/tuần cho dự án  ưu tiên phiên dài cuối tuần |
 | Nguyễn Cẩm Vân | QA/Risk | 6 | 6 (trung bình, **đã xác nhận**) | 0,75 | 27,0 | Xác nhận ngày 15/12/2026; có thể giảm giờ trong tuần thi và các ngày học bận |
 | Nguyễn Lê Anh Vũ | Dev/Docs | 6 | 6 (trung bình, đã xác nhận ngày 16/12/2026) | 0,75 | 27,0 | Thành viên đã xác nhận mức giờ và ưu tiên phiên dài cuối tuần/ngày trống lịch học |
 | **Tổng kịch bản** |  |  |  |  | **135,0** | Hoài 27h + Nam 22,5h + Việt Anh 31,5h + Vân 27h + Anh Vũ 27h. |
