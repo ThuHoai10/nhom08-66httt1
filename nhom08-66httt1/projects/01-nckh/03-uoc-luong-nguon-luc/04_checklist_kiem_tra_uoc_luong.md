@@ -43,3 +43,10 @@
 - Các mục chưa xác nhận không được tự động chuyển sang `[x]` khi tài liệu liên quan được tạo; cần có dữ liệu thực tế hoặc bằng chứng trên GitHub/commit.
 - Phần ước lượng của các gói WBS do Cẩm Vân phụ trách (`1.1.5`, `1.5.1`, `1.5.2`, `1.5.3`) đã được Cẩm Vân xác nhận giữ nguyên O/M/P, Estimate và Basis of Estimates trên GitHub/commit Task03 ngày 16/12/2026.
 - Nguyễn Cẩm Vân đã có các commit Task03 bằng tài khoản cá nhân (`332f706`, `376a3ef`) trên nhánh `nhom08-66httt1`; Dương Việt Anh cần thêm một commit có tiền tố `[task03]` hoặc được nhóm ghi nhận rõ ràng để C14 đạt theo quy ước thông điệp commit.
+
+## Xác nhận duyệt của người dùng
+
+- **Ngày duyệt:** 17/12/2026.
+- **Phạm vi được duyệt:** PERT và giờ rảnh của Nguyễn Cẩm Vân; vai trò rà soát QA/Risk của Cẩm Vân.
+- **Kết quả:** Chấp thuận dữ liệu hiện có: 4 gói PERT, tổng E 40,5 giờ; giờ rảnh của Cẩm Vân được ghi theo capacity toàn kỳ đã chốt là 27 giờ.
+- **Điều kiện:** Không chuyển các tiêu chí checklist còn thiếu bằng chứng sang `[x]`; tiếp tục giữ C10, C13 và C14 ở trạng thái `[ ]` cho tới khi có bằng chứng xác nhận.
