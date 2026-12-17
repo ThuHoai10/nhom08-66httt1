@@ -82,7 +82,7 @@ Ví dụ đối với Tech Lead (trước cân bằng):
 - Tổng nhu cầu PERT hiện tại là **328,5 giờ**, khớp với tổng Capacity mục tiêu **328,5 giờ** (`65,7 giờ/người`).
 - Trước điều chỉnh, có **2 thành viên bị quá tải** vượt mức `65,7 giờ`: **Dev/Docs (Anh Vũ: 102,0 giờ, 155,25%)** và **Tech Lead (Việt Anh: 87,5 giờ, 133,18%)**; tổng phần vượt ngưỡng của 2 người là **58,1 giờ**.
 - Ba thành viên còn lại (Hoài `41,3h`, Nam `57,2h`, Vân `40,5h`) đang dưới ngưỡng `65,7 giờ` với tổng quỹ giờ trống **58,1 giờ** (`24,4h + 8,5h + 25,2h`).
-- Theo Demand còn lại khoảng 229,7 giờ trong 17 ngày lịch đến hạn 02/01/2027, nhóm vẫn theo dõi mục tiêu tăng cường **26–30 giờ/người/tuần trước Focus Factor** ở giai đoạn nước rút đã được nhóm trưởng duyệt và điều phối hỗ trợ theo lịch thực tế tại `01_co_cau_va_nang_luc_nguon_luc.md`.
+- Đánh giá trong mục này dùng Demand và Capacity **toàn kỳ** theo yêu cầu Task03; các số Demand còn lại ở phiên bản trước không dùng làm căn cứ cân bằng tải trong báo cáo này.
 
 **Lưu ý về cách hiểu:** Bảng trên dùng Capacity mục tiêu **65,7 giờ/người** (tổng `328,5 giờ`) để cân bằng tải toàn kỳ theo tổng Demand PERT hiện hành; tỷ lệ trên phản ánh tải theo phân công R trước khi điều phối hỗ trợ. Baseline PERT đã được nhóm trưởng duyệt; R báo PM khi khối lượng thực tế làm thay đổi estimate.
 
@@ -140,7 +140,7 @@ Việc cân bằng nguồn lực nhằm:
 | Dev/Docs có Demand cao nhất | Chia nhỏ các công việc tài liệu, chuẩn bị dữ liệu kiểm thử và cập nhật hướng dẫn để các thành viên khác có thể phối hợp. | Giảm áp lực công việc phụ trợ cho Dev/Docs. |
 | BA có nguy cơ quá tải | PM hỗ trợ điều phối khảo sát, tổng hợp lịch họp và thu thập ý kiến. | Hỗ trợ BA hoàn thành công việc đúng kế hoạch. |
 | QA/Risk cần đảm bảo thời gian kiểm thử | Dev hỗ trợ kiểm thử hồi quy; Tech Lead hỗ trợ phân tích lỗi kỹ thuật. QA vẫn giữ vai trò kiểm soát chất lượng. | Tăng khả năng phát hiện và xử lý lỗi. |
-| Tăng cường hỗ trợ theo mục tiêu 26–30 giờ/người/tuần | PM điều phối phần tài liệu, kiểm thử, chuẩn bị dữ liệu và rà soát kỹ thuật cho thành viên phù hợp; giữ nguyên R chính nếu chưa cập nhật RACI. | Tăng khả năng hoàn thành phần Demand còn lại trong thời hạn kế hoạch. |
+| Cân bằng tải theo Capacity mục tiêu 65,7 giờ/người/toàn kỳ | PM điều phối phần tài liệu, kiểm thử, chuẩn bị dữ liệu và rà soát kỹ thuật cho thành viên phù hợp; giữ nguyên R chính nếu chưa cập nhật RACI. | Đưa tải theo R về trong giới hạn Capacity sau khi có phân công cụ thể và cập nhật RACI/Issue. |
 
 > Nhóm trưởng đã duyệt các hướng hỗ trợ trên làm phương án leveling ngày 17/12/2026. Việc phê duyệt phương án không có nghĩa các Assignee/RACI đã đổi hoặc tải sau leveling đã được xác nhận; các đầu việc hỗ trợ cụ thể cần được ghi vào Issue và Project khi phân công.
 
