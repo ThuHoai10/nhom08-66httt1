@@ -1,149 +1,125 @@
-# 03. Gantt và tối ưu tiến độ
+# 03. Gantt, nén tiến độ và đồng bộ Roadmap — baseline 09/01/2027
 
-## 1. Gantt theo CPM draft
+## 1. Baseline phục hồi
 
-Ngày bắt đầu 23/11/2026; ngày kết thúc theo mô hình 03/03/2027. Mốc mục tiêu 02/01/2027 không đạt. Đây là Gantt phân tích, chưa phải baseline cam kết.
+Baseline recovery bắt đầu **23/12/2026** và kết thúc **09/01/2027**. #11 và #12 đã Done; #13 còn 2h. Demand còn lại **200,3h**. Để lịch khả thi, phương án cần khoảng **26 giờ rảnh/người/tuần**, Focus Factor 0,75. Capacity = **250,7h**, buffer = **50,4h**, utilization = **79,9%**. Đây là giả định lập lịch cần nhóm duy trì; nếu giờ rảnh thấp hơn hoặc không phân công hỗ trợ đúng thì ngày 09/01 không còn được bảo đảm.
+
+Các ngày #1–#12 là mốc lịch sử lập lịch để trình bày trạng thái Done và đã xếp theo quan hệ phụ thuộc; nếu ngày thực tế trên Project khác thì giữ ngày thực tế. #1–#12 đã xong nên duration lịch sử không dùng để tính mạng phục hồi còn lại. Các ngày #13–#28 là baseline phục hồi. Gantt dùng ngày lịch, tính cả ngày bắt đầu và kết thúc; cột Target Date nhập đúng ngày kết thúc trong bảng.
 
 ```mermaid
 gantt
-  title CPM draft - nhom08-66httt1
+  title Schedule Baseline phục hồi — kết thúc 09/01/2027
   dateFormat YYYY-MM-DD
   axisFormat %d/%m
   section 1.1 Phạm vi và quản trị
-  1.1.1 Kiểm tra kho lưu trữ nhóm, dan :crit, w111, 2026-11-23, 3d
-  1.1.2 Chốt bối cảnh, mục tiêu SMART  :crit, w112, 2026-11-26, 6d
-  1.1.3 Lập tuyên bố phạm vi ba luồng  :crit, w113, 2026-12-02, 6d
-  1.1.4 Phân rã WBS ba cấp và lập từ đ :w114, 2026-12-08, 8d
-  1.1.5 Lập RACI cho 26 gói và quy tắc :w115, 2026-12-16, 6d
-  1.1.6 Thiết lập quy trình Change Req :w116, 2026-12-22, 6d
-  1.1.7 Lập kế hoạch mốc, phân công, r :w117, 2026-12-22, 22d
+  1.1.1 #1 Kiểm tra kho lưu trữ nhóm và quy chuẩn Git : done, t1, 2026-11-23, 3d
+  1.1.2 #2 Chốt bối cảnh và mục tiêu SMART : done, t2, 2026-11-26, 6d
+  1.1.3 #6 Lập tuyên bố phạm vi ba luồng : done, t6, 2026-12-02, 6d
+  1.1.4 #5 Phân rã WBS ba cấp : done, t5, 2026-12-08, 8d
+  1.1.5 #3 Lập RACI cho 26 gói : done, t3, 2026-12-16, 6d
+  1.1.6 #7 Thiết lập quy trình Change Request : done, t7, 2026-12-22, 2d
+  1.1.7 #8 Lập kế hoạch mốc và backlog : done, t8, 2026-12-22, 2d
   section 1.2 Nghiên cứu yêu cầu
-  1.2.1 Tổng hợp tài liệu nghiên cứu v :crit, w121, 2026-12-08, 6d
-  1.2.2 Khảo sát nhu cầu và khó khăn c :w122, 2026-12-02, 9d
-  1.2.3 Đặc tả yêu cầu chức năng và ph :crit, w123, 2026-12-14, 8d
-  1.2.4 Chốt yêu cầu đầu vào, đầu ra v :crit, w124, 2026-12-22, 5d
+  1.2.1 #9 Tổng hợp tài liệu nghiên cứu : done, t9, 2026-12-08, 6d
+  1.2.2 #10 Khảo sát nhu cầu giáo viên : done, t10, 2026-12-02, 9d
+  1.2.3 #11 Đặc tả yêu cầu chức năng/phi chức năng : done, t11, 2026-12-14, 8d
+  1.2.4 #12 Chốt yêu cầu đầu vào/đầu ra và ranh giới dữ liệu : done, t12, 2026-12-22, 2d
   section 1.3 Phân tích thiết kế
-  1.3.1 Mô tả luồng giáo viên tạo kế h :w131, 2026-12-27, 5d
-  1.3.2 Thiết kế wireframe responsive  :w132, 2026-12-27, 8d
-  1.3.3 Lập sơ đồ chức năng và mô hình :crit, w133, 2026-12-27, 4d
-  1.3.4 Đề xuất và xác nhận kiến trúc  :crit, w134, 2026-12-31, 4d
+  1.3.1 #13 Mô tả luồng giáo viên : active, t13, 2026-12-23, 1d
+  1.3.2 #14 Wireframe responsive : t14, 2026-12-24, 2d
+  1.3.3 #15 Sơ đồ chức năng và mô hình dữ liệu : crit, t15, 2026-12-23, 1d
+  1.3.4 #16 Kiến trúc Web, AI và công nghệ : crit, t16, 2026-12-24, 2d
+  1.4.1 #17 Dựng khung ứng dụng : crit, t17, 2026-12-26, 2d
   section 1.4 Prototype AI
-  1.4.1 Dựng khung ứng dụng theo stack :crit, w141, 2027-01-04, 9d
-  1.4.2 Xây dựng giao diện nhập ngữ cả :crit, w142, 2027-01-13, 7d
-  1.4.3 Tạo bản nháp kế hoạch bài dạy  :crit, w143, 2027-01-20, 6d
-  1.4.4 Tạo dàn ý hoặc nội dung bản nh :w144, 2027-01-20, 5d
-  1.4.5 Tạo gợi ý hoạt động chuyên môn :w145, 2027-01-20, 5d
-  1.4.6 Tích hợp thao tác xem, chỉnh s :crit, w146, 2027-01-26, 6d
-  1.4.7 Tích hợp dịch vụ AI an toàn và :w147, 2027-01-13, 6d
-  section 1.5 Kiểm thử bàn giao
-  1.5.1 Lập bộ kiểm thử cho ba luồng v :crit, w151, 2027-02-01, 6d
-  1.5.2 Thực thi kiểm thử chức năng và :crit, w152, 2027-02-07, 9d
-  1.5.3 Đánh giá chất lượng, giới hạn  :crit, w153, 2027-02-16, 7d
-  1.5.4 Hoàn thiện báo cáo, hướng dẫn, :crit, w154, 2027-02-23, 8d
+  1.4.2 #18 Giao diện nhập và hiển thị bản nháp : crit, t18, 2026-12-28, 3d
+  1.4.3 #19 Tạo bản nháp kế hoạch bài dạy : crit, t19, 2026-12-31, 3d
+  1.4.4 #20 Tạo nội dung bản nháp bài giảng : crit, t20, 2026-12-31, 3d
+  1.4.5 #21 Gợi ý hoạt động chuyên môn : crit, t21, 2026-12-31, 3d
+  1.4.6 #22 CRUD bản nháp : crit, t22, 2027-01-03, 3d
+  1.4.7 #23 Tích hợp dịch vụ AI và xử lý lỗi : t23, 2026-12-28, 3d
+  1.5.1 #24 Lập bộ kiểm thử : crit, t24, 2027-01-03, 3d
+  section 1.5 Kiểm thử và bàn giao
+  1.5.2 #26 Thực thi kiểm thử : crit, t26, 2027-01-06, 2d
+  1.5.3 #27 Đánh giá chất lượng AI : crit, t27, 2027-01-08, 2d
+  1.5.4 #28 Báo cáo, hướng dẫn, demo và bàn giao : crit, t28, 2027-01-06, 4d
 ```
 
-Gantt dùng ngày lịch. Capacity bình quân TH03 đã tính tuần thi; lịch làm việc chi tiết theo từng ngày chưa có.
+**Đường găng phần còn lại:** #15 → #16 → #17 → #18 → (#19, #20, #21) → #22 → #24 → #26 → #27/#28. Các Issue cần label `critical-path`: **#15, #16, #17, #18, #19, #20, #21, #22, #24, #26, #27, #28**. #27 và #28 kết thúc cùng ngày; #28 soạn báo cáo song song và chờ #27 chốt kết quả (FF+0).
 
-## 2. Giả lập trễ 7 ngày
+## 2. Đội hình thực hiện để đáp ứng D
 
-Giả định gói găng `1.4.2` trễ 7 ngày; PERT ghi `σ_E=3,0h`, lớn nhất trên đường găng. D của gói tăng từ 7 lên 14 ngày, thời lượng mạng tăng từ 100 lên 107 ngày. `Z_mới = (40−107)/3,49 = -19,21`; xác suất đúng hạn vẫn xấp xỉ 0%.
+Đây là tải đề xuất trong baseline. Assignee R hiện tại vẫn chịu trách nhiệm; người hỗ trợ cần được nhóm trưởng thêm/cập nhật trên Project nếu nhóm đồng ý. Tải đồng thời phải được chia sao cho không thành viên nào vượt 26 giờ rảnh/tuần.
 
-## 3. Nén tiến độ
+| Issue | Effort còn lại | Đội hình lập lịch | Ghi chú |
+|---:|---:|---|---|
+| #13 | 2,0h | Nguyễn Hải Nam | Chốt review/sửa |
+| #14 | 12,3h | Vũ, Vân, Hoài | Song song nhánh #15–#17 |
+| #15 | 10,2h | Việt Anh, Vân, Hoài, Vũ | Pair work một ngày; không lấy giờ của Nam đang chốt #13 |
+| #16 | 10,3h | Việt Anh, Nam | Sau #15 |
+| #17 | 12,7h | Việt Anh, Vũ, Nam | Sau #16 |
+| #18 | 21,0h | Cả nhóm, chia nhỏ UI/kiểm tra | Sau #14 và #17 |
+| #19 | 15,7h | Cả nhóm | Cùng cửa sổ với #20/#21 |
+| #20 | 12,7h | Cả nhóm | Cùng cửa sổ với #19/#21 |
+| #21 | 12,7h | Cả nhóm | Cùng cửa sổ với #19/#20 |
+| #22 | 18,7h | Cả nhóm | CRUD sau các nhánh tạo bản nháp |
+| #23 | 16,7h | Cả nhóm, chia API/mock/test | Chạy song song #18 sau #17 |
+| #24 | 9,3h | Cả nhóm | Test design song song #22, chốt cùng #22 |
+| #26 | 12,7h | Cả nhóm | Sau #24 |
+| #27 | 10,3h | Cả nhóm | Sau #26 |
+| #28 | 23,0h | Cả nhóm | Soạn trong lúc test; final sau #27 |
 
-| Kỹ thuật | Hành động | Rút ngắn | Tải/rủi ro | Kết luận |
-|---|---|---:|---|---|
-| Fast Tracking | Bắt đầu chuẩn bị test data/test case cho UI/API đã ổn định trong khi tích hợp tiếp tục; chốt API contract/mock trước. | Chưa chốt | Có rework nếu contract hoặc luồng đổi; Tech Lead cần duyệt điểm bắt đầu. | Chưa áp dụng |
-| Crashing | Dùng hỗ trợ trong TH03 cho #15–#16, #18–#23 và #28 để pair/review/test. | Chưa lượng hóa | Tổng Capacity và Demand đang sát nhau; chưa chứng minh còn slack theo từng thành viên. Cần đồng bộ RACI/Assignee và tính lại utilization. | Chưa đủ căn cứ chốt |
-| Kết hợp | Chỉ chốt sau khi xác định phần hỗ trợ còn lại, số ngày rút và chạy CPM mới. | — | Rà rework, tải và critical path mới. | Chờ xác nhận |
+Tải gộp theo các cửa sổ song song cao nhất là #19–#21: `41,1/3 = 13,7h tập trung/ngày`; capacity nhóm theo giả định 26h rảnh/người/tuần là `26 × 0,75 × 5 / 7 = 13,93h/ngày`. Các cửa sổ khác thấp hơn: #18+#23 = 12,57h/ngày; #26+#28 = 12,10h/ngày. Cách chia nội bộ phải giữ tải từng người trong giới hạn này.
 
-Không giảm E. Mọi thay đổi R/Assignee cần đồng bộ RACI, Issue và Project.
+## 3. Số liệu nhập vào GitHub Projects Roadmap
 
-## 4. Schedule Baseline draft
+Nhập `Start date` và `Target date` theo bảng. Với #11/#12 đã Done, nếu Project đang lưu ngày thực tế khác thì không ghi đè ngày thực tế bằng mốc lịch giả định. Nếu trường ngày đang trống, dùng ngày bảng làm mốc baseline. Tạo label repository `critical-path` một lần rồi gắn cho các Issue có ghi “Gắn”. Estimate vẫn là PERT Effort; không nhập D thay Estimate.
 
-| WBS | Issue | Milestone | R | Start | Target | D | Găng? |
-|---|---:|---|---|---|---|---:|---|
-| `1.1.1` | [#1](https://github.com/ThuHoai10/nhom08-66httt1/issues/1) | 1.1 | Nguyễn Lê Anh Vũ | 2026-11-23 | 2026-11-26 | 3 | Có |
-| `1.1.2` | [#2](https://github.com/ThuHoai10/nhom08-66httt1/issues/2) | 1.1 | Nguyễn Thị Thu Hoài | 2026-11-26 | 2026-12-02 | 6 | Có |
-| `1.1.3` | [#6](https://github.com/ThuHoai10/nhom08-66httt1/issues/6) | 1.1 | Nguyễn Hải Nam | 2026-12-02 | 2026-12-08 | 6 | Có |
-| `1.1.4` | [#5](https://github.com/ThuHoai10/nhom08-66httt1/issues/5) | 1.1 | Dương Việt Anh | 2026-12-08 | 2026-12-16 | 8 | Không |
-| `1.1.5` | [#3](https://github.com/ThuHoai10/nhom08-66httt1/issues/3) | 1.1 | Nguyễn Cẩm Vân | 2026-12-16 | 2026-12-22 | 6 | Không |
-| `1.1.6` | [#7](https://github.com/ThuHoai10/nhom08-66httt1/issues/7) | 1.1 | Nguyễn Lê Anh Vũ | 2026-12-22 | 2026-12-28 | 6 | Không |
-| `1.1.7` | [#8](https://github.com/ThuHoai10/nhom08-66httt1/issues/8) | 1.1 | Nguyễn Thị Thu Hoài | 2026-12-22 | 2027-01-13 | 22 | Không |
-| `1.2.1` | [#9](https://github.com/ThuHoai10/nhom08-66httt1/issues/9) | 1.2 | Nguyễn Hải Nam | 2026-12-08 | 2026-12-14 | 6 | Có |
-| `1.2.2` | [#10](https://github.com/ThuHoai10/nhom08-66httt1/issues/10) | 1.2 | Nguyễn Hải Nam | 2026-12-02 | 2026-12-11 | 9 | Không |
-| `1.2.3` | [#11](https://github.com/ThuHoai10/nhom08-66httt1/issues/11) | 1.2 | Nguyễn Hải Nam | 2026-12-14 | 2026-12-22 | 8 | Có |
-| `1.2.4` | [#12](https://github.com/ThuHoai10/nhom08-66httt1/issues/12) | 1.2 | Nguyễn Hải Nam | 2026-12-22 | 2026-12-27 | 5 | Có |
-| `1.3.1` | [#13](https://github.com/ThuHoai10/nhom08-66httt1/issues/13) | 1.3 | Nguyễn Hải Nam | 2026-12-27 | 2027-01-01 | 5 | Không |
-| `1.3.2` | [#14](https://github.com/ThuHoai10/nhom08-66httt1/issues/14) | 1.3 | Nguyễn Lê Anh Vũ | 2026-12-27 | 2027-01-04 | 8 | Không |
-| `1.3.3` | [#15](https://github.com/ThuHoai10/nhom08-66httt1/issues/15) | 1.3 | Dương Việt Anh | 2026-12-27 | 2026-12-31 | 4 | Có |
-| `1.3.4` | [#16](https://github.com/ThuHoai10/nhom08-66httt1/issues/16) | 1.3 | Dương Việt Anh | 2026-12-31 | 2027-01-04 | 4 | Có |
-| `1.4.1` | [#17](https://github.com/ThuHoai10/nhom08-66httt1/issues/17) | 1.4 | Dương Việt Anh | 2027-01-04 | 2027-01-13 | 9 | Có |
-| `1.4.2` | [#18](https://github.com/ThuHoai10/nhom08-66httt1/issues/18) | 1.4 | Nguyễn Lê Anh Vũ | 2027-01-13 | 2027-01-20 | 7 | Có |
-| `1.4.3` | [#19](https://github.com/ThuHoai10/nhom08-66httt1/issues/19) | 1.4 | Nguyễn Lê Anh Vũ | 2027-01-20 | 2027-01-26 | 6 | Có |
-| `1.4.4` | [#20](https://github.com/ThuHoai10/nhom08-66httt1/issues/20) | 1.4 | Dương Việt Anh | 2027-01-20 | 2027-01-25 | 5 | Không |
-| `1.4.5` | [#21](https://github.com/ThuHoai10/nhom08-66httt1/issues/21) | 1.4 | Dương Việt Anh | 2027-01-20 | 2027-01-25 | 5 | Không |
-| `1.4.6` | [#22](https://github.com/ThuHoai10/nhom08-66httt1/issues/22) | 1.4 | Nguyễn Lê Anh Vũ | 2027-01-26 | 2027-02-01 | 6 | Có |
-| `1.4.7` | [#23](https://github.com/ThuHoai10/nhom08-66httt1/issues/23) | 1.4 | Dương Việt Anh | 2027-01-13 | 2027-01-19 | 6 | Không |
-| `1.5.1` | [#24](https://github.com/ThuHoai10/nhom08-66httt1/issues/24) | 1.5 | Nguyễn Cẩm Vân | 2027-02-01 | 2027-02-07 | 6 | Có |
-| `1.5.2` | [#26](https://github.com/ThuHoai10/nhom08-66httt1/issues/26) | 1.5 | Nguyễn Cẩm Vân | 2027-02-07 | 2027-02-16 | 9 | Có |
-| `1.5.3` | [#27](https://github.com/ThuHoai10/nhom08-66httt1/issues/27) | 1.5 | Nguyễn Cẩm Vân | 2027-02-16 | 2027-02-23 | 7 | Có |
-| `1.5.4` | [#28](https://github.com/ThuHoai10/nhom08-66httt1/issues/28) | 1.5 | Nguyễn Lê Anh Vũ | 2027-02-23 | 2027-03-03 | 8 | Có |
-
-M1–M5 ở đây chỉ là phân nhóm theo 5 hạng mục WBS; ngày due Milestone trên Project chưa được xác minh.
-
-## 5. Đồng bộ GitHub Projects Roadmap
-
-Chưa cập nhật GitHub Projects. Sau khi CPM được nhóm chốt, PM cần cập nhật Start/Target Date cho 26 Issue, due date Milestone theo EF cuối, tạo label đỏ `critical-path` cho WBS TF=0 và chụp Roadmap thật lưu `images/roadmap_baseline.png`.
-
-| Issue | WBS | Start Date Project | Target Date Project | critical-path? | Trạng thái đối chiếu |
+| Issue | WBS | Start date | Target date | Label `critical-path` | Trạng thái tham chiếu |
 |---:|---|---|---|---|---|
-| [#1](https://github.com/ThuHoai10/nhom08-66httt1/issues/1) | `1.1.1` | Chưa cập nhật | Chưa cập nhật | Có | Chờ chốt CPM |
-| [#2](https://github.com/ThuHoai10/nhom08-66httt1/issues/2) | `1.1.2` | Chưa cập nhật | Chưa cập nhật | Có | Chờ chốt CPM |
-| [#6](https://github.com/ThuHoai10/nhom08-66httt1/issues/6) | `1.1.3` | Chưa cập nhật | Chưa cập nhật | Có | Chờ chốt CPM |
-| [#5](https://github.com/ThuHoai10/nhom08-66httt1/issues/5) | `1.1.4` | Chưa cập nhật | Chưa cập nhật | Không | Chờ chốt CPM |
-| [#3](https://github.com/ThuHoai10/nhom08-66httt1/issues/3) | `1.1.5` | Chưa cập nhật | Chưa cập nhật | Không | Chờ chốt CPM |
-| [#7](https://github.com/ThuHoai10/nhom08-66httt1/issues/7) | `1.1.6` | Chưa cập nhật | Chưa cập nhật | Không | Chờ chốt CPM |
-| [#8](https://github.com/ThuHoai10/nhom08-66httt1/issues/8) | `1.1.7` | Chưa cập nhật | Chưa cập nhật | Không | Chờ chốt CPM |
-| [#9](https://github.com/ThuHoai10/nhom08-66httt1/issues/9) | `1.2.1` | Chưa cập nhật | Chưa cập nhật | Có | Chờ chốt CPM |
-| [#10](https://github.com/ThuHoai10/nhom08-66httt1/issues/10) | `1.2.2` | Chưa cập nhật | Chưa cập nhật | Không | Chờ chốt CPM |
-| [#11](https://github.com/ThuHoai10/nhom08-66httt1/issues/11) | `1.2.3` | Chưa cập nhật | Chưa cập nhật | Có | Chờ chốt CPM |
-| [#12](https://github.com/ThuHoai10/nhom08-66httt1/issues/12) | `1.2.4` | Chưa cập nhật | Chưa cập nhật | Có | Chờ chốt CPM |
-| [#13](https://github.com/ThuHoai10/nhom08-66httt1/issues/13) | `1.3.1` | Chưa cập nhật | Chưa cập nhật | Không | Chờ chốt CPM |
-| [#14](https://github.com/ThuHoai10/nhom08-66httt1/issues/14) | `1.3.2` | Chưa cập nhật | Chưa cập nhật | Không | Chờ chốt CPM |
-| [#15](https://github.com/ThuHoai10/nhom08-66httt1/issues/15) | `1.3.3` | Chưa cập nhật | Chưa cập nhật | Có | Chờ chốt CPM |
-| [#16](https://github.com/ThuHoai10/nhom08-66httt1/issues/16) | `1.3.4` | Chưa cập nhật | Chưa cập nhật | Có | Chờ chốt CPM |
-| [#17](https://github.com/ThuHoai10/nhom08-66httt1/issues/17) | `1.4.1` | Chưa cập nhật | Chưa cập nhật | Có | Chờ chốt CPM |
-| [#18](https://github.com/ThuHoai10/nhom08-66httt1/issues/18) | `1.4.2` | Chưa cập nhật | Chưa cập nhật | Có | Chờ chốt CPM |
-| [#19](https://github.com/ThuHoai10/nhom08-66httt1/issues/19) | `1.4.3` | Chưa cập nhật | Chưa cập nhật | Có | Chờ chốt CPM |
-| [#20](https://github.com/ThuHoai10/nhom08-66httt1/issues/20) | `1.4.4` | Chưa cập nhật | Chưa cập nhật | Không | Chờ chốt CPM |
-| [#21](https://github.com/ThuHoai10/nhom08-66httt1/issues/21) | `1.4.5` | Chưa cập nhật | Chưa cập nhật | Không | Chờ chốt CPM |
-| [#22](https://github.com/ThuHoai10/nhom08-66httt1/issues/22) | `1.4.6` | Chưa cập nhật | Chưa cập nhật | Có | Chờ chốt CPM |
-| [#23](https://github.com/ThuHoai10/nhom08-66httt1/issues/23) | `1.4.7` | Chưa cập nhật | Chưa cập nhật | Không | Chờ chốt CPM |
-| [#24](https://github.com/ThuHoai10/nhom08-66httt1/issues/24) | `1.5.1` | Chưa cập nhật | Chưa cập nhật | Có | Chờ chốt CPM |
-| [#26](https://github.com/ThuHoai10/nhom08-66httt1/issues/26) | `1.5.2` | Chưa cập nhật | Chưa cập nhật | Có | Chờ chốt CPM |
-| [#27](https://github.com/ThuHoai10/nhom08-66httt1/issues/27) | `1.5.3` | Chưa cập nhật | Chưa cập nhật | Có | Chờ chốt CPM |
-| [#28](https://github.com/ThuHoai10/nhom08-66httt1/issues/28) | `1.5.4` | Chưa cập nhật | Chưa cập nhật | Có | Chờ chốt CPM |
+| [#1](https://github.com/ThuHoai10/nhom08-66httt1/issues/1) | `1.1.1` | 2026-11-23 | 2026-11-25 | Không gắn | Done |
+| [#2](https://github.com/ThuHoai10/nhom08-66httt1/issues/2) | `1.1.2` | 2026-11-26 | 2026-12-01 | Không gắn | Done |
+| [#6](https://github.com/ThuHoai10/nhom08-66httt1/issues/6) | `1.1.3` | 2026-12-02 | 2026-12-07 | Không gắn | Done |
+| [#5](https://github.com/ThuHoai10/nhom08-66httt1/issues/5) | `1.1.4` | 2026-12-08 | 2026-12-15 | Không gắn | Done |
+| [#3](https://github.com/ThuHoai10/nhom08-66httt1/issues/3) | `1.1.5` | 2026-12-16 | 2026-12-21 | Không gắn | Done |
+| [#7](https://github.com/ThuHoai10/nhom08-66httt1/issues/7) | `1.1.6` | 2026-12-22 | 2026-12-23 | Không gắn | Done |
+| [#8](https://github.com/ThuHoai10/nhom08-66httt1/issues/8) | `1.1.7` | 2026-12-22 | 2026-12-23 | Không gắn | Done |
+| [#9](https://github.com/ThuHoai10/nhom08-66httt1/issues/9) | `1.2.1` | 2026-12-08 | 2026-12-13 | Không gắn | Done |
+| [#10](https://github.com/ThuHoai10/nhom08-66httt1/issues/10) | `1.2.2` | 2026-12-02 | 2026-12-10 | Không gắn | Done |
+| [#11](https://github.com/ThuHoai10/nhom08-66httt1/issues/11) | `1.2.3` | 2026-12-14 | 2026-12-21 | Không gắn | Done |
+| [#12](https://github.com/ThuHoai10/nhom08-66httt1/issues/12) | `1.2.4` | 2026-12-22 | 2026-12-23 | Không gắn | Done |
+| [#13](https://github.com/ThuHoai10/nhom08-66httt1/issues/13) | `1.3.1` | 2026-12-23 | 2026-12-23 | Không gắn | In Review; còn 2h |
+| [#14](https://github.com/ThuHoai10/nhom08-66httt1/issues/14) | `1.3.2` | 2026-12-24 | 2026-12-25 | Không gắn | Theo trạng thái hiện tại |
+| [#15](https://github.com/ThuHoai10/nhom08-66httt1/issues/15) | `1.3.3` | 2026-12-23 | 2026-12-23 | Gắn `critical-path` | Theo trạng thái hiện tại |
+| [#16](https://github.com/ThuHoai10/nhom08-66httt1/issues/16) | `1.3.4` | 2026-12-24 | 2026-12-25 | Gắn `critical-path` | Theo trạng thái hiện tại |
+| [#17](https://github.com/ThuHoai10/nhom08-66httt1/issues/17) | `1.4.1` | 2026-12-26 | 2026-12-27 | Gắn `critical-path` | Theo trạng thái hiện tại |
+| [#18](https://github.com/ThuHoai10/nhom08-66httt1/issues/18) | `1.4.2` | 2026-12-28 | 2026-12-30 | Gắn `critical-path` | Theo trạng thái hiện tại |
+| [#19](https://github.com/ThuHoai10/nhom08-66httt1/issues/19) | `1.4.3` | 2026-12-31 | 2027-01-02 | Gắn `critical-path` | Theo trạng thái hiện tại |
+| [#20](https://github.com/ThuHoai10/nhom08-66httt1/issues/20) | `1.4.4` | 2026-12-31 | 2027-01-02 | Gắn `critical-path` | Theo trạng thái hiện tại |
+| [#21](https://github.com/ThuHoai10/nhom08-66httt1/issues/21) | `1.4.5` | 2026-12-31 | 2027-01-02 | Gắn `critical-path` | Theo trạng thái hiện tại |
+| [#22](https://github.com/ThuHoai10/nhom08-66httt1/issues/22) | `1.4.6` | 2027-01-03 | 2027-01-05 | Gắn `critical-path` | Theo trạng thái hiện tại |
+| [#23](https://github.com/ThuHoai10/nhom08-66httt1/issues/23) | `1.4.7` | 2026-12-28 | 2026-12-30 | Không gắn | Theo trạng thái hiện tại |
+| [#24](https://github.com/ThuHoai10/nhom08-66httt1/issues/24) | `1.5.1` | 2027-01-03 | 2027-01-05 | Gắn `critical-path` | Theo trạng thái hiện tại |
+| [#26](https://github.com/ThuHoai10/nhom08-66httt1/issues/26) | `1.5.2` | 2027-01-06 | 2027-01-07 | Gắn `critical-path` | Theo trạng thái hiện tại |
+| [#27](https://github.com/ThuHoai10/nhom08-66httt1/issues/27) | `1.5.3` | 2027-01-08 | 2027-01-09 | Gắn `critical-path` | Theo trạng thái hiện tại |
+| [#28](https://github.com/ThuHoai10/nhom08-66httt1/issues/28) | `1.5.4` | 2027-01-06 | 2027-01-09 | Gắn `critical-path` | Theo trạng thái hiện tại |
 
-## 6. Kịch bản phục hồi một tuần — mục tiêu 09/01/2027
+### Due date Milestone
 
-**Ngày chốt số liệu:** 22/12/2026. Đây là kịch bản dự báo giả định; chưa thay đổi GitHub Project.
+| Milestone | Due date theo baseline |
+|---|---|
+| `1.1 Khởi tạo và quản lý phạm vi` | `2026-12-23` |
+| `1.2 Nghiên cứu yêu cầu` | `2026-12-23` |
+| `1.3 Phân tích thiết kế` | `2026-12-27` |
+| `1.4 Prototype AI` | `2027-01-05` |
+| `1.5 Kiểm thử và bàn giao` | `2027-01-09` |
 
-- 10 WBS Done được tính `0h còn lại`; `1.2.3` và các WBS khác chưa Done giữ nguyên E; `1.3.1` In review giả định còn `2,0h` review/sửa.
-- Demand còn lại theo giả định: `217,9 − 7,3 + 2,0 = 212,6h`.
-- Từ 22/12 đến 09/01 có 18 ngày. Để đủ tổng giờ, mỗi người cần rảnh bình quân `22,6h/tuần`; với Focus Factor `0,75`, Capacity nhóm là `22,6 × 0,75 × 5 × 18/7 = 217,9h`.
-- Buffer toàn nhóm chỉ khoảng `5,3h` (2,4%). Mức này đủ trên tổng số học, nhưng còn phụ thuộc lịch thi, ngày nghỉ, review và việc chạy song song theo PDM. Không xem đây là cam kết chắc chắn nếu nhóm chưa xác nhận giờ.
+## 4. Cách nén tiến độ và điều kiện
 
-| Thành viên | Demand còn lại phân bổ trong kịch bản | Capacity đến 09/01 (22,6h rảnh/tuần) | Utilization dự kiến |
-|---|---:|---:|---:|
-| Nguyễn Thị Thu Hoài | 43,6h | 43,6h | 100% |
-| Nguyễn Hải Nam | 38,2h | 43,6h | 87,6% |
-| Dương Việt Anh | 43,6h | 43,6h | 100% |
-| Nguyễn Cẩm Vân | 43,6h | 43,6h | 100% |
-| Nguyễn Lê Anh Vũ | 43,6h | 43,6h | 100% |
-| **Tổng** | **212,6h** | **217,9h** | **97,6%** |
+- **Fast Tracking:** #24 test design bắt đầu khi #19–#21 và #23 ổn định, đồng thời với phần CRUD #22; test case CRUD được chốt cùng #22. Có thể phải sửa test nếu contract đổi.
+- **Fast Tracking:** #28 soạn báo cáo/hướng dẫn trong lúc #26/#27 chạy; bản cuối chờ kết quả #27. Có thể phải cập nhật tài liệu sau test.
+- **Crashing:** tăng người hỗ trợ theo bảng ở mục 2; không giảm PERT E. Mỗi người phải giữ tải trong capacity lập lịch 26 giờ rảnh/tuần và FF 0,75.
+- Nếu nhóm không thể duy trì capacity/đội hình hoặc không đồng ý overlap, phải tính lại D, CPM, Gantt và Project dates trước khi chốt baseline.
 
-Phân bổ hỗ trợ giả định để đưa tải từng người vào giới hạn: Nam nhận tổng `18,4h` phần nghiên cứu/ghi tài liệu kiến trúc ở #15–#16; Vân hỗ trợ `13,3h` kiểm tra API/đầu ra #20–#23 và `11,9h` kiểm tra giao diện #18–#22; Hoài nhận `20h` trong #28, thêm `15,2h` tài liệu/tiêu chí ở #18–#22 và `8,4h` bằng chứng test #24–#27; Nam nhận thêm `5,5h` bằng chứng/đối chiếu test #24–#27. Vũ vẫn giữ phần code và tích hợp chính. Đây là phần chia việc dự kiến, cần cập nhật RACI/Issue nếu nhóm chấp nhận.
+## 5. Bằng chứng Roadmap
 
-**Sửa lỗi số liệu cần làm trước khi chốt:** Task03 hiện ghi Hoài nhận `24,4h` tại #28, nhưng PERT E của WBS `1.5.4` chỉ là `23,0h`. Kịch bản này giới hạn Hoài ở `20h` tại #28, để Vũ còn `3h` phần việc; phần hỗ trợ khác của Hoài được tách sang tài liệu/kiểm thử ở các Issue khác. Cần sửa đồng bộ bảng Resource Leveling Task03 và RACI/Project trước khi gọi đây là phân công đã xác nhận.
-
-> Mục tiêu forecast là 09/01/2027, nhưng CPM resource-loaded theo từng ngày và Target Date cho từng Issue chưa được chốt. Trước khi cập nhật Project Roadmap, cần xác nhận 22,6 giờ rảnh/người/tuần, chốt phần còn lại của #13, rà PDM (đặc biệt #11/#12), rồi tính CPM/Gantt sau Resource Leveling. Không thể chỉ lấy tổng Capacity để suy ra ngày từng Issue.
+Sau khi nhập thủ công Start/Target date, Milestone due date và label, mở Roadmap ở chế độ hiển thị các trường trên rồi lưu ảnh tại `projects/01-nckh/04-lich-bieu-va-duong-gang/images/roadmap_baseline.png`. Ảnh chưa được tạo vì cần chụp trạng thái thật từ GitHub Project.
