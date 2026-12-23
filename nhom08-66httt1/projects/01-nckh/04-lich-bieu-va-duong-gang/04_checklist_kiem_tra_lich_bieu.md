@@ -1,6 +1,6 @@
 # 04. Checklist kiểm tra lịch biểu TH04
 
-**Trạng thái:** Bản local của nhóm trưởng; chưa commit/push và chưa cập nhật GitHub Projects.
+**Trạng thái:** Bốn file TH04 đã được commit bằng `553061e` và push lên nhánh `nhom08-66httt1` ngày 22/12/2026. GitHub Projects chưa được đồng bộ theo CPM; ảnh Roadmap thật chưa được lưu.
 
 | Mã | Tiêu chí | Kết quả | Minh chứng/vị trí |
 |---|---|---|---|
@@ -18,7 +18,7 @@
 | **S12** | Baseline trong khung học phần và khớp Milestone. | Chưa đạt: draft kết thúc 03/03/2027, sau hạn 02/01/2027 | 03 mục 4 |
 | **S13** | Issues khớp ngày, label và ảnh Roadmap. | Chưa cập nhật Project; ảnh chưa có | 03 mục 5; images/roadmap_baseline.png |
 | **S14** | Mỗi thành viên rà lịch và có commit [task04]. | Chưa xác nhận; từng thành viên cần tự rà/commit | Nhật ký commit còn trống |
-| **S15** | Không sửa main/file gốc, không thêm rác. | Đạt ở local; chưa commit/push | Thư mục TH04; git status |
+| **S15** | Không sửa main/file gốc, không thêm rác. | Đạt; bốn file TH04 đã commit/push. Hai tệp DOCX/PPTX ngoài phạm vi vẫn chưa theo dõi và không được đưa vào commit. | Commit `553061e`; `git status` |
 
 ## Nhật ký đối chiếu
 
@@ -26,6 +26,7 @@
 |---|---|---|
 | 22/12/2026 | Pull nhánh và đối chiếu 26 WBS/PERT. | E theo từng dòng cộng 328,6h, tổng hợp TH03 ghi 328,5h. |
 | 22/12/2026 | Đưa các hỗ trợ được nêu trong TH03 vào capacity của từng WBS. | 100 ngày CPM; hạn 02/01/2027 vẫn không đạt. |
+| 22/12/2026 | Commit và push bốn file TH04 bản nháp lên nhánh nhóm. | Commit `553061e`; chưa phải lịch đã đồng bộ lên GitHub Projects. |
 | Chờ | PM/Tech Lead rà PDM, nguồn lực, tiến độ thực tế và phương án nén. | Cần tính lại CPM/Gantt. |
 | Chờ | Cập nhật Project/Roadmap và thu commit [task04] từng thành viên. | Chưa thực hiện. |
 
@@ -34,7 +35,7 @@
 1. Xác nhận với các R và người hỗ trợ rằng phân công TH03 được áp dụng đúng cho từng Issue; cập nhật RACI/Assignee.
 2. Nhờ Tech Lead rà quan hệ PDM và phần có thể Fast Track.
 3. Chốt lại hạn: CPM draft vẫn vượt 02/01/2027. Nếu phương án hỗ trợ đã duyệt không rút được đủ lịch, đề xuất điều chỉnh mốc qua CR.
-4. Sau khi chốt, cập nhật Project, chụp Roadmap và yêu cầu từng thành viên rà/commit `[task04]`.
+4. Sau khi chốt, cập nhật Project, chụp Roadmap và yêu cầu từng thành viên rà/commit `[task04]`. Commit hiện tại là bản CPM draft của nhóm trưởng; cần thành viên rà nội dung và tạo commit phần việc của mình.
 
 
 ## Kịch bản phục hồi được PM chọn để lập kế hoạch

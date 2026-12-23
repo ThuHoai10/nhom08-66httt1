@@ -12,11 +12,11 @@
 
 | STT | Họ và Tên | Mã Sinh Viên | Lớp Sinh Hoạt | Vai Trò Trong Dự Án | Nhiệm Vụ Phân Công | Tỷ Lệ Đóng Góp (%) | Email |
 | :-: | :--- | :-: | :-: | :--- | :--- | :-: | :--- |
-| 1 | Nguyễn Thị Thu Hoài | 2351170594 | 65KTPM | Nhóm trưởng (PM) |  Task 01: `01_tong_quan_va_muc_tieu.md`<br>Task 03 : `01_co_cau_va_nang_luc_nguon_luc.md` | 100% | hoaiarmy2005@gmail.com |
-| 2 | Nguyễn Hải Nam | 2151170574 | 63KTPM2 | Thành viên (BA) | Task 01: `02_tuyen_bo_pham_vi.md`<br>Task 03 : `02_bang_uoc_luong_pert_wbs.md`  | 100% |nguyenhnam241003@gmail.com  |
-| 3 | Dương Việt Anh | 2451160742 | 66HTTT1 | Thành viên (Tech Lead) | Task 01: `03_wbs_phan_ra_cong_viec.md`<br>Task 03 : `03_danh_gia_va_can_bang_nguon_luc.md` | 100% | anh519624@gmail.com |
-| 4 | Nguyễn Cẩm Vân | 2451160850 | 66HTTT1  | Thành viên (QA/Risk) | Task 01: `04_raci_va_kiem_soat_pham_vi.md`<br>Task 03 : `04_checklist_kiem_tra_uoc_luong.md`  | 100% | nvan61111@gmail.com  |
-| 5 | Nguyễn Lê Anh Vũ | 2451160853 | 66HTTT1  | Thành viên (Dev/Docs) | Task 01:  `05_kiem_soat_thay_doi_pham_vi.md`<br>Task 03 : `05_du_toan_chi_phi_va_ha_tang.md` | 100% |  zenom3224@gmail.com |
+| 1 | Nguyễn Thị Thu Hoài | 2351170594 | 65KTPM | Nhóm trưởng (PM) | Task 01: `01_tong_quan_va_muc_tieu.md`<br>Task 03: `01_co_cau_va_nang_luc_nguon_luc.md`<br>Task 04: Điều phối và nghiệm thu; hoàn thiện `04_checklist_kiem_tra_lich_bieu.md`; đối chiếu trạng thái/ngày/Estimate/Milestone trên Project, cập nhật Roadmap sau khi nhóm chốt lịch và lưu ảnh minh chứng. | 100% | hoaiarmy2005@gmail.com |
+| 2 | Nguyễn Hải Nam | 2151170574 | 63KTPM2 | Thành viên (BA) | Task 01: `02_tuyen_bo_pham_vi.md`<br>Task 03: `02_bang_uoc_luong_pert_wbs.md`<br>Task 04: Rà PDM và tiền nhiệm WBS `1.1.2–1.3.1` (#2, #6, #9–#13), giải trình quan hệ/trạng thái #11–#12 và xác nhận phần còn lại của #13; cập nhật `01_quan_he_phu_thuoc_va_thoi_luong.md`. | 100% | nguyenhnam241003@gmail.com |
+| 3 | Dương Việt Anh | 2451160742 | 66HTTT1 | Thành viên (Tech Lead) | Task 01: `03_wbs_phan_ra_cong_viec.md`<br>Task 03: `03_danh_gia_va_can_bang_nguon_luc.md`<br>Task 04: Rà PDM kỹ thuật WBS `1.3.2–1.4.7` (#14–#23), kiểm tra khả thi và phép tính ES/EF/LS/LF/TF/FF, đường găng, `D_CP`, `σ_CP`, Z; cập nhật `02_mang_cong_viec_va_duong_gang_cpm.md`. | 100% | anh519624@gmail.com |
+| 4 | Nguyễn Cẩm Vân | 2451160850 | 66HTTT1 | Thành viên (QA/Risk) | Task 01: `04_raci_va_kiem_soat_pham_vi.md`<br>Task 03: `04_checklist_kiem_tra_uoc_luong.md`<br>Task 04: Rà chuỗi kiểm thử `1.5.1–1.5.4` (#24, #26–#28), phân tích trễ 7 ngày và lượng hóa Fast Tracking/Crashing, ngày rút ngắn, tải, rủi ro rework và đường găng mới; cập nhật mục 2–3 của `03_bieu_do_gantt_va_toi_uu_tien_do.md`. | 100% | nvan61111@gmail.com |
+| 5 | Nguyễn Lê Anh Vũ | 2451160853 | 66HTTT1 | Thành viên (Dev/Docs) | Task 01: `05_kiem_soat_thay_doi_pham_vi.md`<br>Task 03: `05_du_toan_chi_phi_va_ha_tang.md`<br>Task 04: Rà Gantt và Schedule Baseline, đối chiếu ngày/duration/tiền nhiệm cho WBS `1.3.2–1.5.4` (#14, #17–#23, #28); cập nhật mục 1 và 4 của `03_bieu_do_gantt_va_toi_uu_tien_do.md`. | 100% | zenom3224@gmail.com |
 
 ---
 
