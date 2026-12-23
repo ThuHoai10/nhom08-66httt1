@@ -22,7 +22,7 @@ Theo tuyên bố phạm vi (`02_tuyen_bo_pham_vi.md`, Mục 6), dự án tuân t
 
 ## 2. Dự toán nguồn lực nhân sự (Effort & Chi phí quy đổi)
 
-Tổng effort PERT của 26 gói WBS là **328,5 giờ công** (`person-hours`); một số dòng vẫn cần R rà soát. Với khung 6 tuần và 5 thành viên, nhu cầu bình quân theo phép chia đều là khoảng **11,0 giờ công/người/tuần**. Capacity hiệu dụng toàn kỳ đã xác nhận là **135,0 giờ** (bình quân 4,5 giờ/người/tuần sau Focus Factor 0,75), thấp hơn tổng Demand 193,5 giờ. Riêng phần việc còn lại cần mức kế hoạch khoảng **26–30 giờ/người/tuần trước Focus Factor** theo phân tích trong tệp `03`; đây là nhu cầu nhóm trong chặng cuối, không phải cam kết capacity cá nhân.
+Tổng effort PERT của 26 gói WBS là **328,5 giờ công** (`person-hours`); một số dòng vẫn cần R rà soát. Với khung **khoảng 3 tháng (12 tuần)**, nhu cầu bình quân theo phép chia đều là khoảng **5,5 giờ công/người/tuần**. Capacity kế hoạch là **423,63 giờ** toàn nhóm, dựa trên giờ rảnh/tuần Hoài 8h, Nam 10h, Việt Anh 9,73h, Vân 8h và Anh Vũ 11,34h; Focus Factor 0,75. Capacity này cao hơn Demand 95,13 giờ. Không thành viên nào quá tải theo Capacity từng người.
 
 | STT | Thành viên | Vai trò | Số gói WBS (R) | Tổng giờ PERT $E$ (giờ) | Tỷ trọng (%) | Chi phí tiền mặt (VNĐ) | Chi phí cơ hội tham chiếu* (VNĐ) |
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: |
@@ -33,7 +33,7 @@ Tổng effort PERT của 26 gói WBS là **328,5 giờ công** (`person-hours`);
 | 5 | Nguyễn Lê Anh Vũ | Dev / Docs | 7 | 102,0 | 31,1% | 0 | 5.100.000 |
 | **Tổng** | **5 thành viên** | | **26** | **328,5** | **100%** | **0** | **16.425.000** |
 
-*Ghi chú:* Mức đơn giá giả định `50.000 VNĐ/giờ` chỉ dùng để lượng hóa quy mô công sức, **không phải khoản chi thực tế**. Effort trung bình là **65,7 giờ/người**; Dev/Docs (`102,0 giờ`) và Tech Lead (`87,5 giờ`) cao hơn mức trung bình. Đây là phân bổ theo người R, chưa phải kết quả leveling; nhóm cần theo dõi lại sau khi thống nhất hỗ trợ và lịch thực hiện.
+*Ghi chú:* Mức đơn giá giả định `50.000 VNĐ/giờ` chỉ dùng để lượng hóa quy mô công sức, **không phải khoản chi thực tế**. Capacity theo người là Hoài 72h, Nam 90h, Việt Anh 87,57h, Vân 72h và Anh Vũ 102,06h cho khoảng 3 tháng (12 tuần); Demand theo người R vẫn là 328,5 giờ toàn nhóm. Đây là phân bổ theo người R, chưa phải kết quả leveling; nhóm cần theo dõi lại sau khi từng thành viên xác nhận lịch thực hiện.
 
 ---
 

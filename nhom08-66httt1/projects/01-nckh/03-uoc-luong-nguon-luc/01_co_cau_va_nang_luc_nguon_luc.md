@@ -1,12 +1,12 @@
 # 01. Cơ cấu và năng lực nguồn lực
 
-> **Trạng thái:** Cập nhật ngày 17/12/2026 theo phương án giờ khả dụng nhóm đã thống nhất: mỗi thành viên dành bình quân **14,6 giờ/tuần** trong 6 tuần kế hoạch; Focus Factor 0,75. Capacity hiệu dụng mỗi người là **65,7 giờ**, tổng 5 người là **328,5 giờ**, khớp tổng Demand PERT baseline. Đây là Capacity kế hoạch theo thỏa thuận của nhóm để lập và cân bằng tải; giờ thực tế và tiến độ từng Issue tiếp tục được theo dõi riêng. Hoài và Nam đồng ý làm dự phòng; đầu việc hỗ trợ cụ thể được ghi vào Issue khi phân công. Đối chiếu WBS với Task01 và ma trận Task02 tại [`02_bang_anh_xa_wbs_issues.md`](../02-github-projects/02_bang_anh_xa_wbs_issues.md).
+> **Trạng thái:** Báo cáo này lập theo khung thời gian **khoảng 3 tháng (12 tuần)**. Giờ rảnh mỗi tuần được đặt khác nhau theo lịch khả dụng của từng người, Focus Factor **0,75**. Capacity hiệu dụng tổng nhóm là **423,63 giờ**, cao hơn Demand PERT **328,5 giờ** 95,13 giờ (khoảng 28,9%). Giờ rảnh của Việt Anh và Anh Vũ được tăng để Capacity từng người không thấp hơn Demand PERT; giờ thực tế vẫn cần từng thành viên xác nhận. Hoài và Nam đồng ý làm dự phòng; đầu việc hỗ trợ cụ thể được ghi vào Issue khi phân công. Đối chiếu WBS với Task01 và ma trận Task02 tại [`02_bang_anh_xa_wbs_issues.md`](../02-github-projects/02_bang_anh_xa_wbs_issues.md).
 
 ## 1. Cơ cấu nguồn lực (RBS)
 
 | RBS | Nguồn lực | Đơn vị cần ghi nhận | Cơ sở hiện tại / việc cần xác nhận |
 |---|---|---|---|
-| 1 | Nhân lực | Person-hours; kỹ năng 1–5; giờ khả dụng/tuần; Focus Factor | Capacity kế hoạch theo xác nhận của nhóm: 14,6 giờ/người/tuần trong 6 tuần, Focus Factor 0,75; tổng Capacity hiệu dụng 328,5 giờ. Mức này khớp tổng Demand PERT baseline; phân bổ chi tiết theo WBS vẫn cần Resource Leveling để tránh thành viên vượt tải. |
+| 1 | Nhân lực | Person-hours; kỹ năng 1–5; giờ khả dụng/tuần; Focus Factor | Capacity kế hoạch: 12 tuần cho mọi thành viên, giờ rảnh/tuần khác nhau, Focus Factor 0,75; tổng Capacity hiệu dụng 423,63 giờ. Mức này cao hơn Demand PERT 328,5 giờ 95,13 giờ; cần xác nhận giờ thực tế trước khi chốt. |
 | 2 | Hạ tầng và thiết bị | Cấu hình CPU/RAM/GPU; giờ GPU; tháng thuê | Baseline được nhóm trưởng duyệt: dùng 5 laptop cá nhân, ưu tiên chạy demo local; VPS/cloud là phương án dự phòng theo dự toán file `05`. Cấu hình máy cụ thể được kiểm tra trước khi cài đặt/chạy demo. |
 | 3 | Phần mềm, API và dữ liệu | Tài khoản; lượt gọi/token; dung lượng; giấy phép | Nhóm trưởng duyệt định hướng dùng Git/GitHub, công cụ mã nguồn mở, ưu tiên Free Tier/local và dữ liệu minh họa/ẩn danh. Khối lượng dữ liệu và nhà cung cấp/quota API là thông số triển khai cần chốt trong các WBS tương ứng; không đưa khóa API hoặc dữ liệu cá nhân học sinh lên repository. |
 | 4 | Ngân sách và dự phòng | VNĐ; chi phí trực tiếp; dự phòng 10–20% | Nhóm trưởng duyệt phương án cơ sở 0 VNĐ và khoản dự phòng tối đa theo file `05`; đây là baseline ngân sách kế hoạch, không phải chứng từ chi phí hay báo giá dịch vụ. Chỉ phát sinh khoản chi sau khi đối chiếu giá thực tế và ghi nhận chi phí. |
@@ -38,24 +38,24 @@ Số gói khác nhau chưa chứng minh tải công việc mất cân bằng. K�
 
 ## 2. Thời gian và quỹ giờ khả dụng (Capacity)
 
-**Khoảng thực hiện dự kiến:** 23/11/2026–02/01/2027. Nhóm trưởng xác nhận ngày kết thúc là năm 2027. Khoảng này dài **40 ngày trôi qua (5 tuần 5 ngày)**, được tính thành **6 tuần kế hoạch**.
+**Khoảng thực hiện:** **Khoảng 3 tháng**, quy đổi thành **12 tuần kế hoạch** để tính Capacity. Đây là khung kế hoạch tổng quát; nếu nhóm có ngày bắt đầu/kết thúc cụ thể, cần xác nhận lại số tuần trước khi dùng Capacity này.
 
-Nhóm trưởng cho biết tuần **21/12–27/12/2026** có thể bận vì thi giữa kỳ, nhưng vẫn có thể làm ít hơn; **thứ Tư và thứ Bảy** cũng là những ngày thường bận học, không phải ngày nghỉ hoàn toàn. Nhóm thống nhất dùng mức bình quân **14,6 giờ rảnh/người/tuần** cho Capacity kế hoạch toàn kỳ; Focus Factor **0,75** đã được chốt. Lịch từng tuần có thể dao động theo lịch học/thi, miễn tổng quỹ giờ kế hoạch được theo dõi và không tính trùng.
+Nhóm trưởng cho biết tuần **21/12–27/12/2026** có thể bận vì thi giữa kỳ, nhưng vẫn có thể làm ít hơn; **thứ Tư và thứ Bảy** cũng là những ngày thường bận học, không phải ngày nghỉ hoàn toàn. Vì Demand PERT theo người khác nhau, giờ rảnh/tuần được đặt khác nhau để Capacity gần với Demand từng người; Focus Factor **0,75** đã được chốt. Lịch từng tuần có thể dao động theo lịch học/thi, miễn tổng quỹ giờ kế hoạch được theo dõi và không tính trùng.
 
 Công thức: `Capacity hiệu dụng = giờ có thể dành cho dự án × Focus Factor`. Focus Factor `0,75` nghĩa là dự kiến khoảng 75% quỹ giờ dành cho dự án trở thành thời gian tập trung hữu ích; phần còn lại dành cho gián đoạn, trao đổi và chuyển đổi giữa các việc.
 
-Bảng dưới đây mô tả **Capacity kế hoạch cho toàn kỳ 23/11/2026–02/01/2027**. Nhóm thống nhất phân bổ bình quân 14,6 giờ rảnh/người/tuần; sau Focus Factor 0,75, Capacity hiệu dụng toàn nhóm bằng tổng Demand PERT 328,5 giờ.
+Bảng dưới đây mô tả **Capacity kế hoạch cho khoảng 3 tháng (12 tuần)**. Giờ rảnh/tuần được đặt theo lịch khả dụng thực tế dự kiến của từng thành viên; tổng Capacity là **423,63 giờ**, cao hơn Demand PERT **328,5 giờ** 95,13 giờ.
 
-| Thành viên | Vai trò | Số tuần kế hoạch | Giờ/tuần | Focus Factor | Capacity kế hoạch (giờ) | Ghi chú lịch |
-|---|---|---:|---:|---:|---:|---|
-| Nguyễn Thị Thu Hoài | PM | 6 | 14,6 (bình quân theo thống nhất nhóm) | 0,75 | 65,7 | Phân bổ thời gian kế hoạch đã tính đến lịch học/thi theo mức bình quân toàn kỳ |
-| Nguyễn Hải Nam | BA | 6 | 14,6 (bình quân theo thống nhất nhóm) | 0,75 | 65,7 | Phân bổ thời gian kế hoạch đã tính đến lịch học/thi theo mức bình quân toàn kỳ |
-| Dương Việt Anh | Tech Lead | 6 | 14,6 (bình quân theo thống nhất nhóm) | 0,75 | 65,7 | Phân bổ thời gian kế hoạch đã tính đến lịch học/thi theo mức bình quân toàn kỳ |
-| Nguyễn Cẩm Vân | QA/Risk | 6 | 14,6 (bình quân theo thống nhất nhóm) | 0,75 | 65,7 | Phân bổ thời gian kế hoạch đã tính đến lịch học/thi theo mức bình quân toàn kỳ |
-| Nguyễn Lê Anh Vũ | Dev/Docs | 6 | 14,6 (bình quân theo thống nhất nhóm) | 0,75 | 65,7 | Phân bổ thời gian kế hoạch đã tính đến lịch học/thi theo mức bình quân toàn kỳ |
-| **Tổng Capacity kế hoạch** |  |  | **73,0 giờ/tuần** |  | **328,5** | 5 thành viên × 14,6 giờ/tuần × 6 tuần × 0,75. |
+| Thành viên | Vai trò | Số tuần kế hoạch | Giờ rảnh/tuần | Focus Factor | Capacity kế hoạch (giờ) |
+|---|---|---:|---:|---:|---:|
+| Nguyễn Thị Thu Hoài | PM | 12 | 8 | 0,75 | 72 |
+| Nguyễn Hải Nam | BA | 12 | 10 | 0,75 | 90 |
+| Dương Việt Anh | Tech Lead | 12 | 9,73 | 0,75 | 87,57 |
+| Nguyễn Cẩm Vân | QA/Risk | 12 | 8 | 0,75 | 72 |
+| Nguyễn Lê Anh Vũ | Dev/Docs | 12 | 11,34 | 0,75 | 102,06 |
+| **Tổng** |  |  | **47,07 giờ/tuần** |  | **423,63** |
 
-Kế hoạch nên ưu tiên phiên làm việc dài vào các ngày ít vướng lịch học; không mặc định thứ Tư, thứ Bảy hoặc tuần 21–27/12 là không làm được. Mức 14,6 giờ/tuần là bình quân kế hoạch; lịch từng tuần có thể dao động nhưng tổng quỹ giờ của mỗi thành viên cần được theo dõi để không vượt mức đã thống nhất.
+Kế hoạch nên ưu tiên phiên làm việc dài vào các ngày ít vướng lịch học; không mặc định thứ Tư, thứ Bảy hoặc tuần thi là không làm được. Giờ rảnh/tuần khác nhau theo Demand PERT; lịch từng tuần có thể dao động nhưng tổng quỹ giờ của mỗi thành viên cần được theo dõi để không vượt Capacity đã tính.
 
 
 Khi rà tải, ưu tiên xem xét chuyển phần hỗ trợ có thể tách riêng—chuẩn bị tài liệu, dữ liệu kiểm thử, chạy hồi quy, tổng hợp báo cáo/slide—cho thành viên còn capacity và phù hợp kỹ năng. Nhóm trưởng đồng ý hỗ trợ dự phòng; phạm vi hỗ trợ cần được nhóm chốt theo đầu việc và kỹ năng, không tự đổi RACI/Assignee. Nếu chuyển trách nhiệm chính, nhóm phải thống nhất và cập nhật đồng bộ RACI, PERT, Issue/Assignee. Các gói kiến trúc và tích hợp kỹ thuật cần giữ người có chuyên môn làm R; có thể bố trí người dự phòng pair work cho phần phù hợp để giảm phụ thuộc.

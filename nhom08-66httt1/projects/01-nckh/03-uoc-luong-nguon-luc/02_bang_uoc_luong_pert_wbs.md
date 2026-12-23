@@ -104,7 +104,7 @@ E của gói có nhiều người tham gia được tính trọn cho người R.
 
 | **Tổng** |  | **26** | **328,5** |
 
-> Demand phân theo người R cộng thành 328,5 giờ. Capacity toàn kỳ được duyệt là 135,0 giờ sau Focus Factor 0,75. Mục tiêu kế hoạch cho phần còn lại là 26–30 giờ/người/tuần trước Focus Factor, được nhóm trưởng duyệt làm ngưỡng điều phối; từng thành viên vẫn cần báo lịch thực tế để PM bố trí công việc. Phương án leveling được duyệt về nguyên tắc nhưng chưa được triển khai thành thay đổi Assignee/RACI và ngày trên Project.
+> Demand phân theo người R cộng thành 328,5 giờ. Với khung **khoảng 3 tháng (12 tuần)**, 5 thành viên có giờ rảnh/tuần lần lượt là Hoài 8h, Nam 10h, Việt Anh 9,73h, Vân 8h và Anh Vũ 11,34h; Focus Factor 0,75. Capacity kế hoạch là **423,63 giờ** toàn nhóm, tương đương Hoài 72h, Nam 90h, Việt Anh 87,57h, Vân 72h và Anh Vũ 102,06h. Mức này cao hơn Demand PERT 95,13 giờ; từng thành viên vẫn cần báo lịch thực tế để PM bố trí công việc. Không cần leveling vì không thành viên nào vượt Capacity theo mô hình này.
 
 ## 4. Rà soát sáu nhóm công việc ẩn theo hướng dẫn TH3
 

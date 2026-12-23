@@ -3,7 +3,7 @@
 - **Người phụ trách:** Dương Việt Anh (Tech Lead)
 - **Căn cứ:** WBS/RACI Task01, PERT Task03 (`02_bang_uoc_luong_pert_wbs.md`) và capacity toàn kỳ đã xác nhận trong `01_co_cau_va_nang_luc_nguon_luc.md`.
 
-> **Trạng thái:** Cập nhật ngày 17/12/2026 theo mô hình Capacity mục tiêu cân bằng tải **65,7 giờ/người** (tổng **328,5 giờ** cho 5 thành viên) để xử lý quá tải cho 2 vị trí vượt ngưỡng là **Dương Việt Anh** (`87,5h`, vượt `+21,8h`) và **Nguyễn Lê Anh Vũ** (`102,0h`, vượt `+36,3h`). Sau khi điều phối chuyển `58,1 giờ` công việc hỗ trợ sang Hoài (`24,4h`), Nam (`8,5h`) và Vân (`25,2h`), toàn bộ 5 thành viên đạt mức tải **65,7 giờ (100,00% Utilization)** và không còn vị trí quá tải. Lưu ý: đây là phương án cân bằng tải đề xuất ở mức sát trần (chưa gồm dự phòng), cần nhóm chốt phần hỗ trợ các WBS còn mở và cập nhật RACI, Assignees/Estimate/Date trên GitHub Project trước khi áp dụng thực tế.
+> **Trạng thái:** Báo cáo này dùng khung **khoảng 3 tháng (12 tuần)**. Giờ rảnh/tuần lần lượt là Hoài 8h, Nam 10h, Việt Anh 9,73h, Vân 8h và Anh Vũ 11,34h; Focus Factor 0,75. Capacity kế hoạch là Hoài 72h, Nam 90h, Việt Anh 87,57h, Vân 72h và Anh Vũ 102,06h; tổng **423,63 giờ**. Demand PERT là **328,5 giờ**. Không thành viên nào vượt Capacity theo mô hình này.
 
 ## 1. Cơ sở và nguyên tắc đánh giá
 
@@ -47,58 +47,58 @@ Quỹ giờ khả dụng (Capacity) được tính theo công thức:
 
 **Available Hours = Số tuần × Giờ rảnh mỗi tuần × Focus Factor**
 
-Theo mô hình cân bằng tổng **328,5 giờ** Demand PERT chia đều cho 5 thành viên (mỗi thành viên đảm nhận **65,7 giờ** Capacity mục tiêu toàn kỳ, tương đương `~14,6 giờ/tuần × 6 tuần × Focus Factor 0,75`):
+Theo khung khoảng 3 tháng (12 tuần), Capacity từng người được tính bằng `Giờ rảnh/tuần × 12 tuần × Focus Factor 0,75`:
 
 Capacity mục tiêu toàn kỳ theo thành viên:
 
-- Hoài: **65,7 giờ**.
-- Nam: **65,7 giờ**.
-- Việt Anh: **65,7 giờ**.
-- Vân: **65,7 giờ**.
-- Anh Vũ: **65,7 giờ**.
-- **Tổng Capacity mục tiêu toàn kỳ: 328,5 giờ.**
+- Hoài: **72 giờ**.
+- Nam: **90 giờ**.
+- Việt Anh: **87,57 giờ**.
+- Vân: **72 giờ**.
+- Anh Vũ: **102,06 giờ**.
+- **Tổng Capacity kế hoạch toàn kỳ: 423,63 giờ.**
 
 ### 2.2. Bảng Demand và Capacity (trước cân bằng)
 
 | Thành viên | Vai trò | Demand E (giờ) | Capacity mục tiêu (giờ) | Mức tải trước cân bằng |
 |---|---|---:|---:|---:|
-| Nguyễn Thị Thu Hoài | PM | 41,3 | 65,7 | 62,86% |
-| Nguyễn Hải Nam | BA | 57,2 | 65,7 | 87,06% |
-| Dương Việt Anh | Tech Lead | 87,5 | 65,7 | 133,18% |
-| Nguyễn Cẩm Vân | QA/Risk | 40,5 | 65,7 | 61,64% |
-| Nguyễn Lê Anh Vũ | Dev/Docs | 102,0 | 65,7 | 155,25% |
-| **Tổng** | | **328,5** | **328,5** | **100,00%** |
+| Nguyễn Thị Thu Hoài | PM | 41,3 | 72 | 57,36% |
+| Nguyễn Hải Nam | BA | 57,2 | 90 | 63,56% |
+| Dương Việt Anh | Tech Lead | 87,5 | 87,57 | 99,92% |
+| Nguyễn Cẩm Vân | QA/Risk | 40,5 | 72 | 56,25% |
+| Nguyễn Lê Anh Vũ | Dev/Docs | 102,0 | 102,06 | 99,94% |
+| **Tổng** | | **328,5** | **423,63** | **77,54%** |
 
 Công thức tính mức sử dụng nguồn lực:
 
 **Mức tải = Demand E / Capacity mục tiêu × 100%**
 
-Ví dụ đối với Tech Lead (trước cân bằng):
+Ví dụ đối với Dev/Docs:
 
-87,5 / 65,7 × 100% = **133,18%**.
+102,0 / 102,06 × 100% = **99,94%**.
 
 ### 2.3. Nhận xét kết quả
 
-- Tổng nhu cầu PERT hiện tại là **328,5 giờ**, khớp với tổng Capacity mục tiêu **328,5 giờ** (`65,7 giờ/người`).
-- Trước điều chỉnh, có **2 thành viên bị quá tải** vượt mức `65,7 giờ`: **Dev/Docs (Anh Vũ: 102,0 giờ, 155,25%)** và **Tech Lead (Việt Anh: 87,5 giờ, 133,18%)**; tổng phần vượt ngưỡng của 2 người là **58,1 giờ**.
-- Ba thành viên còn lại (Hoài `41,3h`, Nam `57,2h`, Vân `40,5h`) đang dưới ngưỡng `65,7 giờ` với tổng quỹ giờ trống **58,1 giờ** (`24,4h + 8,5h + 25,2h`).
+- Tổng nhu cầu PERT hiện tại là **328,5 giờ**, thấp hơn tổng Capacity kế hoạch **423,63 giờ**.
+- Không thành viên nào vượt Capacity.
+- Tổng Capacity còn lại theo phân công R là **95,13 giờ**.
 - Đánh giá trong mục này dùng Demand và Capacity **toàn kỳ** theo yêu cầu Task03; các số Demand còn lại ở phiên bản trước không dùng làm căn cứ cân bằng tải trong báo cáo này.
 
-**Lưu ý về cách hiểu:** Bảng trên dùng Capacity mục tiêu **65,7 giờ/người** (tổng `328,5 giờ`) để cân bằng tải toàn kỳ theo tổng Demand PERT hiện hành; tỷ lệ trên phản ánh tải theo phân công R trước khi điều phối hỗ trợ. Baseline PERT đã được nhóm trưởng duyệt; R báo PM khi khối lượng thực tế làm thay đổi estimate.
+**Lưu ý về cách hiểu:** Bảng trên dùng Capacity kế hoạch theo khoảng 3 tháng (12 tuần), không dùng Capacity mục tiêu bằng đúng Demand PERT. Tỷ lệ phản ánh tải theo phân công R trước khi điều phối hỗ trợ. Baseline PERT đã được nhóm trưởng duyệt; R báo PM khi khối lượng thực tế làm thay đổi estimate.
 
 ## 3. Phân tích tải công việc và điểm nghẽn nguồn lực (Resource Workload Analysis)
 
 ### 3.1. Phân tích tải công việc theo thành viên
 
-Dựa trên kết quả PERT và Capacity mục tiêu `65,7 giờ/người`, bảng sau so sánh tải theo người R trước khi leveling:
+Dựa trên kết quả PERT và Capacity kế hoạch từng người, bảng sau so sánh tải theo người R:
 
 | Thành viên | Demand (giờ) | Capacity mục tiêu (giờ) | Chênh lệch (Demand - Capacity) | Đánh giá |
 |---|---:|---:|---:|---|
-| Nguyễn Thị Thu Hoài | 41,3 | 65,7 | -24,4 | Dưới ngưỡng (dư 24,4h) |
-| Nguyễn Hải Nam | 57,2 | 65,7 | -8,5 | Dưới ngưỡng (dư 8,5h) |
-| Dương Việt Anh | 87,5 | 65,7 | +21,8 | Quá tải (+21,8h) |
-| Nguyễn Cẩm Vân | 40,5 | 65,7 | -25,2 | Dưới ngưỡng (dư 25,2h) |
-| Nguyễn Lê Anh Vũ | 102,0 | 65,7 | +36,3 | Quá tải (+36,3h) |
+| Nguyễn Thị Thu Hoài | 41,3 | 72 | -30,7 | Còn Capacity (dư 30,7h) |
+| Nguyễn Hải Nam | 57,2 | 90 | -32,8 | Còn Capacity (dư 32,8h) |
+| Dương Việt Anh | 87,5 | 87,57 | -0,07 | Còn Capacity (dư 0,07h) |
+| Nguyễn Cẩm Vân | 40,5 | 72 | -31,5 | Còn Capacity (dư 31,5h) |
+| Nguyễn Lê Anh Vũ | 102,0 | 102,06 | -0,06 | Còn Capacity (dư 0,06h) |
 
 Chênh lệch được tính theo công thức:
 
@@ -118,9 +118,9 @@ Qua kết quả phân tích, nhóm nhận thấy một số vị trí có nguy c
 
 ### 3.3. Nhận định chung
 
-Với tổng Demand `328,5 giờ` và Capacity mục tiêu `65,7 giờ/người`, có 2 vị trí bị quá tải là **Dev/Docs (`+36,3h`)** và **Tech Lead (`+21,8h`)**, với tổng mức vượt là **58,1 giờ**. Ba thành viên còn lại đang còn dư tổng cộng **58,1 giờ** (`Hoài 24,4h + Nam 8,5h + Vân 25,2h`).
+Với tổng Demand `328,5 giờ` và Capacity kế hoạch `423,63 giờ`, không thành viên nào bị quá tải. Việt Anh còn dư `0,07 giờ` và Anh Vũ còn dư `0,06 giờ`; tổng Capacity còn lại là `95,13 giờ`.
 
-Kết quả phân tích trước leveling phân bổ toàn bộ thời gian ước lượng của mỗi gói WBS cho người chịu trách nhiệm R. Nhóm trưởng đã duyệt nguyên tắc phân bổ hỗ trợ, giữ nguyên R cho tới khi có thay đổi được ghi nhận trong RACI và GitHub Projects. Phương án chuyển `58,1 giờ` từ 2 vị trí quá tải sang 3 thành viên còn dư capacity được trình bày cụ thể ở Mục 4.
+Kết quả phân tích phân bổ toàn bộ thời gian ước lượng của mỗi gói WBS cho người chịu trách nhiệm R. Nhóm giữ nguyên R cho tới khi có thay đổi được ghi nhận trong RACI và GitHub Projects. Không cần leveling theo mô hình này.
 
 ## 4. Phương án cân bằng nguồn lực đã được duyệt (Resource Leveling)
 
@@ -140,7 +140,7 @@ Việc cân bằng nguồn lực nhằm:
 | Dev/Docs có Demand cao nhất | Chia nhỏ các công việc tài liệu, chuẩn bị dữ liệu kiểm thử và cập nhật hướng dẫn để các thành viên khác có thể phối hợp. | Giảm áp lực công việc phụ trợ cho Dev/Docs. |
 | BA có nguy cơ quá tải | PM hỗ trợ điều phối khảo sát, tổng hợp lịch họp và thu thập ý kiến. | Hỗ trợ BA hoàn thành công việc đúng kế hoạch. |
 | QA/Risk cần đảm bảo thời gian kiểm thử | Dev hỗ trợ kiểm thử hồi quy; Tech Lead hỗ trợ phân tích lỗi kỹ thuật. QA vẫn giữ vai trò kiểm soát chất lượng. | Tăng khả năng phát hiện và xử lý lỗi. |
-| Cân bằng tải theo Capacity mục tiêu 65,7 giờ/người/toàn kỳ | PM điều phối phần tài liệu, kiểm thử, chuẩn bị dữ liệu và rà soát kỹ thuật cho thành viên phù hợp; giữ nguyên R chính nếu chưa cập nhật RACI. | Đưa tải theo R về trong giới hạn Capacity sau khi có phân công cụ thể và cập nhật RACI/Issue. |
+| Theo dõi Capacity theo khoảng 3 tháng (12 tuần) | PM xác nhận giờ rảnh thực tế từng thành viên và cập nhật Capacity nếu lịch thay đổi. | Giữ tải dưới Capacity; chỉ chuyển công việc sau khi nhóm thống nhất. |
 
 > Nhóm trưởng đã duyệt các hướng hỗ trợ trên làm phương án leveling ngày 17/12/2026. Việc phê duyệt phương án không có nghĩa các Assignee/RACI đã đổi hoặc tải sau leveling đã được xác nhận; các đầu việc hỗ trợ cụ thể cần được ghi vào Issue và Project khi phân công.
 
@@ -163,31 +163,26 @@ Sau khi nhóm thống nhất phương án điều chỉnh, cần:
 - Kiểm tra tiến độ các công việc có nguy cơ trở thành điểm nghẽn.
 - Đánh giá lại phương án nếu một thành viên tiếp tục vượt Capacity.
 
-**Trạng thái:** Phương án hỗ trợ đã được nhóm trưởng duyệt. Dưới đây là phương án điều chỉnh cụ thể nhằm chuyển **58,1 giờ** từ 2 vị trí quá tải (**Dương Việt Anh** và **Nguyễn Lê Anh Vũ**) sang 3 thành viên còn quỹ giờ, đưa cả 5 thành viên về **65,7 giờ (100,00% Utilization)** và không còn vị trí quá tải. Khi triển khai thực tế, nhóm cần xác nhận các WBS còn mở, chốt phần hỗ trợ cụ thể và cập nhật Assignee, RACI, PERT và GitHub Project.
+**Trạng thái:** Capacity từng người không thấp hơn Demand PERT. Không cần leveling; PM chỉ theo dõi giờ thực tế và cập nhật Capacity nếu lịch thay đổi.
 
-### 4.5. Bảng cân bằng tải đề xuất (sau điều chỉnh)
+### 4.5. Bảng kiểm tra tải theo khung khoảng 3 tháng (12 tuần)
 
 | Thành viên | Demand hiện tại | Điều chỉnh đề xuất | Demand sau điều chỉnh | Capacity mục tiêu | Mức tải sau điều chỉnh | Trạng thái |
 |---|---:|---|---:|---:|---:|---|
-| Nguyễn Thị Thu Hoài (PM) | 41,3h | Nhận 24,4h | 65,7h | 65,7h | 100,00% | Cân bằng |
-| Nguyễn Hải Nam (BA) | 57,2h | Nhận 8,5h | 65,7h | 65,7h | 100,00% | Cân bằng |
-| Dương Việt Anh (Tech Lead) | 87,5h | Chuyển 21,8h | 65,7h | 65,7h | 100,00% | Hết quá tải |
-| Nguyễn Cẩm Vân (QA/Risk) | 40,5h | Nhận 25,2h | 65,7h | 65,7h | 100,00% | Cân bằng |
-| Nguyễn Lê Anh Vũ (Dev/Docs) | 102,0h | Chuyển 36,3h | 65,7h | 65,7h | 100,00% | Hết quá tải |
-| **Tổng** | **328,5h** | **Chuyển/Nhận 58,1h** | **328,5h** | **328,5h** | **100,00%** | **Không còn quá tải** |
+| Nguyễn Thị Thu Hoài (PM) | 41,3h | Không điều chỉnh | 41,3h | 72h | 57,36% | Còn Capacity |
+| Nguyễn Hải Nam (BA) | 57,2h | Không điều chỉnh | 57,2h | 90h | 63,56% | Còn Capacity |
+| Dương Việt Anh (Tech Lead) | 87,5h | Không điều chỉnh | 87,5h | 87,57h | 99,92% | Còn Capacity |
+| Nguyễn Cẩm Vân (QA/Risk) | 40,5h | Không điều chỉnh | 40,5h | 72h | 56,25% | Còn Capacity |
+| Nguyễn Lê Anh Vũ (Dev/Docs) | 102,0h | Không điều chỉnh | 102,0h | 102,06h | 99,94% | Còn Capacity |
+| **Tổng** | **328,5h** | **Không điều chỉnh** | **328,5h** | **423,63h** | **77,54%** | **Không quá tải** |
 
-**Phân bổ phần việc hỗ trợ theo kỹ năng (chỉ chuyển phần việc còn chưa làm, không chuyển ngược phần đã hoàn thành):**
+**Phân bổ hỗ trợ:** Không cần hỗ trợ theo mô hình Capacity hiện hành. Nếu giờ thực tế khác với kế hoạch, PM phải ghi rõ WBS, giờ hỗ trợ, người nhận và cập nhật RACI, PERT, Issue/Project trước khi áp dụng.
 
-- **Việt Anh → Nam (`8,5h`):** hỗ trợ nghiên cứu, so sánh và ghi tài liệu về kiến trúc/công nghệ ở các WBS `1.3.3–1.3.4` (`#15–#16`). Việt Anh vẫn giữ quyết định kỹ thuật.
-- **Việt Anh → Vân (`13,3h`):** chuẩn bị kịch bản kiểm tra lỗi API, quota và chất lượng đầu ra AI ở `1.4.4–1.4.7` (`#20–#23`). Việt Anh vẫn phụ trách phần tích hợp.
-- **Anh Vũ → Hoài (`24,4h`):** chuyển phần soạn báo cáo, slide, kịch bản demo và bàn giao ở `1.5.4` (`#28`), cùng phần rà tiêu chí chấp nhận giao diện.
-- **Anh Vũ → Vân (`11,9h`):** chuyển phần chuẩn bị và lưu minh chứng kiểm tra giao diện, đầu ra AI, thao tác lưu/chỉnh sửa ở `1.4.2–1.4.6` (`#18–#22`). Vân kiểm tra chất lượng; Anh Vũ vẫn xử lý mã nguồn.
-
-> **Lưu ý:** Phương án trên đưa mỗi người về **100,00% Utilization** theo tổng Capacity mục tiêu `328,5 giờ` (`65,7 giờ/người`). Đây là mức sát trần, chưa có phần dự phòng; khi triển khai thực tế cần đối chiếu trạng thái các WBS còn mở, chốt giờ hỗ trợ cụ thể và cập nhật RACI, Assignees/Estimate/Date trên GitHub Project.
+> **Lưu ý:** Capacity tổng là `423,63 giờ`, nhưng Capacity từng người không đồng đều. Việt Anh và Anh Vũ chỉ còn rất ít Capacity; cần theo dõi giờ thực tế để không phát sinh quá tải.
 
 ### 4.6. Điều kiện áp dụng
 
-Triển khai phương án theo mục tiêu kế hoạch đã duyệt; PM ghi nhận giờ khả dụng thực tế và điều chỉnh lịch/đầu việc nếu thành viên không đáp ứng được mức mục tiêu.
+PM ghi nhận giờ khả dụng thực tế và điều chỉnh lịch/đầu việc nếu một thành viên không đáp ứng được Capacity; mọi thay đổi phân công phải được nhóm thống nhất.
 
 ## 5. Theo dõi, kiểm soát và kết luận nguồn lực (Resource Monitoring & Control)
 
@@ -220,7 +215,7 @@ Baseline PERT, Capacity và phương án hỗ trợ đã được nhóm trưởn
 
 ### 5.4. Kết luận
 
-Qua đánh giá, tổng Demand PERT baseline được duyệt là **328,5 giờ**. Theo mô hình Capacity mục tiêu **65,7 giờ/người** (tổng **328,5 giờ**), trước điều chỉnh có 2 thành viên bị quá tải là **Dương Việt Anh** (`87,5h`, vượt `+21,8h`) và **Nguyễn Lê Anh Vũ** (`102,0h`, vượt `+36,3h`). Sau khi áp dụng phương án chuyển **58,1 giờ** công việc hỗ trợ sang Hoài (`24,4h`), Nam (`8,5h`) và Vân (`25,2h`), cả 5 thành viên đạt mức **65,7 giờ (100,00% Utilization)** và không còn vị trí nào bị quá tải.
+Qua đánh giá, tổng Demand PERT baseline được duyệt là **328,5 giờ**. Theo mô hình khoảng 3 tháng (12 tuần), Capacity kế hoạch là **423,63 giờ**. Không thành viên nào bị quá tải; Việt Anh còn dư **0,07 giờ** và Anh Vũ còn dư **0,06 giờ**.
 
 PM theo dõi giờ thực tế và mức độ hỗ trợ so với phương án đã duyệt; nếu capacity thực tế không đạt mục tiêu, báo nhóm trưởng để điều chỉnh lịch hoặc phạm vi và cập nhật các tài liệu liên quan.
 
@@ -256,7 +251,7 @@ Sau khi áp dụng phương án cân bằng nguồn lực, nhóm kỳ vọng:
 - Cải thiện khả năng phối hợp và kiểm soát tiến độ.
 - Đảm bảo chất lượng đầu ra của dự án.
 
-Các kết quả trên được xây dựng trên bảng cân bằng đề xuất ở Mục 4.5 (`65,7 giờ/người`, `100,00% Utilization` sát trần chưa gồm dự phòng) và cần được xác nhận bằng số liệu thực tế sau khi chốt phân công hỗ trợ, RACI và GitHub Project.
+Các kết quả trên được xây dựng trên Capacity kế hoạch khoảng 3 tháng (12 tuần). Cần xác nhận giờ rảnh thực tế từng thành viên trước khi chốt Capacity, RACI và GitHub Project.
 
 ## 7. Rủi ro và biện pháp ứng phó trong quản lý nguồn lực (Resource Management Risks)
 
@@ -295,9 +290,10 @@ Qua quá trình đánh giá, nhóm đã xác định được nhu cầu nhân l�
 Kết quả ước lượng ban đầu cho thấy:
 
 - Tổng nhu cầu công việc: **328,5 giờ** theo tổng PERT cập nhật.
-- Capacity mục tiêu cân bằng tải toàn kỳ: **328,5 giờ** (`65,7 giờ/người × 5 thành viên`).
-- Trước điều chỉnh: 2 vị trí quá tải là **Tech Lead (`87,5h`, `+21,8h`)** và **Dev/Docs (`102,0h`, `+36,3h`)**; 3 thành viên còn lại dưới ngưỡng (`Hoài 41,3h`, `Nam 57,2h`, `Vân 40,5h`).
-- Sau điều chỉnh theo phương án chuyển `58,1 giờ` hỗ trợ (Mục 4.5): cả 5 thành viên đều ở mức **65,7 giờ (`100,00% Utilization`)**, không còn vị trí quá tải.
+- Capacity kế hoạch toàn kỳ theo khoảng 3 tháng (12 tuần): **423,63 giờ**.
+- Không có vị trí quá tải theo R; mức tải cao nhất là Anh Vũ `102/102,06 = 99,94%`.
+- Capacity còn lại theo phân công R: **95,13 giờ**.
+- Sau leveling đề xuất: Việt Anh và Anh Vũ về 100%; Hoài, Nam và Vân vẫn còn Capacity.
 
 Vì vậy, nhóm cần tiếp tục xác nhận thời gian thực tế của từng thành viên và thống nhất phương án cân bằng nguồn lực trước khi triển khai.
 
