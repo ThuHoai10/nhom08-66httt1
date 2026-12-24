@@ -20,8 +20,17 @@
 
 ## Việc cần chốt trước khi đồng bộ GitHub Project
 
-1. Nhóm xác nhận biện pháp rút tối thiểu 7 ngày từ đường găng mà không giảm PERT E; ghi rõ WBS, người hỗ trợ, phần effort, quan hệ mới và rủi ro.
-2. Tính lại D, ES/EF/LS/LF/float và Mermaid Gantt sau khi chốt biện pháp; bảo đảm forecast kết thúc không muộn hơn 23/03/2027.
-3. Xác nhận Capacity theo lịch từng tuần. Capacity 453,89h hiện là quy đổi từ giả định Task03, không phải cam kết thực tế của từng thành viên.
-4. Khi lịch đạt hạn, nhập Start date/Target date cho 26 Issue, gắn `critical-path` cho đúng các Issue găng, cập nhật due date Milestone và chụp Roadmap thật vào `projects/01-nckh/04-lich-bieu-va-duong-gang/images/roadmap_baseline.png`.
-5. Giữ ngày thực tế của Issue đã Done; không ghi đè bằng ngày forecast.
+1. **Nguyễn Hải Nam:** xác nhận phần còn lại 2h của #13 và lịch có thể dành cho hỗ trợ #15 (6h), #16 (6,6h). Số liệu Task03 ghi 6h rảnh toàn kỳ tại 17/12 đang mâu thuẫn với giả định 10h rảnh/tuần dùng để quy đổi một số Duration.
+2. **Dương Việt Anh:** hoàn tất đối chiếu PDM kỹ thuật #14–#23; kiểm tra phép tính ES/EF/LS/LF/TF/FF, đường găng và phần `D_CP`, `σ_CP`, Z theo phân công. Báo mọi quan hệ hoặc năng lực không khả thi trước khi PM nhận CPM.
+3. **Nguyễn Cẩm Vân:** lượng hóa kịch bản trễ/nén trên chuỗi #24, #26–#28: số ngày Fast Tracking/Crashing thực sự tiết kiệm, tải đồng thời và rủi ro rework. Chỉ đưa phương án vào baseline sau khi đối chiếu với capacity và CPM.
+4. **Nguyễn Lê Anh Vũ:** rà từng ngày bắt đầu/kết thúc và duration trên Gantt cho #14, #17–#23, #28; xác nhận chúng khớp CPM và tiền nhiệm đã được thống nhất.
+5. **Nguyễn Thị Thu Hoài (PM):** sau khi nhận đủ bốn xác nhận trên, chốt phương án lịch; chạy kiểm tra cuối 26 WBS/Issue, Demand–Capacity, critical path và hạn 23/03/2027. Nếu forecast vẫn sau 23/03 thì báo rủi ro và trình phương án; không tự dịch ngày hoặc giảm PERT để làm lịch trông vừa hạn.
+6. **Đồng bộ Roadmap:** chỉ sau khi CPM khả thi và được nhóm chốt, cập nhật Start date/Target date theo lịch cho 26 Issue, gắn `critical-path` cho đúng các Issue găng, cập nhật due date Milestone; giữ ngày thực tế của Issue Done. Chụp Roadmap thật vào `projects/01-nckh/04-lich-bieu-va-duong-gang/images/roadmap_baseline.png`.
+
+## Ghi nhận nghiệm thu của nhóm trưởng — 24/12/2026
+
+- Đã rà phạm vi 26 WBS cấp 3, tách 11 gói đã hoàn tất khỏi 15 gói còn effort, giữ PERT và phần hỗ trợ 42,4h như dữ liệu Task03. Đây là kiểm tra tính đầy đủ của tài liệu local, chưa phải xác nhận giờ làm thực tế.
+- Mốc ba tháng được hiểu là 23/12/2026–23/03/2027. CPM hiện kết thúc 30/03/2027, trễ 7 ngày; vì vậy PM **chưa nghiệm thu lịch này là Schedule Baseline đạt hạn**.
+- Đường găng hiện tại: `#15 → #16 → #17 → #18 → (#20, #21) → #22 → #24 → #26 → #27/#28`. Các quan hệ SS/FF tại #22–#24 và #26–#28 chỉ được chấp nhận nếu thành viên xác nhận đầu ra trung gian và có kế hoạch xử lý rework.
+- Chưa cập nhật ngày/label/milestone trên GitHub Project và chưa tạo ảnh Roadmap, vì phải chốt duration/CPM khả thi trước. Không ghi nhận các thao tác này như đã hoàn thành.
+- Khi đối chiếu, kiểm tra riêng trạng thái công việc và trạng thái Issue: nhóm trưởng xác nhận #11/#12 đã Done trong kế hoạch, trong khi rà soát ngày 24/12 ghi nhận Issue #11 còn mở trên GitHub. Cần sửa trạng thái Issue trên Project/repository cho khớp trước khi chụp bằng chứng; không thay ngày lịch sử bằng forecast.
