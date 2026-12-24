@@ -1,5 +1,7 @@
 # 03. Gantt, nén tiến độ và đồng bộ Roadmap — baseline 09/01/2027
 
+- **Người phụ trách:** Nguyễn Cẩm Vân (QA/Risk)
+
 ## 1. Baseline phục hồi
 
 Baseline recovery bắt đầu **23/12/2026** và kết thúc **09/01/2027**. #11 và #12 đã Done; #13 còn 2h. Demand còn lại **200,3h**. Để lịch khả thi, phương án cần khoảng **26 giờ rảnh/người/tuần**, Focus Factor 0,75. Capacity = **250,7h**, buffer = **50,4h**, utilization = **79,9%**. Đây là giả định lập lịch cần nhóm duy trì; nếu giờ rảnh thấp hơn hoặc không phân công hỗ trợ đúng thì ngày 09/01 không còn được bảo đảm.
@@ -70,6 +72,47 @@ gantt
 
 Tải gộp theo các cửa sổ song song cao nhất là #19–#21: `41,1/3 = 13,7h tập trung/ngày`; capacity nhóm theo giả định 26h rảnh/người/tuần là `26 × 0,75 × 5 / 7 = 13,93h/ngày`. Các cửa sổ khác thấp hơn: #18+#23 = 12,57h/ngày; #26+#28 = 12,10h/ngày. Cách chia nội bộ phải giữ tải từng người trong giới hạn này.
 
+### 2.3 Phân tích kịch bản trễ 7 ngày — chuỗi kiểm thử và bàn giao
+
+Nếu chuỗi #24 → #26 → #27/#28 bị trễ **7 ngày**, ngày kết thúc sẽ dịch từ **09/01/2027** sang **16/01/2027**. Để giữ ngày 09/01, cần rút đúng **7 ngày** bằng Fast Tracking; Crashing có thể hỗ trợ nhưng không đủ nếu dùng riêng.
+
+| Phương án | Cách lượng hóa | Ngày rút ngắn | Kết quả |
+|---|---|---:|---|
+| **Fast Tracking** | #24 bắt đầu cùng #22 theo quan hệ SS+0/FF+0, rút 3 ngày; #28 bắt đầu cùng #26 và kết thúc cùng #27 theo SS+0/FF+0, rút 4 ngày. | **7 ngày** | Đưa kết thúc về **09/01**. |
+| **Crashing minh họa** | Rút #24 từ 3→2 ngày, #26 từ 2→1 ngày, #27 từ 2→1 ngày và #28 từ 4→3 ngày. | **4 ngày** | Chỉ đưa kết thúc về **12/01**; không đủ để bù trễ 7 ngày nếu dùng riêng. |
+
+Crashing ở bảng trên là kịch bản tính toán, không phải mệnh lệnh giảm duration. Nhóm phải xác nhận đầu ra trung gian, năng lực hỗ trợ và risk rework trước khi áp dụng; không giảm PERT Effort.
+
+#### Tải theo chuỗi kiểm thử
+
+| Cửa sổ | Effort/ngày theo baseline | Capacity/ngày | Đánh giá |
+|---|---:|---:|---|
+| #24 + #22 | `9,3/3 + 18,7/3 = 9,33h/ngày` | 13,93h/ngày | Còn 4,60h/ngày; phù hợp. |
+| #26 + #28 | `12,7/2 + 23/4 = 12,10h/ngày` | 13,93h/ngày | Còn 1,83h/ngày; phù hợp nhưng rất sát. |
+| #27 + #28 | `10,3/2 + 23/4 = 10,90h/ngày` | 13,93h/ngày | Còn 3,03h/ngày; phù hợp. |
+
+Nếu crash #26 từ 2→1 ngày và #28 từ 4→3 ngày, tải cùng cửa sổ tăng lên `12,7 + 23/3 = 20,37h/ngày`, vượt Capacity 13,93h/ngày. Tương tự, #27 + #28 sau crash là `10,3 + 23/3 = 17,97h/ngày`, cũng vượt Capacity. Vì vậy không nên crash #26/#27 và #28 đồng thời trong cùng một cửa sổ; cần ưu tiên Fast Tracking hoặc bổ sung người ngoài Capacity đã thống nhất.
+
+#### Rủi ro rework sau nén
+
+- **#24 với #22:** test case có thể phải viết lại nếu contract UI/API của #22 thay đổi. Cần giữ một lượt rà soát test và 1–2 ngày dự phòng để sửa test.
+- **#28 với #26/#27:** tài liệu, hướng dẫn và demo có thể phải cập nhật sau kết quả test. Cần khóa nội dung chính trước, nhưng giữ 1–2 ngày để chỉnh lại minh chứng và kịch bản demo.
+- **Crashing:** tăng người hỗ trợ có thể làm tăng lỗi giao tiếp nếu không có người QA kiểm soát. Vân vẫn giữ vai trò tổng hợp kết quả QA; BA/Dev chỉ hỗ trợ chạy hồi quy theo checklist.
+
+### 2.4 Đường găng mới sau Fast Tracking
+
+Sau khi áp dụng quan hệ SS/FF có điều kiện, đường găng vẫn đi qua các Issue:
+
+`#15 → #16 → #17 → #18 → (#19, #20, #21) → #22 → #24 → #26 → #27/#28`
+
+Các quan hệ mới cần theo dõi là:
+
+- `#22 → #24` theo **SS+0/FF+0**: #24 cùng bắt đầu với #22 và phải kết thúc không muộn hơn #22.
+- `#26 → #28` theo **SS+0**: #28 bắt đầu cùng #26.
+- `#27 → #28` theo **FF+0**: #28 không được bàn giao trước khi #27 kết thúc.
+
+Với cấu trúc này, #27 và #28 kết thúc cùng ngày **09/01/2027**. Nếu quan hệ SS/FF không được đảm bảo, phải chuyển về FS và tính lại CPM; lúc đó ngày 09/01 không còn được bảo đảm.
+
 ## 3. Số liệu nhập vào GitHub Projects Roadmap
 
 Nhập `Start date` và `Target date` theo bảng. Với #11/#12 đã Done, nếu Project đang lưu ngày thực tế khác thì không ghi đè ngày thực tế bằng mốc lịch giả định. Nếu trường ngày đang trống, dùng ngày bảng làm mốc baseline. Tạo label repository `critical-path` một lần rồi gắn cho các Issue có ghi “Gắn”. Estimate vẫn là PERT Effort; không nhập D thay Estimate.
@@ -112,6 +155,17 @@ Nhập `Start date` và `Target date` theo bảng. Với #11/#12 đã Done, nế
 | `1.3 Phân tích thiết kế` | `2026-12-27` |
 | `1.4 Prototype AI` | `2027-01-05` |
 | `1.5 Kiểm thử và bàn giao` | `2027-01-09` |
+
+### 3.2 Điều kiện cập nhật Roadmap khi xảy ra trễ 7 ngày
+
+| Trạng thái | Due date `1.5 Kiểm thử và bàn giao` | Cách xử lý |
+|---|---|---|
+| Baseline hiện hành | **09/01/2027** | Giữ lịch, áp dụng Fast Tracking có điều kiện. |
+| Nếu lịch thật trễ 7 ngày | **16/01/2027** | Cập nhật milestone tạm thời, ghi rõ nguyên nhân và ngày trễ. |
+| Sau Fast Tracking 7 ngày | **09/01/2027** | Giữ target ban đầu; cập nhật quan hệ SS/FF và ghi rework risk. |
+| Nếu chỉ dùng Crashing 4 ngày | **12/01/2027** | Chưa đủ để giữ 09/01; cần thêm Fast Tracking hoặc điều chỉnh phạm vi. |
+
+Khi cập nhật Project, không ghi Duration D vào trường Estimate. Estimate vẫn là PERT Effort; chỉ cập nhật Start date, Target date, trạng thái và quan hệ/rework risk trong ghi chú hoặc Issue.
 
 ## 4. Cách nén tiến độ và điều kiện
 
