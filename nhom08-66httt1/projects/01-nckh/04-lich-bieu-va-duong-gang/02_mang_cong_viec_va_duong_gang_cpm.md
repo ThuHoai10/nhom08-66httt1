@@ -35,6 +35,16 @@ Trong mạng nén: #24 làm test design đồng thời với #22 sau khi #19–#
 
 #28 được khởi động sớm để soạn bản nháp; quan hệ FF đảm bảo không bàn giao trước khi #27 kết thúc. Mạng bao phủ 15 WBS còn Effort; 11 WBS đã Done được ghi trong Gantt lịch sử.
 
+## 2.1. PERT–CPM: độ bất định và xác suất đạt hạn
+
+Phân tích dùng O/M/P và `σ_E=(P−O)/6` theo giờ từ bảng PERT Task03. Vì CPM ở đây dùng Duration theo ngày lịch, quy đổi độ lệch chuẩn của mỗi gói theo cùng tỷ lệ dùng để đổi Effort kỳ vọng sang Duration của gói: `σ_Di = D_i × σ_Ei / E_i`. Đây là xấp xỉ tuyến tính để đưa PERT Effort vào CPM; nó giữ nguyên D đã tính theo capacity, nhưng không mô hình hóa đầy đủ việc nhiều người làm song song hoặc tương quan giữa các rủi ro.
+
+Với nhánh nối tiếp đại diện `#15→#16→#17→#18→#20→#22→#26→#27`, `D_CP=98` ngày lịch. #24 không cộng thêm 11 ngày vì được lập lịch đồng thời với #22; #28 cũng chồng lấn với #26/#27. Quy đổi sigma theo `σ_Di=D_i×σ_Ei/E_i` cho các hoạt động nối tiếp của nhánh trên cho `σ_D,CP≈5,55` ngày. Do đó `Z=(90−98)/5,55≈−1,44`, tương ứng xác suất khoảng **7,5% cho riêng nhánh nối tiếp đại diện** theo xấp xỉ chuẩn.
+
+Con số 7,5% **không phải xác suất toàn dự án**. #20/#21 cùng phải hoàn thành trước #22; #24 có ràng buộc SS/FF với #22; #27/#28 cùng là đầu ra cuối và có ràng buộc SS/FF. Muốn có xác suất toàn mạng cần tính lại theo mạng có các quan hệ chồng lấn và biến động capacity, tốt nhất bằng mô phỏng PERT/Monte Carlo. Ngoài ra, dữ liệu hiện còn lệch: CPM cho #22 ES=57, #24 ES=59 (ngầm SS+2/FF+0), nhưng phần mô tả lại ghi SS+0/FF+0; #26 ES=70, #28 ES=81 (ngầm SS+11/FF+0), trong khi mô tả ghi SS+0/FF+0. Vì vậy Z trên đây là chỉ số minh họa có giả định; cần Việt Anh xác nhận lag và chạy lại trước khi PM coi là kết quả nghiệm thu.
+
+Kết luận PERT–CPM: với forecast hiện tại, đường nối tiếp đại diện đã có Z âm và khả năng đạt 23/03 thấp. TH04 cần phân tích cân bằng tải/Fast Tracking/Crashing và chạy lại D/CPM; không giảm PERT E chỉ để làm Z dương hoặc làm hạn trông đạt.
+
 ## 3. Sơ đồ mạng PDM — phần còn lại
 
 ```mermaid

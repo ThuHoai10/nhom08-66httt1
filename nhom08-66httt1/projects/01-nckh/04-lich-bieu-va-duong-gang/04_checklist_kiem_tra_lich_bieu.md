@@ -10,13 +10,13 @@
 | S02 | Giữ PERT Effort và đổi sang Duration có căn cứ. | Giữ nguyên PERT; D đã quy đổi từ Capacity Task03 và phần hỗ trợ 42,4h. | 01 mục 1–2; 02 mục 1–2 |
 | S03 | Nêu Capacity và giả định nguồn lực. | Đạt theo kế hoạch: 47,07h rảnh/tuần × FF 0,75 × 90/7 = 453,89h; giờ thực tế từng tuần chưa được xác nhận. | 02 mục 1; 03 mục 1 |
 | S04 | PDM có quan hệ, lý do và không có vòng lặp. | Đạt theo mạng hiện tại; #24/#28 có SS/FF cần kiểm soát rework. | 01 mục 2–3; 02 mục 3 |
-| S05 | Tính ES/EF/LS/LF/TF/FF. | Đạt theo forecast kết thúc ngày 30/03. | 02 mục 2 |
+| S05 | Tính ES/EF/LS/LF/TF/FF và phân tích PERT–CPM (`D_CP`, `σ_CP`, Z). | CPM tất định đã có. PERT–CPM xấp xỉ theo từng đường găng đã bổ sung; chưa phải xác suất toàn mạng vì có nhánh hội tụ và rủi ro/capacity tương quan. | 02 mục 2 và 2.1 |
 | S06 | Xác định và đánh dấu đường găng. | Đạt theo CPM hiện tại; các Issue găng được liệt kê ở 02 và 03. | 02 mục 2–3; 03 mục 1 |
 | S07 | Gantt khớp CPM và thời hạn 3 tháng. | Gantt khớp forecast CPM; forecast trễ hạn 3 tháng 7 ngày. Chưa đạt hạn mục tiêu. | 03 mục 1 |
 | S08 | Nêu Fast Tracking/Crashing và rủi ro. | Có Fast Tracking; cần nhóm chốt biện pháp rút ít nhất 7 ngày, không giảm PERT E. | 03 mục 4 |
-| S09 | Chuẩn bị Start/Target date và label cho Issue. | Có bảng forecast local; chưa nhập lên Project vì forecast đang vượt hạn. | 03 mục 3 |
-| S10 | Cập nhật Milestone due date và ảnh Roadmap. | Chưa đồng bộ; cần chốt lịch khả thi rồi cập nhật Project và lưu ảnh `images/roadmap_baseline.png`. | 03 mục 3 và 5 |
-| S11 | Phản ánh đúng trạng thái đã làm. | #11/#12 Done; #13 còn 2h theo thông tin hiện có; Demand còn lại 200,3h. | 01 mục 1; 02 mục 1 |
+| S09 | Chuẩn bị Start/Target date và label cho Issue. | Nhóm trưởng xác nhận Roadmap đã đồng bộ; cần đối chiếu lần cuối bảng ngày/nhãn với trạng thái Project sau khi cập nhật. | 03 mục 3 |
+| S10 | Cập nhật Milestone due date và ảnh Roadmap. | Nhóm trưởng xác nhận Roadmap đã đồng bộ; ảnh `roadmap_baseline.png` chưa được kiểm tra trong repo. | 03 mục 3 và 5 |
+| S11 | Phản ánh đúng trạng thái đã làm. | Theo xác nhận mới nhất của nhóm trưởng, #11/#12 Done; #13 còn 2h; Demand còn lại 200,3h. | 01 mục 1; 02 mục 1 |
 
 ## Việc cần chốt trước khi đồng bộ GitHub Project
 
@@ -32,5 +32,5 @@
 - Đã rà phạm vi 26 WBS cấp 3, tách 11 gói đã hoàn tất khỏi 15 gói còn effort, giữ PERT và phần hỗ trợ 42,4h như dữ liệu Task03. Đây là kiểm tra tính đầy đủ của tài liệu local, chưa phải xác nhận giờ làm thực tế.
 - Mốc ba tháng được hiểu là 23/12/2026–23/03/2027. CPM hiện kết thúc 30/03/2027, trễ 7 ngày; vì vậy PM **chưa nghiệm thu lịch này là Schedule Baseline đạt hạn**.
 - Đường găng hiện tại: `#15 → #16 → #17 → #18 → (#20, #21) → #22 → #24 → #26 → #27/#28`. Các quan hệ SS/FF tại #22–#24 và #26–#28 chỉ được chấp nhận nếu thành viên xác nhận đầu ra trung gian và có kế hoạch xử lý rework.
-- Chưa cập nhật ngày/label/milestone trên GitHub Project và chưa tạo ảnh Roadmap, vì phải chốt duration/CPM khả thi trước. Không ghi nhận các thao tác này như đã hoàn thành.
-- Khi đối chiếu, kiểm tra riêng trạng thái công việc và trạng thái Issue: nhóm trưởng xác nhận #11/#12 đã Done trong kế hoạch, trong khi rà soát ngày 24/12 ghi nhận Issue #11 còn mở trên GitHub. Cần sửa trạng thái Issue trên Project/repository cho khớp trước khi chụp bằng chứng; không thay ngày lịch sử bằng forecast.
+- Nhóm trưởng xác nhận Roadmap đã đồng bộ; cần giữ ảnh Roadmap trong thư mục `images/` làm minh chứng và kiểm tra bảng ngày/label trùng với Project.
+- Trạng thái #11/#12 trong checklist được cập nhật theo xác nhận mới nhất của nhóm trưởng: cả hai Done. Ghi nhận rà soát cũ rằng #11 In Review đã lỗi thời.
