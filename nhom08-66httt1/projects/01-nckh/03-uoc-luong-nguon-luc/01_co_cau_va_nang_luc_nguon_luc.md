@@ -1,6 +1,6 @@
 # 01. Cơ cấu và năng lực nguồn lực
 
-> **Trạng thái:** Báo cáo này lập theo khung thời gian **khoảng 3 tháng (12 tuần)**. Giờ rảnh mỗi tuần được đặt khác nhau theo lịch khả dụng của từng người, Focus Factor **0,75**. Capacity hiệu dụng tổng nhóm là **423,63 giờ**, cao hơn Demand PERT **328,5 giờ** 95,13 giờ (khoảng 28,9%). Giờ rảnh của Việt Anh và Anh Vũ được tăng để Capacity từng người không thấp hơn Demand PERT; giờ thực tế vẫn cần từng thành viên xác nhận. Hoài và Nam đồng ý làm dự phòng; đầu việc hỗ trợ cụ thể được ghi vào Issue khi phân công. Đối chiếu WBS với Task01 và ma trận Task02 tại [`02_bang_anh_xa_wbs_issues.md`](../02-github-projects/02_bang_anh_xa_wbs_issues.md).
+> **Trạng thái:** Báo cáo dùng **12 tuần kế hoạch** làm quy ước xấp xỉ cho yêu cầu hoàn thành trong khoảng 3 tháng; đây chưa phải phép tính theo ngày bắt đầu/kết thúc lịch cụ thể. Với quy ước này, Capacity hiệu dụng kế hoạch của nhóm là **423,63 giờ**, cao hơn Demand PERT **328,5 giờ** 95,13 giờ (khoảng 28,9%). Giờ rảnh/tuần dưới đây là **giả định lập kế hoạch**, chưa phải xác nhận khả dụng thực tế của cả năm thành viên; riêng mức của Việt Anh và Anh Vũ được đặt để Capacity kế hoạch không thấp hơn Demand đang gán. Nhóm đã thống nhất phân công 42,4 giờ hỗ trợ trong 7 WBS; chi tiết ở tệp `03`. Đối chiếu WBS với Task01 và ma trận Task02 tại [`02_bang_anh_xa_wbs_issues.md`](../02-github-projects/02_bang_anh_xa_wbs_issues.md).
 
 ## 1. Cơ cấu nguồn lực (RBS)
 
@@ -38,15 +38,15 @@ Số gói khác nhau chưa chứng minh tải công việc mất cân bằng. K�
 
 ## 2. Thời gian và quỹ giờ khả dụng (Capacity)
 
-**Khoảng thực hiện:** **Khoảng 3 tháng**, quy đổi thành **12 tuần kế hoạch** để tính Capacity. Đây là khung kế hoạch tổng quát; nếu nhóm có ngày bắt đầu/kết thúc cụ thể, cần xác nhận lại số tuần trước khi dùng Capacity này.
+**Khoảng thực hiện:** Task04 đã được điều chỉnh về thời lượng **3 tháng**. Bảng Capacity này dùng quy ước **12 tuần** để tính baseline; khi Task04 chốt ngày bắt đầu/kết thúc cụ thể, PM thay quy ước 12 tuần bằng số ngày/tuần khả dụng thực tế và tính lại Capacity. Không xem 12 tuần là một khoảng ngày lịch cố định nếu ngày đầu/cuối của baseline khác.
 
-Nhóm trưởng cho biết tuần **21/12–27/12/2026** có thể bận vì thi giữa kỳ, nhưng vẫn có thể làm ít hơn; **thứ Tư và thứ Bảy** cũng là những ngày thường bận học, không phải ngày nghỉ hoàn toàn. Vì Demand PERT theo người khác nhau, giờ rảnh/tuần được đặt khác nhau để Capacity gần với Demand từng người; Focus Factor **0,75** đã được chốt. Lịch từng tuần có thể dao động theo lịch học/thi, miễn tổng quỹ giờ kế hoạch được theo dõi và không tính trùng.
+Nhóm trưởng cho biết tuần **21/12–27/12/2026** và các ngày **thứ Tư, thứ Bảy** có thể bận học/thi nhưng không phải ngày nghỉ hoàn toàn. Các mức giờ rảnh trong bảng là **kịch bản kế hoạch theo Demand hiện tại**, không được mô tả là lịch đã được từng thành viên xác nhận. Focus Factor **0,75** là giả định baseline đã được nhóm trưởng duyệt. Trước khi chốt Capacity, mỗi thành viên cần xác nhận khả năng theo từng tuần, đặc biệt tuần thi; PM tổng hợp theo lịch thực tế, không suy từ mức Demand để kết luận người đó rảnh.
 
 Công thức: `Capacity hiệu dụng = giờ có thể dành cho dự án × Focus Factor`. Focus Factor `0,75` nghĩa là dự kiến khoảng 75% quỹ giờ dành cho dự án trở thành thời gian tập trung hữu ích; phần còn lại dành cho gián đoạn, trao đổi và chuyển đổi giữa các việc.
 
-Bảng dưới đây mô tả **Capacity kế hoạch cho khoảng 3 tháng (12 tuần)**. Giờ rảnh/tuần được đặt theo lịch khả dụng thực tế dự kiến của từng thành viên; tổng Capacity là **423,63 giờ**, cao hơn Demand PERT **328,5 giờ** 95,13 giờ.
+Bảng dưới đây mô tả **Capacity kế hoạch cho quy ước 12 tuần**, chưa phải Capacity thực tế đã xác nhận. Tổng Capacity theo giả định là **423,63 giờ**, cao hơn Demand PERT **328,5 giờ** 95,13 giờ; khoảng chênh này không tự chứng minh tải từng người đã cân bằng.
 
-| Thành viên | Vai trò | Số tuần kế hoạch | Giờ rảnh/tuần | Focus Factor | Capacity kế hoạch (giờ) |
+| Thành viên | Vai trò | Số tuần kế hoạch | Giờ rảnh/tuần (giả định kế hoạch) | Focus Factor | Capacity kế hoạch (giờ) |
 |---|---|---:|---:|---:|---:|
 | Nguyễn Thị Thu Hoài | PM | 12 | 8 | 0,75 | 72 |
 | Nguyễn Hải Nam | BA | 12 | 10 | 0,75 | 90 |
@@ -55,14 +55,14 @@ Bảng dưới đây mô tả **Capacity kế hoạch cho khoảng 3 tháng (12 
 | Nguyễn Lê Anh Vũ | Dev/Docs | 12 | 11,34 | 0,75 | 102,06 |
 | **Tổng** |  |  | **47,07 giờ/tuần** |  | **423,63** |
 
-Kế hoạch nên ưu tiên phiên làm việc dài vào các ngày ít vướng lịch học; không mặc định thứ Tư, thứ Bảy hoặc tuần thi là không làm được. Giờ rảnh/tuần khác nhau theo Demand PERT; lịch từng tuần có thể dao động nhưng tổng quỹ giờ của mỗi thành viên cần được theo dõi để không vượt Capacity đã tính.
+Kế hoạch nên ưu tiên phiên làm việc dài vào các ngày ít vướng lịch học; không mặc định thứ Tư, thứ Bảy hoặc tuần thi là không làm được. Lịch từng tuần có thể dao động, nhưng cần được từng thành viên xác nhận trước khi các giá trị trên được gọi là Capacity khả dụng. Các mức hiện tại được đặt khác nhau theo Demand PERT nên phải được xem là giả định cho tới khi có xác nhận cá nhân.
 
 
 Khi rà tải, ưu tiên xem xét chuyển phần hỗ trợ có thể tách riêng—chuẩn bị tài liệu, dữ liệu kiểm thử, chạy hồi quy, tổng hợp báo cáo/slide—cho thành viên còn capacity và phù hợp kỹ năng. Nhóm trưởng đồng ý hỗ trợ dự phòng; phạm vi hỗ trợ cần được nhóm chốt theo đầu việc và kỹ năng, không tự đổi RACI/Assignee. Nếu chuyển trách nhiệm chính, nhóm phải thống nhất và cập nhật đồng bộ RACI, PERT, Issue/Assignee. Các gói kiến trúc và tích hợp kỹ thuật cần giữ người có chuyên môn làm R; có thể bố trí người dự phòng pair work cho phần phù hợp để giảm phụ thuộc.
 
 ## 3. Ma trận kỹ năng (thang 1–5)
 
-Thang tham chiếu: 1 = mới làm quen; 2 = cần hướng dẫn; 3 = làm việc độc lập ở mức cơ bản; 4 = thành thạo; 5 = có thể hướng dẫn người khác. Theo yêu cầu nhóm trưởng, điểm dưới đây là **ước lượng ban đầu theo vai trò được phân công**, không phải kết quả tự đánh giá hoặc minh chứng kinh nghiệm cá nhân. Task03 checklist yêu cầu lập Skill Matrix và nêu Skill Gap/SPOF; không yêu cầu đính kèm bài tập/dự án cá nhân. Nhóm có thể điều chỉnh điểm nếu thành viên thấy mô tả vai trò chưa phản ánh đúng năng lực.
+Thang tham chiếu: 1 = mới làm quen; 2 = cần hướng dẫn; 3 = làm việc độc lập ở mức cơ bản; 4 = thành thạo; 5 = có thể hướng dẫn người khác. Điểm ban đầu được ước lượng theo vai trò, không phải tự đánh giá của cả nhóm. Nguyễn Hải Nam và Nguyễn Lê Anh Vũ đã xác nhận điểm của mình; ba thành viên còn lại cần tự rà và xác nhận hoặc đề nghị chỉnh trước khi Skill Matrix được coi là đã được cả nhóm xác nhận. Không gán minh chứng kinh nghiệm cá nhân chưa được cung cấp.
 
 | Thành viên | PM/điều phối | BA/nghiên cứu | Kiến trúc/backend | Frontend | AI/prompt | QA/rủi ro | Tài liệu/demo |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -72,7 +72,7 @@ Thang tham chiếu: 1 = mới làm quen; 2 = cần hướng dẫn; 3 = làm vi�
 | Nguyễn Cẩm Vân (QA/Risk) | 2 | 2 | 1 | 1 | 2 | 3 | 2 |
 | Nguyễn Lê Anh Vũ (Dev/Docs) ✔ | 2 | 2 | 2 | 3 | 2 | 2 | 3 |
 
-Điểm được suy ra từ vai trò để hoàn thiện bản ước lượng; nhóm không gán hoặc bịa minh chứng bài tập/dự án. Nếu giảng viên yêu cầu self-assessment, từng thành viên cần tự xác nhận điểm của mình trước khi dùng ma trận làm baseline. ✔ = thành viên đã tự xác nhận giữ nguyên điểm (Nguyễn Hải Nam, 15/12/2026; Nguyễn Lê Anh Vũ, 17/12/2026).
+Điểm chưa có dấu ✔ là điểm khởi tạo theo vai trò, cần người đó tự xác nhận. ✔ = thành viên đã tự xác nhận giữ nguyên điểm: Nguyễn Hải Nam (15/12/2026) và Nguyễn Lê Anh Vũ (17/12/2026). Ma trận vì vậy **chưa phải self-assessment đủ 5/5 thành viên**.
 
 ### Khoảng trống kỹ năng và điểm nghẽn cần theo dõi
 
@@ -84,7 +84,7 @@ Thang tham chiếu: 1 = mới làm quen; 2 = cần hướng dẫn; 3 = làm vi�
 | Kiểm thử và đánh giá chất lượng tập trung ở QA/Risk | `1.5.1`–`1.5.3` | Nguyễn Hải Nam (**đã đồng ý**, 15/12/2026) và Nguyễn Lê Anh Vũ (**đã đồng ý**, 17/12/2026) | QA hướng dẫn cách chạy test case; BA/Dev chạy hồi quy theo checklist, Vân giữ quyền tổng hợp và kết luận QA. |
 | Điều phối và quyết định quản lý tập trung ở PM | `1.1.2`, `1.1.7` và các quyết định phạm vi | Nguyễn Hải Nam hỗ trợ ghi biên bản/trạng thái (**đã đồng ý**, 15/12/2026) | Duy trì log quyết định, mốc và người thay thế khi PM bận; vấn đề phạm vi vẫn theo thẩm quyền RACI/Task01. |
 
-Các người dự phòng và hoạt động trên là **đề xuất theo vai trò**, không tự đổi RACI hoặc giao việc chính thức. Nhóm trưởng cần xin ý kiến người liên quan trước khi áp dụng; cập nhật RACI, PERT và Project nếu nhóm thống nhất đổi phân công.
+Các hướng dự phòng trong ma trận kỹ năng vẫn là đề xuất theo vai trò. Riêng phần hỗ trợ 42,4 giờ qua 7 WBS đã được nhóm thống nhất và trình bày tại tệp `03`; R của mỗi WBS vẫn giữ trách nhiệm chính. PM cần đồng bộ người hỗ trợ vào Project và ghi nhận lịch thực hiện.
 
 ## 4. Công việc phối hợp và nguồn lực phi nhân lực
 
@@ -99,9 +99,9 @@ Các việc phối hợp cần được tính vào effort của gói tương ứ
 
 ## 5. Việc cần xác nhận để hoàn thiện baseline
 
-- Từng thành viên xác nhận số giờ rảnh trung bình thực tế mỗi tuần; riêng tuần 21–27/12 và các ngày thứ Tư/thứ Bảy chỉ giảm giờ khả dụng theo lịch cá nhân, không tính bằng 0 mặc định.
+- Từng thành viên xác nhận số giờ có thể dành cho dự án theo từng tuần; nếu dùng đúng ngày lịch của Task04, PM tính lại tổng số tuần/ngày khả dụng thay vì mặc định 12 tuần.
 - Focus Factor `0.75` là giá trị nhóm trưởng đã chọn cho kịch bản; chỉ đổi nếu dữ liệu thực tế của nhóm cho thấy cần điều chỉnh trong khoảng `0.70–0.80`.
-- Ma trận kỹ năng hiện là ước lượng theo vai trò; nếu giảng viên yêu cầu tự đánh giá, từng thành viên xác nhận hoặc đề nghị chỉnh điểm. Nhóm thống nhất các backup đề xuất trước khi dùng làm phân công.
+- Ma trận kỹ năng hiện mới có xác nhận của Nam và Vũ; Hoài, Việt Anh và Vân tự rà điểm, rồi nhóm thống nhất các backup đề xuất trước khi dùng làm phân công.
 - Người có tên ở cột R lập O/M/P và Basis of Estimates cho các WBS được giao trong file PERT; nhóm kiểm tra công việc ẩn và tránh đếm trùng effort.
 - Đối chiếu 26 mã với mục công việc Task02; điền link/ID và assignee thực tế sau khi xác minh Project. Báo cáo Task02 hiện chưa xác nhận những trường này.
 - Sau cân bằng tải, cập nhật E và ngày đã thống nhất lên Project; kiểm tra lại Capacity, Utilization và chênh lệch giữa các thành viên trước khi nộp.

@@ -23,7 +23,7 @@
 
 | WBS | Công việc | R (RACI) | A | O (giờ) | M (giờ) | P (giờ) | E (giờ) | sigma | Basis of Estimates / rủi ro | Người ước lượng | GitHub Issue |
 |---|---|---|---|---:|---:|---:|---:|---:|---|---|---|
-| `1.1.1` | Kiểm tra kho lưu trữ nhóm, danh sách thành viên và quy chuẩn Git | Nguyễn Lê Anh Vũ | Nguyễn Thị Thu Hoài | 2 | 3 | 5 | 3,2 | 0,5 | **Hồi cứu, chưa có time log.** O=2h: kiểm tra fork/nhánh 0,5h + danh sách 5 thành viên 0,5h + quy chuẩn Git 0,5h + ghi kết quả 0,5h. M=3h: thêm 1h đối chiếu quyền truy cập và rà tên/nhánh. P=5h: thêm tối đa 2h nếu phải sửa quyền hoặc quy ước không thống nhất. | Đã Done — phần riêng chị Nguyễn Thị Thu Hoài (8h hồi cứu ở dòng Hoài; chờ PM đồng bộ cột R nếu cần) | [#1](https://github.com/ThuHoai10/nhom08-66httt1/issues/1) |
+| `1.1.1` | Kiểm tra kho lưu trữ nhóm, danh sách thành viên và quy chuẩn Git | Nguyễn Lê Anh Vũ | Nguyễn Thị Thu Hoài | 2 | 3 | 5 | 3,2 | 0,5 | **PERT hồi cứu, chưa có time log chi tiết.** O=2h: kiểm tra fork/nhánh 0,5h + danh sách 5 thành viên 0,5h + quy chuẩn Git 0,5h + ghi kết quả 0,5h. M=3h: thêm 1h đối chiếu quyền truy cập và rà tên/nhánh. P=5h: thêm tối đa 2h nếu phải sửa quyền hoặc quy ước không thống nhất. Hoài báo đã dùng 8h cho phần việc này; số hồi cứu cao hơn E 3,2h là 4,8h, cần giữ như sai lệch thực tế báo cáo chứ không trình bày E là actual. Cột R vẫn là Anh Vũ theo RACI Task01; cần PM đối chiếu người thực hiện/Assignee và không tự đổi R từ số giờ thực tế. | Hoài báo actual hồi cứu 8h; R và PM cần đối chiếu | [#1](https://github.com/ThuHoai10/nhom08-66httt1/issues/1) |
 | `1.1.2` | Chốt bối cảnh, mục tiêu SMART và các bên liên quan | Nguyễn Thị Thu Hoài | Nguyễn Thị Thu Hoài | 6 | 8 | 12 | 8,3 | 1,0 | **PERT hồi cứu, Hoài xác nhận O/M/P ngày 16/12/2026; actual effort 12h, không có time log chi tiết.** O=6h: đọc đề tài/lập dàn ý 1h + viết bối cảnh/vấn đề 2h + lập 3 mục tiêu SMART 1h + xác định 6 stakeholder 1h + ghép/soát tệp 1h. M=8h: O + 2h rà tính nhất quán và hai lượt chỉnh sửa. P=12h: M + tối đa 4h viết lại mục tiêu/đối tượng nếu giả định thay đổi. Đầu ra có 7 mục, 3 mục tiêu SMART, 6 stakeholder và 2 lượt sửa; năng lực nhóm ở mức cơ bản. | Nguyễn Thị Thu Hoài xác nhận O/M/P; actual hồi cứu 12h| [#2](https://github.com/ThuHoai10/nhom08-66httt1/issues/2) |
 | `1.1.3` | Lập tuyên bố phạm vi ba luồng AI và tiêu chí nghiệm thu | Nguyễn Hải Nam | Nguyễn Thị Thu Hoài | 6 | 9 | 13 | 9,2 | 1,2 | Hồi cứu theo đầu ra: O=6h gồm mô tả 3 luồng × 1h (3h), 7 deliverable/tiêu chí (2h), In/Out và giả định/ràng buộc (1h). M=9h cộng 2h rà truy vết và 1h PM review. P=13h cộng 4h sửa nếu tiêu chí hoặc ranh giới luồng không nhất quán. | Nguyễn Hải Nam ước lượng | [#6](https://github.com/ThuHoai10/nhom08-66httt1/issues/6) |
 | `1.1.4` | Phân rã WBS ba cấp và lập từ điển cho 26 gói công việc | Dương Việt Anh | Dương Việt Anh | 8 | 12 | 18 | 12,3 | 1,7 | O=8h tương đương khoảng 18 phút/gói để rà cây WBS và ghi tên/mô tả/đầu ra tối thiểu. M=12h (28 phút/gói) gồm kiểm tra phụ thuộc, ranh giới và từ điển deliverable. P=18h thêm 6h cho một lượt phân rã lại và đồng bộ mã nếu phát hiện trùng/thiếu; căn cứ 26 gói, cần R xác nhận thời gian đơn vị. | PM duyệt baseline ngày 17/12/2026 | [#5](https://github.com/ThuHoai10/nhom08-66httt1/issues/5) |
@@ -104,7 +104,7 @@ E của gói có nhiều người tham gia được tính trọn cho người R.
 
 | **Tổng** |  | **26** | **328,5** |
 
-> Demand phân theo người R cộng thành 328,5 giờ. Với khung **khoảng 3 tháng (12 tuần)**, 5 thành viên có giờ rảnh/tuần lần lượt là Hoài 8h, Nam 10h, Việt Anh 9,73h, Vân 8h và Anh Vũ 11,34h; Focus Factor 0,75. Capacity kế hoạch là **423,63 giờ** toàn nhóm, tương đương Hoài 72h, Nam 90h, Việt Anh 87,57h, Vân 72h và Anh Vũ 102,06h. Mức này cao hơn Demand PERT 95,13 giờ; từng thành viên vẫn cần báo lịch thực tế để PM bố trí công việc. Không cần leveling vì không thành viên nào vượt Capacity theo mô hình này.
+> Demand phân theo người R cộng thành 328,5 giờ. Capacity **423,63 giờ** là kịch bản 12 tuần với Focus Factor 0,75, chưa được cả nhóm xác nhận; mức tải cá nhân không đều như bảng `03`. Không kết luận “không cần leveling” chỉ từ tổng Capacity. Bảng `03` cần được cập nhật sau khi chốt lịch, giờ khả dụng từng người và phần hỗ trợ cụ thể.
 
 ## 4. Rà soát sáu nhóm công việc ẩn theo hướng dẫn TH3
 
@@ -172,6 +172,7 @@ Hai Issue này không được cộng vào effort ở Mục 2–3.
 
 - [x] Nhóm trưởng duyệt baseline PERT 328,5 giờ ngày 17/12/2026. Người R cập nhật PM nếu có căn cứ thực tế làm thay đổi O/M/P; việc PM duyệt baseline không ghi thay thành xác nhận cá nhân của R.
 - [x] Nhóm trưởng duyệt tỷ lệ dự phòng 15% ngày 17/12/2026; tổng dự phòng 49,3 giờ.
+- [ ] Dương Việt Anh xác nhận O/M/P và Basis of Estimates cho các gói R phụ trách: `1.1.4`, `1.3.3`, `1.3.4`, `1.4.1`, `1.4.4`, `1.4.5`, `1.4.7`. Hiện các dòng này ghi PM duyệt baseline; chưa coi đó là xác nhận cá nhân của R.
 - [ ] PM quyết định xử lý Issue #4 và #25.
 - [ ] Cập nhật Estimate theo baseline đã duyệt cho các Issue còn lại; đối chiếu Start/Target Date trên Project và đồng bộ lại tệp `03`, `05`.
 

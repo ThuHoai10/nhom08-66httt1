@@ -12,29 +12,29 @@
 | C06 | Gói có bất định cao được gắn cảnh báo và có cách theo dõi/ứng phó. | [x] | Tệp PERT nêu ngưỡng rà soát tạm thời `sigma ≥ 2,0` hoặc `P−O ≥ 12 giờ`, liệt kê các gói bị gắn cờ và biện pháp giảm rủi ro. |
 | C07 | Có Basis of Estimates cho từng gói, nêu căn cứ thay vì chỉ ghi số tròn không giải thích. | [x] | Bảng PERT có căn cứ cho 26 gói theo đầu ra, khối lượng và giả định; nhóm trưởng đã duyệt dùng các căn cứ này cho baseline kế hoạch. Cập nhật căn cứ nếu thay đổi phạm vi hoặc phát sinh dữ liệu thực tế. |
 | C08 | Áp dụng Focus Factor thực tế, không mặc định năng suất 100%; dự phòng rủi ro 10–20% được tách riêng. | [x] | Nhóm trưởng duyệt Focus Factor 0,75 và dự phòng 15% (49,3 giờ); tổng kế hoạch gồm dự phòng là 377,8 giờ. |
-| C09 | Available Hours từng thành viên đã phản ánh lịch học, thi và bận cá nhân. | [ ] | Tệp `01` dùng khung khoảng 3 tháng (12 tuần), giờ rảnh/tuần là Hoài 8h, Nam 10h, Việt Anh 9,73h, Vân 8h và Anh Vũ 11,34h; Focus Factor 0,75. Capacity kế hoạch là 423,63 giờ toàn nhóm. Cần từng thành viên xác nhận giờ rảnh thực tế theo tuần trước khi chuyển mục này sang `[x]`. |
-| C10 | Sau khi cân bằng tải, mức sử dụng nguồn lực không quá tải và chênh lệch giữa thành viên hợp lý. | [x] | Tệp `03` tính Demand theo R là 328,5 giờ và Capacity theo 12 tuần là 423,63 giờ. Capacity từng người không thấp hơn Demand: Hoài 72h, Nam 90h, Việt Anh 87,57h, Vân 72h và Anh Vũ 102,06h. Không thành viên nào quá tải; không cần leveling. |
-| C11 | Có Skill Matrix, nêu Skill Gap/SPOF và phương án hỗ trợ/đào tạo/dự phòng cụ thể. | [x] | Tệp `01` có điểm kỹ năng ước lượng theo vai trò theo yêu cầu nhóm trưởng, cùng các khoảng trống, người backup và hành động pair/review. Đây là đánh giá khởi tạo theo vai trò, không phải tự đánh giá đã xác nhận; phương án backup chưa tự thay đổi RACI. |
-| C12 | Đánh giá tính khả thi dữ liệu, phần cứng/cloud và chi phí; có phương án dự phòng khả thi. | [x] | Nhóm trưởng duyệt baseline 5 laptop/local, dữ liệu minh họa/ẩn danh, ưu tiên Free Tier và phương án dự phòng VPS/API; dự toán và giới hạn ngân sách được ghi tại `05`. Giá/quota hiện hành, tương thích máy và quy mô dữ liệu được kiểm tra trước khi triển khai hoặc phát sinh chi phí; đây là kiểm soát thực thi, không phải phê duyệt baseline còn thiếu. |
+| C09 | Available Hours từng thành viên đã phản ánh lịch học, thi và bận cá nhân. | [ ] | Các mức Hoài 8h, Nam 10h, Việt Anh 9,73h, Vân 8h, Anh Vũ 11,34h/tuần và Capacity 423,63h chỉ là kịch bản 12 tuần, chưa được cả năm thành viên xác nhận. Task04 đã chuyển về thời lượng 3 tháng; khi ngày bắt đầu/kết thúc mới được chốt, PM tính lại Capacity theo số ngày/tuần khả dụng và lịch rảnh từng tuần. |
+| C10 | Sau khi cân bằng tải, mức sử dụng nguồn lực không quá tải và chênh lệch giữa thành viên hợp lý. | [ ] | Nhóm đã thống nhất phân công 42,4h hỗ trợ qua 7 WBS; theo Capacity kế hoạch 12 tuần, tải toàn kỳ sau phân công là 77,50–77,60%. Còn thiếu Capacity theo từng Milestone theo ngày/lịch rảnh thực tế và cập nhật Assignee/Issue trên GitHub Project. Giữ mục ở trạng thái chờ đến khi đối chiếu xong tải giai đoạn và bằng chứng Project. |
+| C11 | Có Skill Matrix, nêu Skill Gap/SPOF và phương án hỗ trợ/đào tạo/dự phòng cụ thể. | [ ] | Đã có ma trận khởi tạo, Skill Gap/SPOF và hướng hỗ trợ; chỉ Nam và Vũ được ghi nhận tự xác nhận điểm. Hoài, Việt Anh và Vân cần tự rà/xác nhận điểm. Phân công hỗ trợ 42,4h qua 7 WBS đã thống nhất; các hướng backup khác trong ma trận vẫn là đề xuất, chưa phải phân công riêng. |
+| C12 | Đánh giá tính khả thi dữ liệu, phần cứng/cloud và chi phí; có phương án dự phòng khả thi. | [ ] | Đã có baseline 5 laptop/local, dữ liệu minh họa/ẩn danh, Free Tier, VPS/API dự phòng và dự toán ở `05`. Còn thiếu cấu hình máy thực tế, nguồn/quyền sử dụng/quy mô dữ liệu và nhà cung cấp/quota/giá API được đối chiếu. Bổ sung kết quả kiểm tra hoặc ghi rõ giả định định lượng, giới hạn và tiêu chí chuyển sang phương án dự phòng trước khi đánh dấu đạt. |
 | C13 | Estimate và Start Date/Target Date trên GitHub Projects khớp PERT sau khi nhóm chốt kế hoạch. | [ ] | Baseline PERT đã được nhóm trưởng duyệt; Estimate Issue #8 đã được cập nhật thành 33,0 giờ và ghi chú tại báo cáo Task02. Chưa đối chiếu đủ Estimate, Start Date và Target Date của 26 Issue với baseline và phương án leveling; cần kiểm tra Project trực tiếp rồi lưu bằng chứng. |
-| C14 | 100% thành viên tham gia ước lượng phần việc và có ít nhất một commit `[task03]` từ tài khoản cá nhân. | [ ] | Cả 5 thành viên đều đã cập nhật tài liệu Task03 hoặc commit liên quan trên nhánh `nhom08-66httt1`: Nguyễn Thị Thu Hoài (`c4abf07`), Nguyễn Hải Nam (`c2ea292`), Dương Việt Anh (`6135765`), Nguyễn Cẩm Vân (`332f706`, `376a3ef`) và Nguyễn Lê Anh Vũ (`0e72d58`). Tuy nhiên commit `6135765` của Dương Việt Anh không có tiền tố `[task03]` trong thông điệp; vì vậy tiêu chí vẫn cần ghi nhận lại hoặc yêu cầu commit mới phù hợp quy ước. |
+| C14 | 100% thành viên tham gia ước lượng phần việc và có ít nhất một commit `[task03]` từ tài khoản cá nhân. | [ ] | Lịch sử Git có commit `[task03]` của Hoài (`7dd5124`), Nam (`2a79240`), Dương (`e15cf58`), Vân (`57a972f`) và Vũ (`4bbc317`). Vì vậy phần bằng chứng commit đã có; phần xác nhận ước lượng chưa đủ: các dòng WBS của Dương vẫn ghi “PM duyệt baseline”. Dương cần xác nhận O/M/P và Basis of Estimates cho `1.1.4`, `1.3.3`, `1.3.4`, `1.4.1`, `1.4.4`, `1.4.5`, `1.4.7`; sau đó QA lưu bằng chứng xác nhận của các R khác trong hồ sơ. |
 | C15 | Không commit Task03 vào `main`, không sửa tệp gốc và không đưa tệp rác vào commit. | [x] | Các commit Task03 được ghi nhận trên nhánh `nhom08-66httt1`; không có commit Task03 trên `main`. Các thay đổi tập trung trong thư mục `projects/01-nckh/03-uoc-luong-nguon-luc/` và không có tệp rác trong commit. |
 
 ## Kết quả rà soát
 
-- **Tiêu chí đã xác nhận đáp ứng:** 12/15 (C01–C08, C10–C12, C15).
-- **Tiêu chí còn chờ thực hiện/đối chiếu:** 3/15 (C09, C13, C14).
-- **Rủi ro chính:** Capacity toàn nhóm 423,63 giờ cao hơn Demand PERT 328,5 giờ; không thành viên nào vượt Capacity theo mô hình này. Giờ thực tế từng thành viên chưa được xác nhận. Estimate/Date của toàn bộ Issue cần đối chiếu trên GitHub Project. Các khoản chi, cấu hình thiết bị, quota dịch vụ và quy mô dữ liệu phải được xác minh trước khi triển khai/mua dịch vụ.
-- **Việc tiếp theo:** Mỗi R xác nhận O/M/P và Basis of Estimates; từng thành viên cung cấp giờ rảnh thực tế; nhóm xác nhận Capacity; Tech Lead/BA xác minh hạ tầng, API và dữ liệu; PM đồng bộ Project; QA rà lại bằng chứng trước khi đóng checklist.
+- **Tiêu chí đã xác nhận đáp ứng:** 9/15 (C01–C08, C15).
+- **Tiêu chí còn chờ hoàn thiện/đối chiếu:** 6/15 (C09–C14).
+- **Rủi ro chính:** Capacity 423,63 giờ là giả định 12 tuần, chưa được cả nhóm xác nhận; phân công 42,4h đã thống nhất nhưng chưa đồng bộ đủ trên GitHub Project; chưa có Capacity theo Milestone; Estimate/Date của 26 Issue chưa được đối chiếu đầy đủ; cấu hình thiết bị, nguồn/quy mô dữ liệu và quota API còn cần bằng chứng; xác nhận PERT cá nhân của Dương và self-assessment kỹ năng chưa đủ.
+- **Việc tiếp theo:** Chốt ngày và lịch rảnh từng tuần; các R xác nhận O/M/P/Basis of Estimates; nhóm tự xác nhận Skill Matrix; PM lập phương án hỗ trợ có WBS, giờ, người và mốc cụ thể rồi tính lại tải trước/sau theo từng Milestone và toàn kỳ; Tech Lead/BA bổ sung kiểm tra nguồn lực phi nhân sự; PM đồng bộ Project; QA đối chiếu bằng chứng trước khi đóng checklist.
 - **Người rà soát QA/Risk:** Nguyễn Cẩm Vân.
-- **Ngày rà soát:** 23/12/2026.
+- **Ngày rà soát:** 24/12/2026.
 
 ## Điểm kiểm tra trước khi chốt baseline
 
 1. Đối chiếu 26 mã WBS cấp 3 với PERT/Issue; giữ riêng hai Issue cũ #4/#25 cho tới khi PM phân loại, không tự tính thành WBS mới.
 2. Người R xác nhận O/M/P và Basis of Estimates; tính lại E/sigma và tổng Bottom-Up nếu có thay đổi.
 3. Xác nhận công việc ẩn đã tính đủ, không trùng effort; kiểm tra 20 person-hours họp đã nằm trong O của `1.1.7`.
-4. Dùng Capacity kế hoạch 423,63 giờ cho khoảng 3 tháng (12 tuần) làm baseline đối chiếu; từng thành viên xác nhận giờ rảnh thực tế trước khi chốt Capacity và phương án leveling.
+4. Dùng Capacity 423,63 giờ chỉ như kịch bản 12 tuần; chốt ngày bắt đầu/kết thúc và xác nhận Available Hours từng tuần trước khi gọi là Capacity khả dụng.
 5. Kiểm tra trực tiếp GitHub Project, Estimate/ngày, dự toán và log commit cá nhân trước khi đóng các mục C09–C10, C13–C14.
 
 ## Xác nhận phạm vi của Nguyễn Cẩm Vân
@@ -42,11 +42,11 @@
 - Nguyễn Cẩm Vân chịu trách nhiệm rà soát chất lượng hồ sơ Task03 và ghi nhận trạng thái các tiêu chí C01–C15.
 - Các mục chưa xác nhận không được tự động chuyển sang `[x]` khi tài liệu liên quan được tạo; cần có dữ liệu thực tế hoặc bằng chứng trên GitHub/commit.
 - Phần ước lượng của các gói WBS do Cẩm Vân phụ trách (`1.1.5`, `1.5.1`, `1.5.2`, `1.5.3`) đã được Cẩm Vân xác nhận giữ nguyên O/M/P, Estimate và Basis of Estimates trên GitHub/commit Task03 ngày 16/12/2026.
-- Nguyễn Cẩm Vân đã có các commit Task03 bằng tài khoản cá nhân (`332f706`, `376a3ef`) trên nhánh `nhom08-66httt1`; Dương Việt Anh cần thêm một commit có tiền tố `[task03]` hoặc được nhóm ghi nhận rõ ràng để C14 đạt theo quy ước thông điệp commit.
+- Nguyễn Cẩm Vân đã có các commit Task03 bằng tài khoản cá nhân (`332f706`, `376a3ef`). Dương Việt Anh đã có commit `[task03]` mới hơn (`e15cf58`); cần cập nhật bằng chứng commit này thay cho lý do cũ dựa trên `6135765`. Việc có commit chưa tự chứng minh R đã xác nhận các ước lượng WBS của mình.
 
 ## Xác nhận duyệt của người dùng
 
 - **Ngày duyệt:** 17/12/2026.
 - **Phạm vi được duyệt:** PERT và giờ rảnh của Nguyễn Cẩm Vân; vai trò rà soát QA/Risk của Cẩm Vân.
-- **Kết quả:** Chấp thuận dữ liệu hiện có: 4 gói PERT, tổng E 40,5 giờ; giờ rảnh của Cẩm Vân được ghi theo capacity toàn kỳ đã chốt là 27 giờ.
-- **Điều kiện:** Không chuyển các tiêu chí checklist còn thiếu bằng chứng sang `[x]`; tiếp tục giữ C09, C13 và C14 ở trạng thái `[ ]` cho tới khi có bằng chứng xác nhận.
+- **Kết quả tại ngày 17/12:** Cẩm Vân xác nhận 4 gói PERT, tổng E 40,5 giờ và Capacity 27 giờ theo khoảng tính khi đó. Con số 27 giờ thuộc baseline thời gian cũ; không được dùng làm xác nhận cho kịch bản 12 tuần mới. Mức 8 giờ rảnh/tuần và Capacity 72 giờ trong kịch bản hiện tại cần Cẩm Vân xác nhận lại.
+- **Điều kiện:** Không chuyển tiêu chí checklist còn thiếu bằng chứng sang `[x]`. C09–C14 tiếp tục ở `[ ]` cho đến khi có dữ liệu/xác nhận tương ứng.
