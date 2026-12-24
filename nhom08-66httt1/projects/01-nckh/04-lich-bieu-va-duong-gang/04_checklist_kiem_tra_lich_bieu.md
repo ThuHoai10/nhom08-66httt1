@@ -14,8 +14,8 @@
 | S06 | Xác định và đánh dấu đường găng. | Đạt theo CPM hiện tại; các Issue găng được liệt kê ở 02 và 03. | 02 mục 2–3; 03 mục 1 |
 | S07 | Gantt khớp CPM và thời hạn 3 tháng. | Gantt khớp forecast CPM; forecast trễ hạn 3 tháng 7 ngày. Chưa đạt hạn mục tiêu. | 03 mục 1 |
 | S08 | Nêu Fast Tracking/Crashing và rủi ro. | Có Fast Tracking; cần nhóm chốt biện pháp rút ít nhất 7 ngày, không giảm PERT E. | 03 mục 4 |
-| S09 | Chuẩn bị Start/Target date và label cho Issue. | Nhóm trưởng xác nhận Roadmap đã đồng bộ; cần đối chiếu lần cuối bảng ngày/nhãn với trạng thái Project sau khi cập nhật. | 03 mục 3 |
-| S10 | Cập nhật Milestone due date và ảnh Roadmap. | Nhóm trưởng xác nhận Roadmap đã đồng bộ; ảnh `roadmap_baseline.png` chưa được kiểm tra trong repo. | 03 mục 3 và 5 |
+| S09 | Chuẩn bị Start/Target date và label cho Issue. | Đã đối chiếu 26 item trực tiếp trên Project: ngày, Estimate và Phase/Milestone có giá trị; label critical-path đủ sau khi bổ sung #15; đã sửa Target date #28 về 30/03/2027. | Project #4; 03 mục 3 |
+| S10 | Cập nhật Milestone due date và ảnh Roadmap. | Due date cả 5 Milestone đã có và khớp forecast; còn thiếu ảnh chụp Roadmap thật trong `images/roadmap_baseline.png`. | Project #4; 03 mục 3 và 5 |
 | S11 | Phản ánh đúng trạng thái đã làm. | Theo xác nhận mới nhất của nhóm trưởng, #11/#12 Done; #13 còn 2h; Demand còn lại 200,3h. | 01 mục 1; 02 mục 1 |
 
 ## Việc cần chốt trước khi đồng bộ GitHub Project
@@ -32,5 +32,6 @@
 - Đã rà phạm vi 26 WBS cấp 3, tách 11 gói đã hoàn tất khỏi 15 gói còn effort, giữ PERT và phần hỗ trợ 42,4h như dữ liệu Task03. Đây là kiểm tra tính đầy đủ của tài liệu local, chưa phải xác nhận giờ làm thực tế.
 - Mốc ba tháng được hiểu là 23/12/2026–23/03/2027. CPM hiện kết thúc 30/03/2027, trễ 7 ngày; vì vậy PM **chưa nghiệm thu lịch này là Schedule Baseline đạt hạn**.
 - Đường găng hiện tại: `#15 → #16 → #17 → #18 → (#20, #21) → #22 → #24 → #26 → #27/#28`. Các quan hệ SS/FF tại #22–#24 và #26–#28 chỉ được chấp nhận nếu thành viên xác nhận đầu ra trung gian và có kế hoạch xử lý rework.
-- Nhóm trưởng xác nhận Roadmap đã đồng bộ; cần giữ ảnh Roadmap trong thư mục `images/` làm minh chứng và kiểm tra bảng ngày/label trùng với Project.
+- Đã rà Project trực tiếp ngày 24/12/2026: cả 26 item có Start/Target date, Estimate và Phase/Milestone; 5 Milestone có due date. Đã sửa hai lệch cụ thể: gắn `critical-path` cho #15 và đổi Target date #28 từ 30/01/2027 sang 30/03/2027 để khớp CPM/Gantt.
+- Còn thiếu minh chứng hình: chụp Roadmap thật có timeline, item, Start date, Target date, Status/Assignees và Milestone hiển thị; lưu thành `projects/01-nckh/04-lich-bieu-va-duong-gang/images/roadmap_baseline.png`. Không dùng ảnh dựng thay cho trạng thái GitHub.
 - Trạng thái #11/#12 trong checklist được cập nhật theo xác nhận mới nhất của nhóm trưởng: cả hai Done. Ghi nhận rà soát cũ rằng #11 In Review đã lỗi thời.

@@ -102,7 +102,7 @@ Các quan hệ song song được mô hình hóa gồm `#22 → #24` theo SS+0/F
 
 ## 3. Số liệu nhập vào GitHub Projects Roadmap
 
-Các ngày trong bảng là forecast CPM, hiện kết thúc sau hạn 3 tháng 7 ngày. Chưa nhập forecast này lên GitHub Project như baseline đã chốt. Sau khi nhóm chốt phương án rút ngắn và tính lại CPM, cập nhật `Start date`/`Target date` cho 26 Issue; giữ ngày thực tế của Issue Done. Tạo label repository `critical-path` một lần rồi gắn cho đúng Issue găng. Estimate vẫn là PERT Effort; không nhập D thay Estimate.
+Các ngày trong bảng là forecast CPM, kết thúc sau hạn 3 tháng 7 ngày. Theo xác nhận của nhóm trưởng, Roadmap đã đồng bộ trên GitHub Project; ngày/Estimate/Phase/Milestone được giữ theo Project, label `critical-path` đã gắn cho các Issue găng. Ngày #28 và label #15 đã được sửa ngày 24/12/2026 để khớp bảng. Đây vẫn là forecast trễ hạn, chưa phải baseline đạt mục tiêu 23/03. Estimate là PERT Effort, không nhập D thay Estimate; giữ ngày thực tế của Issue Done.
 
 | Issue | WBS | Start date | Target date | Label `critical-path` | Trạng thái tham chiếu |
 |---:|---|---|---|---|---|
@@ -141,13 +141,13 @@ Các ngày trong bảng là forecast CPM, hiện kết thúc sau hạn 3 tháng 
 | `1.2 Nghiên cứu yêu cầu` | `2026-12-23` |
 | `1.3 Phân tích thiết kế` | `2027-01-04` forecast |
 | `1.4 Prototype AI` | `2027-03-02` forecast |
-| `1.5 Kiểm thử và bàn giao` | `2027-03-30` forecast; hạn 3 tháng `2027-03-23` |
+| `1.5 Kiểm thử và bàn giao` | `2027-03-30` forecast; hạn mục tiêu `2027-03-23` |
 
 ### 3.2 Điều kiện cập nhật Roadmap theo hạn 3 tháng
 
 | Trạng thái | Due date `1.5 Kiểm thử và bàn giao` | Cách xử lý |
 |---|---|---|
-| Forecast CPM hiện tại | **30/03/2027** | Chậm 7 ngày so với mục tiêu 23/03; chưa nhập làm baseline đã duyệt. |
+| Forecast CPM hiện tại | **30/03/2027** | Chậm 7 ngày so với mục tiêu 23/03; Project đang phản ánh forecast này. |
 | Sau khi nhóm chốt nén tối thiểu 7 ngày | Tối đa **23/03/2027** | Chạy lại CPM trước, rồi đồng bộ ngày Issue và milestone. |
 | Nếu chưa có phương án nén khả thi | Chưa chốt | Ghi rõ rủi ro trễ và xin quyết định về nguồn lực/phạm vi/hạn; không tự sửa ngày để khớp mục tiêu. |
 
