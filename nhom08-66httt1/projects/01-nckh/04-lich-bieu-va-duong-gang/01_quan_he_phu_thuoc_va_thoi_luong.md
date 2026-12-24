@@ -1,17 +1,17 @@
-# 01. Quan hệ phụ thuộc và quy đổi thời lượng — baseline phục hồi
+# 01. Quan hệ phụ thuộc và quy đổi thời lượng — phương án hạn 3 tháng
 
 **Nhóm/lớp:** `nhom08-66httt1`
-**Ngày chốt baseline phục hồi:** 23/12/2026
-**Ngày mục tiêu:** 09/01/2027
+**Ngày bắt đầu baseline phục hồi:** 23/12/2026
+**Hạn hoàn thành 3 tháng:** 23/03/2027
 **PERT đầu vào:** Task03; tổng 328,6 giờ theo các dòng (tổng hợp Task03 ghi 328,5 giờ, chênh 0,1 giờ được giữ nguyên).
 
 ## 1. Quy ước lịch và nguồn lực
 
-Đây là lịch phục hồi từ ngày 23/12, không thay đổi PERT/Estimate. #11 và #12 được nhóm trưởng xác nhận Done; #13 đang In Review và còn 2 giờ review/sửa theo giả định đã dùng. Vì vậy Demand còn lại là **200,3 giờ**. Các WBS #1–#12 được xem là hoàn tất; ngày của chúng trong Gantt là mốc lịch sử/Project để trình bày, cần giữ ngày thực tế nếu Project đã ghi khác.
+Đây là phương án phục hồi nhắm hạn **23/03/2027**, tính từ **23/12/2026**; chưa phải baseline khả thi vì CPM hiện vượt hạn 7 ngày. Không thay đổi PERT/Estimate. #11 và #12 đã Done; #13 còn 2 giờ review/sửa theo thông tin hiện có. Vì vậy Demand còn lại là **200,3 giờ**. Các WBS #1–#12 được xem là hoàn tất; ngày của chúng trong Gantt là mốc lịch sử/Project để trình bày, cần giữ ngày thực tế nếu Project đã ghi khác.
 
-Để kiểm tra khả năng đạt 09/01, phương án này dùng **26 giờ rảnh/người/tuần × Focus Factor 0,75 × 5 người** trong 18 ngày lịch, tạo Capacity khoảng **250,7 giờ**, buffer **50,4 giờ** và utilization **79,9%**. Mức 26 giờ là giả định phục hồi dùng để dựng lịch, cần nhóm tự bảo đảm trên thực tế; không phải số liệu tự động lấy từ GitHub. Công việc được làm song song theo đội hình hỗ trợ trong file 03. Không chia Effort cho 8 giờ/ngày.
+Capacity được đồng bộ với giả định Task03: **47,07 giờ rảnh/tuần của cả nhóm × Focus Factor 0,75 × 90/7 ngày = 453,89 giờ**. Đây là Capacity kế hoạch, chưa phải lịch rảnh thực tế đã được cả nhóm xác nhận. So với Demand PERT còn lại 200,3 giờ, mức sử dụng tổng thể là **44,1%**; không suy ra rằng mọi WBS đều hoàn thành đúng hạn, vì quan hệ phụ thuộc và người R tạo giới hạn cho đường găng. Phân công hỗ trợ 42,4 giờ giữ nguyên theo Task03. Không chia Effort cho 8 giờ/ngày.
 
-`D` trong bảng dưới là thời lượng lịch sau khi nén/fast-track theo kế hoạch nhân lực; `E` vẫn là PERT Effort. Các quan hệ dùng FS lag 0 trừ chỗ ghi SS/FF ở #24 và #28. Quan hệ song song chỉ áp dụng khi đầu ra trung gian đủ ổn định; nếu chưa có thì giữ tuần tự và mốc 09/01 không còn được bảo đảm.
+`D` trong bảng dưới là thời lượng lịch ước tính từ Effort còn lại của từng người trong WBS sau khi áp dụng đúng phần hỗ trợ Task03. Quy đổi dùng `giờ hiệu dụng/ngày = giờ rảnh/tuần × 0,75 / 7`; với WBS có người hỗ trợ, thời lượng là số ngày nguyên nhỏ nhất đủ cho cả phần của R và phần hỗ trợ, với giả định hai phần có thể làm song song. Nếu đầu ra hỗ trợ phải chờ tuần tự R, cần tăng D và chạy lại CPM. `E` vẫn là PERT Effort toàn WBS, không bị giảm. CPM hiện cho thời lượng đường găng 98 ngày lịch, vượt hạn 3 tháng 7 ngày; cần nhóm chốt thêm biện pháp nén trước khi gọi đây là baseline khả thi. Các quan hệ dùng FS lag 0 trừ chỗ ghi SS/FF ở #24 và #28.
 
 | WBS | Issue | Gói công việc | R | Người trực tiếp | E (h) | Capacity lập lịch | D (ngày) | Tiền nhiệm | Lý do phụ thuộc |
 |---|---:|---|---|---|---:|---:|---:|---|---|
@@ -24,23 +24,23 @@
 | `1.1.7` | [#8](https://github.com/ThuHoai10/nhom08-66httt1/issues/8) | Lập kế hoạch mốc, phân công, rủi ro và backlog dự án | Nguyễn Thị Thu Hoài | Nguyễn Thị Thu Hoài | 33 | Đã Done | 2 | `1.1.5` FS+0d | Backlog/mốc/phân công cần WBS và RACI; 5 người dự các buổi lập kế hoạch. |
 | `1.2.1` | [#9](https://github.com/ThuHoai10/nhom08-66httt1/issues/9) | Tổng hợp tài liệu nghiên cứu và giải pháp AI hỗ trợ giáo viên | Nguyễn Hải Nam | Nguyễn Hải Nam | 9,3 | Đã Done | 6 | `1.1.3` FS+0d | Nghiên cứu theo vấn đề và phạm vi đã xác định. |
 | `1.2.2` | [#10](https://github.com/ThuHoai10/nhom08-66httt1/issues/10) | Khảo sát nhu cầu và khó khăn của giáo viên phổ thông | Nguyễn Hải Nam | Nguyễn Hải Nam | 12,7 | Đã Done | 9 | `1.1.2` FS+0d | Câu hỏi khảo sát cần bối cảnh, mục tiêu và đối tượng. |
-| `1.2.3` | [#11](https://github.com/ThuHoai10/nhom08-66httt1/issues/11) | Đặc tả yêu cầu chức năng và phi chức năng có truy vết | Nguyễn Hải Nam | Nguyễn Hải Nam | 12,3 | Đã Done | 8 | `1.2.1` FS+0d, `1.2.2` FS+0d | Bản chốt đặc tả cần kết quả nghiên cứu (#9) và khảo sát giáo viên (#10); mức ưu tiên được đối chiếu theo khảo sát. |
-| `1.2.4` | [#12](https://github.com/ThuHoai10/nhom08-66httt1/issues/12) | Chốt yêu cầu đầu vào, đầu ra và ranh giới dữ liệu giáo viên | Nguyễn Hải Nam | Nguyễn Hải Nam | 6,3 | Đã Done | 2 | `1.2.3` FS+0d | Trường đầu vào/đầu ra và ranh giới dữ liệu được truy vết theo mã yêu cầu FR/NFR của #11 nên #11 phải có trước. |
-| `1.3.1` | [#13](https://github.com/ThuHoai10/nhom08-66httt1/issues/13) | Mô tả luồng giáo viên tạo kế hoạch bài dạy, bài giảng và hoạt động | Nguyễn Hải Nam | Nguyễn Hải Nam | 7,3 | Theo đội hình file 03 | 1 | `1.2.4` FS+0d | Ba luồng dùng đúng trường đầu vào/đầu ra và ranh giới dữ liệu của #12; yêu cầu của #11 đã đến qua #12 nên không cần thêm cạnh trực tiếp. |
-| `1.3.2` | [#14](https://github.com/ThuHoai10/nhom08-66httt1/issues/14) | Thiết kế wireframe responsive cho màn hình nhập và kết quả AI | Nguyễn Lê Anh Vũ | Nguyễn Lê Anh Vũ | 12,3 | Theo đội hình file 03 | 2 | `1.2.3`, `1.2.4`, `1.3.1` FS+0d | Thiết kế giao diện cần yêu cầu, đầu ra dữ liệu và luồng giáo viên đã xác định; wireframe có thể bắt đầu khi #11/#12 ổn định. |
-| `1.3.3` | [#15](https://github.com/ThuHoai10/nhom08-66httt1/issues/15) | Lập sơ đồ chức năng và mô hình dữ liệu/luồng xử lý | Dương Việt Anh | Dương Việt Anh + 1 người hỗ trợ | 10,2 | Theo đội hình file 03 | 1 | `1.2.4` FS+0d | Sơ đồ chức năng/dữ liệu dựa trên yêu cầu truy vết. |
-| `1.3.4` | [#16](https://github.com/ThuHoai10/nhom08-66httt1/issues/16) | Đề xuất và xác nhận kiến trúc Web, tích hợp AI và công nghệ | Dương Việt Anh | Dương Việt Anh + 1 người hỗ trợ | 10,3 | Theo đội hình file 03 | 2 | `1.3.3` FS+0d | Kiến trúc cần mô hình chức năng, dữ liệu và giao tiếp. |
-| `1.4.1` | [#17](https://github.com/ThuHoai10/nhom08-66httt1/issues/17) | Dựng khung ứng dụng theo stack đã được nhóm xác nhận | Dương Việt Anh | Dương Việt Anh | 12,7 | Theo đội hình file 03 | 2 | `1.3.4` FS+0d | Khởi tạo code theo kiến trúc/stack đã xác nhận. |
-| `1.4.2` | [#18](https://github.com/ThuHoai10/nhom08-66httt1/issues/18) | Xây dựng giao diện nhập ngữ cảnh và hiển thị bản nháp | Nguyễn Lê Anh Vũ | Nguyễn Lê Anh Vũ + 1 người hỗ trợ | 21 | Theo đội hình file 03 | 3 | `1.3.2` FS+0d, `1.4.1` FS+0d | Hai đầu vào chính là wireframe và khung ứng dụng; hai đầu ra này phải sẵn sàng. |
-| `1.4.3` | [#19](https://github.com/ThuHoai10/nhom08-66httt1/issues/19) | Tạo bản nháp kế hoạch bài dạy từ ngữ cảnh giáo viên | Nguyễn Lê Anh Vũ | Nguyễn Lê Anh Vũ + 1 người hỗ trợ | 15,7 | Theo đội hình file 03 | 3 | `1.3.1` FS+0d, `1.4.2` FS+0d | Tạo bản nháp cần luồng nghiệp vụ/UI; Vân hỗ trợ kiểm tra đầu ra. |
-| `1.4.4` | [#20](https://github.com/ThuHoai10/nhom08-66httt1/issues/20) | Tạo dàn ý hoặc nội dung bản nháp bài giảng | Dương Việt Anh | Dương Việt Anh + 1 người hỗ trợ | 12,7 | Theo đội hình file 03 | 3 | `1.3.1` FS+0d, `1.4.2` FS+0d | Tạo bài giảng cần luồng nghiệp vụ/UI; Vân chuẩn bị kiểm thử. |
-| `1.4.5` | [#21](https://github.com/ThuHoai10/nhom08-66httt1/issues/21) | Tạo gợi ý hoạt động chuyên môn theo chủ đề và mục tiêu | Dương Việt Anh | Dương Việt Anh + 1 người hỗ trợ | 12,7 | Theo đội hình file 03 | 3 | `1.3.1` FS+0d, `1.4.2` FS+0d | Gợi ý hoạt động cần luồng nghiệp vụ/UI; Vân chuẩn bị kiểm thử. |
-| `1.4.6` | [#22](https://github.com/ThuHoai10/nhom08-66httt1/issues/22) | Tích hợp thao tác xem, chỉnh sửa, lưu hoặc loại bỏ bản nháp | Nguyễn Lê Anh Vũ | Nguyễn Lê Anh Vũ + 1 người hỗ trợ | 18,7 | Theo đội hình file 03 | 3 | `1.4.3`, `1.4.4`, `1.4.5` FS+0d | Tích hợp CRUD cần các nhánh tạo bản nháp #19/#20/#21. |
-| `1.4.7` | [#23](https://github.com/ThuHoai10/nhom08-66httt1/issues/23) | Tích hợp dịch vụ AI an toàn và xử lý lỗi/giới hạn API | Dương Việt Anh | Dương Việt Anh + 1 người hỗ trợ | 16,7 | Theo đội hình file 03 | 3 | `1.4.1`, `1.3.4` FS+0d | Tích hợp AI cần kiến trúc/khung ứng dụng; Vân hỗ trợ kiểm tra lỗi API. |
-| `1.5.1` | [#24](https://github.com/ThuHoai10/nhom08-66httt1/issues/24) | Lập bộ kiểm thử cho ba luồng và các ca lỗi chính | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | 9,3 | Theo đội hình file 03 | 3 | `1.4.3`, `1.4.4`, `1.4.5`, `1.4.7` FS+0d; `1.4.6` SS+0/FF+0 | Test design bắt đầu song song với #22 sau khi #19–#21 và #23 có đầu ra ổn định; chốt cùng #22 theo SS+0/FF+0. |
-| `1.5.2` | [#26](https://github.com/ThuHoai10/nhom08-66httt1/issues/26) | Thực thi kiểm thử chức năng và lưu kết quả có minh chứng | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | 12,7 | Theo đội hình file 03 | 2 | `1.5.1` FS+0d | Thực thi test theo test plan. |
-| `1.5.3` | [#27](https://github.com/ThuHoai10/nhom08-66httt1/issues/27) | Đánh giá chất lượng, giới hạn AI và tổng hợp cải tiến | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | 10,3 | Theo đội hình file 03 | 2 | `1.5.2` FS+0d | Đánh giá dựa trên kết quả test. |
-| `1.5.4` | [#28](https://github.com/ThuHoai10/nhom08-66httt1/issues/28) | Hoàn thiện báo cáo, hướng dẫn, demo và bàn giao | Nguyễn Lê Anh Vũ | Nguyễn Lê Anh Vũ + 1 người hỗ trợ | 23 | Theo đội hình file 03 | 4 | `1.1.7` FS+0d; `1.5.2` SS+0; `1.5.3` FF+0 | Bản báo cáo/demo được soạn song song với kiểm thử; bản cuối nhận kết quả đánh giá #27 theo FF+0. |
+| `1.2.3` | [#11](https://github.com/ThuHoai10/nhom08-66httt1/issues/11) | Đặc tả yêu cầu chức năng và phi chức năng có truy vết | Nguyễn Hải Nam | Nguyễn Hải Nam | 12,3 | Đã Done | 8 | `1.2.1` FS+0d, `1.2.2` FS+0d | Đặc tả cần kết quả nghiên cứu và khảo sát. |
+| `1.2.4` | [#12](https://github.com/ThuHoai10/nhom08-66httt1/issues/12) | Chốt yêu cầu đầu vào, đầu ra và ranh giới dữ liệu giáo viên | Nguyễn Hải Nam | Nguyễn Hải Nam | 6,3 | Đã Done | 2 | `1.2.3` FS+0d | Chốt dữ liệu theo yêu cầu truy vết. |
+| `1.3.1` | [#13](https://github.com/ThuHoai10/nhom08-66httt1/issues/13) | Mô tả luồng giáo viên tạo kế hoạch bài dạy, bài giảng và hoạt động | Nguyễn Hải Nam | Nguyễn Hải Nam | 7,3 | 10h/tuần x FF 0,75; D theo 2h còn lại | 2 | `1.2.4` FS+0d | Luồng bám yêu cầu và ranh giới dữ liệu. |
+| `1.3.2` | [#14](https://github.com/ThuHoai10/nhom08-66httt1/issues/14) | Thiết kế wireframe responsive cho màn hình nhập và kết quả AI | Nguyễn Lê Anh Vũ | Nguyễn Lê Anh Vũ + Nguyễn Cẩm Vân (3,3h) | 12,3 | Vũ 11,34h/tuần; Vân 8h/tuần; FF 0,75 | 8 | `1.2.3`, `1.2.4`, `1.3.1` FS+0d | Thiết kế giao diện cần yêu cầu, đầu ra dữ liệu và luồng giáo viên đã xác định; wireframe có thể bắt đầu khi #11/#12 ổn định. |
+| `1.3.3` | [#15](https://github.com/ThuHoai10/nhom08-66httt1/issues/15) | Lập sơ đồ chức năng và mô hình dữ liệu/luồng xử lý | Dương Việt Anh | Dương Việt Anh + Nguyễn Hải Nam (6h) | 10,2 | Việt Anh 9,73h/tuần; Nam 10h/tuần; FF 0,75 | 6 | `1.2.4` FS+0d | Sơ đồ chức năng/dữ liệu dựa trên yêu cầu truy vết. |
+| `1.3.4` | [#16](https://github.com/ThuHoai10/nhom08-66httt1/issues/16) | Đề xuất và xác nhận kiến trúc Web, tích hợp AI và công nghệ | Dương Việt Anh | Dương Việt Anh + Nguyễn Hải Nam (6,6h) | 10,3 | Việt Anh 9,73h/tuần; Nam 10h/tuần; FF 0,75 | 7 | `1.3.3` FS+0d | Kiến trúc cần mô hình chức năng, dữ liệu và giao tiếp. |
+| `1.4.1` | [#17](https://github.com/ThuHoai10/nhom08-66httt1/issues/17) | Dựng khung ứng dụng theo stack đã được nhóm xác nhận | Dương Việt Anh | Dương Việt Anh | 12,7 | Việt Anh 9,73h/tuần x FF 0,75 | 13 | `1.3.4` FS+0d | Khởi tạo code theo kiến trúc/stack đã xác nhận. |
+| `1.4.2` | [#18](https://github.com/ThuHoai10/nhom08-66httt1/issues/18) | Xây dựng giao diện nhập ngữ cảnh và hiển thị bản nháp | Nguyễn Lê Anh Vũ | Nguyễn Lê Anh Vũ | 21 | Vũ 11,34h/tuần x FF 0,75 | 18 | `1.3.2` FS+0d, `1.4.1` FS+0d | Hai đầu vào chính là wireframe và khung ứng dụng; hai đầu ra này phải sẵn sàng. |
+| `1.4.3` | [#19](https://github.com/ThuHoai10/nhom08-66httt1/issues/19) | Tạo bản nháp kế hoạch bài dạy từ ngữ cảnh giáo viên | Nguyễn Lê Anh Vũ | Nguyễn Lê Anh Vũ + Nguyễn Cẩm Vân (2h) | 15,7 | Vũ 11,34h/tuần; Vân 8h/tuần; FF 0,75 | 12 | `1.3.1` FS+0d, `1.4.2` FS+0d | Tạo bản nháp cần luồng nghiệp vụ/UI; Vân hỗ trợ kiểm tra đầu ra. |
+| `1.4.4` | [#20](https://github.com/ThuHoai10/nhom08-66httt1/issues/20) | Tạo dàn ý hoặc nội dung bản nháp bài giảng | Dương Việt Anh | Dương Việt Anh | 12,7 | Việt Anh 9,73h/tuần x FF 0,75 | 13 | `1.3.1` FS+0d, `1.4.2` FS+0d | Tạo bài giảng cần luồng nghiệp vụ/UI; Vân chuẩn bị kiểm thử. |
+| `1.4.5` | [#21](https://github.com/ThuHoai10/nhom08-66httt1/issues/21) | Tạo gợi ý hoạt động chuyên môn theo chủ đề và mục tiêu | Dương Việt Anh | Dương Việt Anh | 12,7 | Việt Anh 9,73h/tuần x FF 0,75 | 13 | `1.3.1` FS+0d, `1.4.2` FS+0d | Gợi ý hoạt động cần luồng nghiệp vụ/UI; Vân chuẩn bị kiểm thử. |
+| `1.4.6` | [#22](https://github.com/ThuHoai10/nhom08-66httt1/issues/22) | Tích hợp thao tác xem, chỉnh sửa, lưu hoặc loại bỏ bản nháp | Nguyễn Lê Anh Vũ | Nguyễn Lê Anh Vũ + Nguyễn Cẩm Vân (3h) | 18,7 | Vũ 11,34h/tuần; Vân 8h/tuần; FF 0,75 | 13 | `1.4.3`, `1.4.4`, `1.4.5` FS+0d | Tích hợp CRUD cần các nhánh tạo bản nháp #19/#20/#21. |
+| `1.4.7` | [#23](https://github.com/ThuHoai10/nhom08-66httt1/issues/23) | Tích hợp dịch vụ AI an toàn và xử lý lỗi/giới hạn API | Dương Việt Anh | Dương Việt Anh + Nguyễn Cẩm Vân (7h) | 16,7 | Việt Anh 9,73h/tuần; Vân 8h/tuần; FF 0,75 | 10 | `1.4.1`, `1.3.4` FS+0d | Tích hợp AI cần kiến trúc/khung ứng dụng; Vân hỗ trợ kiểm tra lỗi API. |
+| `1.5.1` | [#24](https://github.com/ThuHoai10/nhom08-66httt1/issues/24) | Lập bộ kiểm thử cho ba luồng và các ca lỗi chính | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | 9,3 | Vân 8h/tuần x FF 0,75 | 11 | `1.4.3`, `1.4.4`, `1.4.5`, `1.4.7` FS+0d; `1.4.6` SS+0/FF+0 | Test design bắt đầu song song với #22 sau khi #19–#21 và #23 có đầu ra ổn định; chốt cùng #22 theo SS+0/FF+0. |
+| `1.5.2` | [#26](https://github.com/ThuHoai10/nhom08-66httt1/issues/26) | Thực thi kiểm thử chức năng và lưu kết quả có minh chứng | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | 12,7 | Vân 8h/tuần x FF 0,75 | 15 | `1.5.1` FS+0d | Thực thi test theo test plan. |
+| `1.5.3` | [#27](https://github.com/ThuHoai10/nhom08-66httt1/issues/27) | Đánh giá chất lượng, giới hạn AI và tổng hợp cải tiến | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | 10,3 | Vân 8h/tuần x FF 0,75 | 13 | `1.5.2` FS+0d | Đánh giá dựa trên kết quả test. |
+| `1.5.4` | [#28](https://github.com/ThuHoai10/nhom08-66httt1/issues/28) | Hoàn thiện báo cáo, hướng dẫn, demo và bàn giao | Nguyễn Lê Anh Vũ | Nguyễn Lê Anh Vũ + Nguyễn Thị Thu Hoài (14,5h) | 23 | Vũ 11,34h/tuần; Hoài 8h/tuần; FF 0,75 | 17 | `1.1.7` FS+0d; `1.5.2` SS+0; `1.5.3` FF+0 | Bản báo cáo/demo được soạn song song với kiểm thử; bản cuối nhận kết quả đánh giá #27 theo FF+0. |
 
 ## 3. Ghi chú về trạng thái và quan hệ
 
@@ -76,13 +76,13 @@ Nhánh này không có vòng lặp, không có nút mồ côi và không phải 
 
 ### 4.3. Phần còn lại của #13
 
-- Tài liệu ba luồng giáo viên đã có, đã tự rà soát và gửi Tech Lead duyệt ngày 15/12/2026; Issue đang mở, chưa có góp ý.
-- Giữ **2 giờ** còn lại và D = 1 ngày như baseline. Demand 200,3 giờ không thay đổi.
-- Theo CPM, #13 có TF = 2, FF = 0: phải xong muộn nhất cuối ngày **25/12/2026**. Chậm hơn mức này sẽ đẩy #14 rồi #18 trên đường găng, nên cần Tech Lead duyệt trước hạn đó.
+- Theo cập nhật của nhóm trưởng, #13 đang In Review và còn **2 giờ** rà soát/sửa; phần việc chính đã được thực hiện. Giữ nguyên PERT toàn gói, chỉ đưa 2 giờ còn lại vào Demand còn lại.
+- Lịch CPM hiện đặt #13 vào **23–24/12/2026**. Đây là forecast theo năng lực kế hoạch Task03, không phải xác nhận rằng Nam đã dành được đúng số giờ trong hai ngày đó.
+- Rà soát của Nam ghi nhận tại 17/12 còn 6 giờ rảnh toàn kỳ, tương đương 4,5 giờ tập trung; sau 2 giờ cho #13 còn 2,5 giờ. Vì vậy cần kiểm tra lịch khả dụng thực tế của Nam trước khi dùng forecast làm cam kết. Nếu #13 không hoàn tất đúng lịch, dời các việc phụ thuộc và chạy lại CPM.
 
 ### 4.4. Kiểm tra thời lượng và ngày
 
-Kiểm lại `D = ceil(E / 10,95 × 7)` theo công suất 10,95 giờ tập trung/tuần đã dùng ở bản lịch 22/12:
+Bảng dưới đây đối chiếu cách tính của bản lịch 22/12 với dữ liệu lịch sử; công thức dùng giả định 10,95 giờ tập trung/tuần và không thay cho duration CPM mới. Riêng #13, CPM hiện tại dùng 2 ngày lịch cho 2 giờ còn lại:
 
 | WBS | Issue | E (h) | D tính lại | D trong bảng | Gantt lịch sử kết thúc | Issue đóng thực tế |
 |---|---:|---:|---:|---:|---|---|
@@ -92,11 +92,12 @@ Kiểm lại `D = ceil(E / 10,95 × 7)` theo công suất 10,95 giờ tập trun
 | `1.2.2` | #10 | 12,7 | 9 | 9 | 11/12/2026 | 16/12/2026 |
 | `1.2.3` | #11 | 12,3 | 8 | 8 | 22/12/2026 | Đang mở |
 | `1.2.4` | #12 | 6,3 | 5 | 2 | 24/12/2026 | 15/12/2026 |
-| `1.3.1` | #13 | 7,3 | 5 (cả gói) | 1 (phần còn 2h) | 24/12/2026 | Đang mở |
+| `1.3.1` | #13 | 7,3 | 5 (cả gói) | 2 (phần còn 2h) | 24/12/2026 | Đang mở |
 
-Ngày Gantt kết thúc = ngày bắt đầu + D. #12 dùng D = 2 là mốc trình bày đã nén, không ảnh hưởng CPM vì gói đã Done. Ngày đóng Issue lấy theo giờ Việt Nam; khi nhập Roadmap nên giữ ngày thực tế.
+Ngày Gantt ở bảng là đối chiếu lịch sử, không dùng làm ngày đóng Issue. #12 đã Done; D=2 ở lịch cũ chỉ là mốc trình bày. Với #13, lịch CPM mới dùng D=2 cho 2 giờ còn lại. Ngày đóng Issue lấy theo giờ Việt Nam; khi nhập Roadmap nên giữ ngày thực tế.
 
-### 4.5. Điểm cần nhóm trưởng chốt
+### 4.5. Đối chiếu sức chứa và phân công hỗ trợ
 
-1. **Giờ của Nam:** baseline giả định 26 giờ rảnh/tuần. Con số Nam xác nhận gần nhất (17/12/2026, Task03) là còn 6,0 giờ rảnh, tương đương 4,5 giờ tập trung; trừ 2 giờ của #13 còn khoảng 2,5 giờ. Mức 26 giờ chưa được Nam xác nhận.
-2. **Phân công hỗ trợ:** Task03 giao Nam hỗ trợ #15 (6,0h) và #16 (6,6h), còn file 03 của Task04 không dùng Nam ở #15 mà dùng ở #16, #17. Cần thống nhất một phương án rồi mới cập nhật Assignee.
+1. **Sức chứa của Nam:** dữ liệu Task03 được rà soát ngày 17/12 ghi 6 giờ rảnh còn lại cho toàn kỳ (4,5 giờ sau Focus Factor). Con số này không tương thích với giả định 10 giờ rảnh/tuần đang được dùng trong một số dòng lập lịch Task04. Do đó, Capacity nhóm 453,89 giờ là kịch bản tính toán từ dữ liệu Task03, chưa thể dùng thay cho xác nhận lịch cá nhân của Nam.
+2. **Phân công hỗ trợ:** Task03 đã phân Nam hỗ trợ #15 (6 giờ) và #16 (6,6 giờ). Task04 giữ đúng phân công đó. Không chuyển Nam sang #17; nếu nhóm muốn đổi người hoặc giờ hỗ trợ, cần cập nhật đồng bộ Task03, RACI và GitHub Project trước khi chốt lại duration.
+3. **Việc cần làm trước khi gọi lịch là baseline khả thi:** Nam xác nhận lại phần hỗ trợ #15/#16 còn hiệu lực và số giờ có thể dành trong từng khoảng lịch; sau đó tính lại duration cá nhân và CPM nếu số liệu khác. Các thành viên khác cũng xác nhận lịch theo kế hoạch của mình.

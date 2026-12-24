@@ -1,25 +1,27 @@
 # 04. Checklist kiểm tra lịch biểu TH04
 
-**Baseline local:** 23/12/2026–09/01/2027. Đây là phương án phục hồi; GitHub Project chưa được cập nhật từ tài liệu này.
+**Cửa sổ mục tiêu:** 23/12/2026–23/03/2027 (3 tháng lịch).  
+**Forecast CPM hiện tại:** kết thúc 30/03/2027, muộn hạn 7 ngày.  
+**Trạng thái:** bộ lịch local đã dùng Capacity và phân công hỗ trợ Task03; chưa thể gọi là baseline khả thi cho đến khi nhóm chốt cách rút tối thiểu 7 ngày trên đường găng.
 
-| Mã | Tiêu chí | Kết quả | Minh chứng/vị trí |
+| Mã | Tiêu chí | Kết quả hiện tại | Minh chứng/vị trí |
 |---|---|---|---|
-| S01 | Bao phủ 26 WBS cấp 3 In-Scope. | Đạt | 01 mục 2; 03 Gantt |
-| S02 | Giữ PERT Effort, chuyển thành thời lượng lịch. | Đạt theo phương án hỗ trợ; E không bị giảm | 01 mục 1–2; 03 mục 1–2 |
-| S03 | Capacity/giờ khả dụng được nêu rõ. | Có giả định 26h rảnh/người/tuần, FF 0,75; cần nhóm thực hiện đúng lịch | 02 mục 1; 03 mục 1 |
-| S04 | PDM có quan hệ, lý do và không có vòng lặp. | Đạt trong baseline; #24/#28 dùng fast-track SS/FF có điều kiện | 01 mục 2–3; 02 mục 3 |
-| S05 | ES/EF/LS/LF/TF/FF tính cho mạng còn lại. | Đạt | 02 mục 2 |
-| S06 | Đường găng được đánh dấu. | Đạt | 02 mục 2–3; 03 mục 1 |
-| S07 | Mermaid Gantt khớp ngày và duration CPM. | Đạt cho phần phục hồi đến 09/01 | 03 mục 1 |
-| S08 | Có fast tracking/crashing và rủi ro. | Đạt ở mức phương án | 03 mục 2 và 4 |
-| S09 | Có Start/Target date và label cho 26 Issue. | Đã chuẩn bị local; cần nhập thủ công | 03 mục 3 |
-| S10 | Due date Milestone và ảnh Roadmap đã đồng bộ. | Chưa: cần nhập Project và chụp `images/roadmap_baseline.png` | 03 mục 5 |
-| S11 | #11/#12 Done, #13 còn 2h. | Đạt theo thông tin PM; Demand còn lại 200,3h | 01 mục 1; 02 mục 1 |
+| S01 | Bao phủ 26 WBS cấp 3 In-Scope. | Đạt; 11 WBS đã Done, 15 WBS còn lại trong CPM. | 01 mục 2; 03 mục 1 |
+| S02 | Giữ PERT Effort và đổi sang Duration có căn cứ. | Giữ nguyên PERT; D đã quy đổi từ Capacity Task03 và phần hỗ trợ 42,4h. | 01 mục 1–2; 02 mục 1–2 |
+| S03 | Nêu Capacity và giả định nguồn lực. | Đạt theo kế hoạch: 47,07h rảnh/tuần × FF 0,75 × 90/7 = 453,89h; giờ thực tế từng tuần chưa được xác nhận. | 02 mục 1; 03 mục 1 |
+| S04 | PDM có quan hệ, lý do và không có vòng lặp. | Đạt theo mạng hiện tại; #24/#28 có SS/FF cần kiểm soát rework. | 01 mục 2–3; 02 mục 3 |
+| S05 | Tính ES/EF/LS/LF/TF/FF. | Đạt theo forecast kết thúc ngày 30/03. | 02 mục 2 |
+| S06 | Xác định và đánh dấu đường găng. | Đạt theo CPM hiện tại; các Issue găng được liệt kê ở 02 và 03. | 02 mục 2–3; 03 mục 1 |
+| S07 | Gantt khớp CPM và thời hạn 3 tháng. | Gantt khớp forecast CPM; forecast trễ hạn 3 tháng 7 ngày. Chưa đạt hạn mục tiêu. | 03 mục 1 |
+| S08 | Nêu Fast Tracking/Crashing và rủi ro. | Có Fast Tracking; cần nhóm chốt biện pháp rút ít nhất 7 ngày, không giảm PERT E. | 03 mục 4 |
+| S09 | Chuẩn bị Start/Target date và label cho Issue. | Có bảng forecast local; chưa nhập lên Project vì forecast đang vượt hạn. | 03 mục 3 |
+| S10 | Cập nhật Milestone due date và ảnh Roadmap. | Chưa đồng bộ; cần chốt lịch khả thi rồi cập nhật Project và lưu ảnh `images/roadmap_baseline.png`. | 03 mục 3 và 5 |
+| S11 | Phản ánh đúng trạng thái đã làm. | #11/#12 Done; #13 còn 2h theo thông tin hiện có; Demand còn lại 200,3h. | 01 mục 1; 02 mục 1 |
 
-## Việc còn lại trên GitHub Project
+## Việc cần chốt trước khi đồng bộ GitHub Project
 
-1. Nhập Start date/Target date theo bảng 03; giữ ngày thực tế của Issue đã Done nếu Project đã ghi ngày thực tế khác.
-2. Gắn label `critical-path` cho #15, #16, #17, #18, #19, #20, #21, #22, #24, #26, #27, #28.
-3. Cập nhật due date Milestone theo bảng 03.
-4. Chụp Roadmap đã cập nhật vào `images/roadmap_baseline.png`.
-5. Nếu không đảm bảo 26 giờ rảnh/người/tuần hoặc đội hình hỗ trợ, tính lại lịch trước khi coi đây là baseline khả thi.
+1. Nhóm xác nhận biện pháp rút tối thiểu 7 ngày từ đường găng mà không giảm PERT E; ghi rõ WBS, người hỗ trợ, phần effort, quan hệ mới và rủi ro.
+2. Tính lại D, ES/EF/LS/LF/float và Mermaid Gantt sau khi chốt biện pháp; bảo đảm forecast kết thúc không muộn hơn 23/03/2027.
+3. Xác nhận Capacity theo lịch từng tuần. Capacity 453,89h hiện là quy đổi từ giả định Task03, không phải cam kết thực tế của từng thành viên.
+4. Khi lịch đạt hạn, nhập Start date/Target date cho 26 Issue, gắn `critical-path` cho đúng các Issue găng, cập nhật due date Milestone và chụp Roadmap thật vào `projects/01-nckh/04-lich-bieu-va-duong-gang/images/roadmap_baseline.png`.
+5. Giữ ngày thực tế của Issue đã Done; không ghi đè bằng ngày forecast.
