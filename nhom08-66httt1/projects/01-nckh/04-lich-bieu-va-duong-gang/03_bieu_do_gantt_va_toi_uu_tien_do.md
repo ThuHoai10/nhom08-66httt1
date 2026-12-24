@@ -143,14 +143,13 @@ Các ngày trong bảng là forecast CPM, hiện kết thúc sau hạn 3 tháng 
 | `1.4 Prototype AI` | `2027-03-02` forecast |
 | `1.5 Kiểm thử và bàn giao` | `2027-03-30` forecast; hạn 3 tháng `2027-03-23` |
 
-### 3.2 Điều kiện cập nhật Roadmap khi xảy ra trễ 7 ngày
+### 3.2 Điều kiện cập nhật Roadmap theo hạn 3 tháng
 
 | Trạng thái | Due date `1.5 Kiểm thử và bàn giao` | Cách xử lý |
 |---|---|---|
-| Baseline hiện hành | **09/01/2027** | Giữ lịch, áp dụng Fast Tracking có điều kiện. |
-| Nếu lịch thật trễ 7 ngày | **16/01/2027** | Cập nhật milestone tạm thời, ghi rõ nguyên nhân và ngày trễ. |
-| Sau Fast Tracking 7 ngày | **09/01/2027** | Giữ target ban đầu; cập nhật quan hệ SS/FF và ghi rework risk. |
-| Nếu chỉ dùng Crashing 4 ngày | **12/01/2027** | Chưa đủ để giữ 09/01; cần thêm Fast Tracking hoặc điều chỉnh phạm vi. |
+| Forecast CPM hiện tại | **30/03/2027** | Chậm 7 ngày so với mục tiêu 23/03; chưa nhập làm baseline đã duyệt. |
+| Sau khi nhóm chốt nén tối thiểu 7 ngày | Tối đa **23/03/2027** | Chạy lại CPM trước, rồi đồng bộ ngày Issue và milestone. |
+| Nếu chưa có phương án nén khả thi | Chưa chốt | Ghi rõ rủi ro trễ và xin quyết định về nguồn lực/phạm vi/hạn; không tự sửa ngày để khớp mục tiêu. |
 
 Khi cập nhật Project, không ghi Duration D vào trường Estimate. Estimate vẫn là PERT Effort; chỉ cập nhật Start date, Target date, trạng thái và quan hệ/rework risk trong ghi chú hoặc Issue.
 
