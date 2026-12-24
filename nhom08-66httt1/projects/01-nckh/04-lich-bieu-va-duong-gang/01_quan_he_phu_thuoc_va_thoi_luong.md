@@ -24,9 +24,9 @@
 | `1.1.7` | [#8](https://github.com/ThuHoai10/nhom08-66httt1/issues/8) | Lập kế hoạch mốc, phân công, rủi ro và backlog dự án | Nguyễn Thị Thu Hoài | Nguyễn Thị Thu Hoài | 33 | Đã Done | 2 | `1.1.5` FS+0d | Backlog/mốc/phân công cần WBS và RACI; 5 người dự các buổi lập kế hoạch. |
 | `1.2.1` | [#9](https://github.com/ThuHoai10/nhom08-66httt1/issues/9) | Tổng hợp tài liệu nghiên cứu và giải pháp AI hỗ trợ giáo viên | Nguyễn Hải Nam | Nguyễn Hải Nam | 9,3 | Đã Done | 6 | `1.1.3` FS+0d | Nghiên cứu theo vấn đề và phạm vi đã xác định. |
 | `1.2.2` | [#10](https://github.com/ThuHoai10/nhom08-66httt1/issues/10) | Khảo sát nhu cầu và khó khăn của giáo viên phổ thông | Nguyễn Hải Nam | Nguyễn Hải Nam | 12,7 | Đã Done | 9 | `1.1.2` FS+0d | Câu hỏi khảo sát cần bối cảnh, mục tiêu và đối tượng. |
-| `1.2.3` | [#11](https://github.com/ThuHoai10/nhom08-66httt1/issues/11) | Đặc tả yêu cầu chức năng và phi chức năng có truy vết | Nguyễn Hải Nam | Nguyễn Hải Nam | 12,3 | Đã Done | 8 | `1.2.1` FS+0d, `1.2.2` FS+0d | Đặc tả cần kết quả nghiên cứu và khảo sát. |
-| `1.2.4` | [#12](https://github.com/ThuHoai10/nhom08-66httt1/issues/12) | Chốt yêu cầu đầu vào, đầu ra và ranh giới dữ liệu giáo viên | Nguyễn Hải Nam | Nguyễn Hải Nam | 6,3 | Đã Done | 2 | `1.2.3` FS+0d | Chốt dữ liệu theo yêu cầu truy vết. |
-| `1.3.1` | [#13](https://github.com/ThuHoai10/nhom08-66httt1/issues/13) | Mô tả luồng giáo viên tạo kế hoạch bài dạy, bài giảng và hoạt động | Nguyễn Hải Nam | Nguyễn Hải Nam | 7,3 | Theo đội hình file 03 | 1 | `1.2.4` FS+0d | Luồng bám yêu cầu và ranh giới dữ liệu. |
+| `1.2.3` | [#11](https://github.com/ThuHoai10/nhom08-66httt1/issues/11) | Đặc tả yêu cầu chức năng và phi chức năng có truy vết | Nguyễn Hải Nam | Nguyễn Hải Nam | 12,3 | Đã Done | 8 | `1.2.1` FS+0d, `1.2.2` FS+0d | Bản chốt đặc tả cần kết quả nghiên cứu (#9) và khảo sát giáo viên (#10); mức ưu tiên được đối chiếu theo khảo sát. |
+| `1.2.4` | [#12](https://github.com/ThuHoai10/nhom08-66httt1/issues/12) | Chốt yêu cầu đầu vào, đầu ra và ranh giới dữ liệu giáo viên | Nguyễn Hải Nam | Nguyễn Hải Nam | 6,3 | Đã Done | 2 | `1.2.3` FS+0d | Trường đầu vào/đầu ra và ranh giới dữ liệu được truy vết theo mã yêu cầu FR/NFR của #11 nên #11 phải có trước. |
+| `1.3.1` | [#13](https://github.com/ThuHoai10/nhom08-66httt1/issues/13) | Mô tả luồng giáo viên tạo kế hoạch bài dạy, bài giảng và hoạt động | Nguyễn Hải Nam | Nguyễn Hải Nam | 7,3 | Theo đội hình file 03 | 1 | `1.2.4` FS+0d | Ba luồng dùng đúng trường đầu vào/đầu ra và ranh giới dữ liệu của #12; yêu cầu của #11 đã đến qua #12 nên không cần thêm cạnh trực tiếp. |
 | `1.3.2` | [#14](https://github.com/ThuHoai10/nhom08-66httt1/issues/14) | Thiết kế wireframe responsive cho màn hình nhập và kết quả AI | Nguyễn Lê Anh Vũ | Nguyễn Lê Anh Vũ | 12,3 | Theo đội hình file 03 | 2 | `1.2.3`, `1.2.4`, `1.3.1` FS+0d | Thiết kế giao diện cần yêu cầu, đầu ra dữ liệu và luồng giáo viên đã xác định; wireframe có thể bắt đầu khi #11/#12 ổn định. |
 | `1.3.3` | [#15](https://github.com/ThuHoai10/nhom08-66httt1/issues/15) | Lập sơ đồ chức năng và mô hình dữ liệu/luồng xử lý | Dương Việt Anh | Dương Việt Anh + 1 người hỗ trợ | 10,2 | Theo đội hình file 03 | 1 | `1.2.4` FS+0d | Sơ đồ chức năng/dữ liệu dựa trên yêu cầu truy vết. |
 | `1.3.4` | [#16](https://github.com/ThuHoai10/nhom08-66httt1/issues/16) | Đề xuất và xác nhận kiến trúc Web, tích hợp AI và công nghệ | Dương Việt Anh | Dương Việt Anh + 1 người hỗ trợ | 10,3 | Theo đội hình file 03 | 2 | `1.3.3` FS+0d | Kiến trúc cần mô hình chức năng, dữ liệu và giao tiếp. |
@@ -49,3 +49,54 @@
 - #24 bắt đầu test design song song với #22 sau khi #19–#21 và #23 có đầu ra ổn định; kết thúc không sớm hơn #22 (SS+0/FF+0). Nếu chưa đủ hợp đồng giao diện/API thì chuyển về FS và tính lại.
 - #28 bắt đầu soạn báo cáo khi #26 đang kiểm thử; bản bàn giao cuối chờ kết quả #27 (SS+0 với #26, FF+0 với #27). Đây là fast-track có rủi ro chỉnh sửa tài liệu.
 - Issue cũ #4 và #25 không thuộc 26 WBS hiện hành, không đưa vào lịch.
+
+## 4. Kết quả rà PDM nhánh nghiên cứu, yêu cầu (`1.1.2–1.3.1`)
+
+**Người rà:** Nguyễn Hải Nam (BA). **Ngày rà:** 24/12/2026. **Phạm vi:** #2, #6, #9–#13.
+
+### 4.1. Quan hệ phụ thuộc
+
+| Quan hệ | Đầu ra được bàn giao | Kết luận |
+|---|---|---|
+| `1.1.1` → `1.1.2` | Kho và danh sách thành viên đã kiểm tra | Giữ FS+0 |
+| `1.1.2` → `1.1.3` | Bối cảnh, mục tiêu SMART, bên liên quan | Giữ FS+0 |
+| `1.1.3` → `1.2.1` | Phạm vi ba luồng AI để giới hạn nội dung nghiên cứu | Giữ FS+0 |
+| `1.1.2` → `1.2.2` | Đối tượng và mục tiêu để soạn câu hỏi khảo sát | Giữ FS+0; chạy song song với `1.1.3`, `1.2.1` |
+| `1.2.1`, `1.2.2` → `1.2.3` | Kết quả nghiên cứu và khảo sát | Giữ FS+0 cho bản chốt; thực tế có làm gối đầu, xem 4.2 |
+| `1.2.3` → `1.2.4` | Danh mục yêu cầu có mã FR/NFR | Giữ FS+0, không đảo chiều |
+| `1.2.4` → `1.3.1` | Trường đầu vào/đầu ra, ranh giới dữ liệu | Giữ FS+0 |
+
+Nhánh này không có vòng lặp, không có nút mồ côi và không phải thêm hay bỏ cạnh nào.
+
+### 4.2. Giải trình #11 và #12
+
+- **Vì sao #12 đóng trước #11:** bản đặc tả đầu tiên của #11 (commit `d7f6e7a`) và tài liệu #12 (commit `575262f`) cùng được đưa lên ngày 10/12/2026. #12 chỉ cần danh mục mã yêu cầu của #11, không cần chờ nhóm xác nhận mức ưu tiên MoSCoW. Vì vậy trạng thái trên Project không mâu thuẫn với cạnh `1.2.3 → 1.2.4`.
+- **Khảo sát về sau bản nháp đặc tả:** #11 được soạn nháp ngày 10/12, còn kết quả khảo sát #10 được tổng hợp và đối chiếu vào đặc tả ngày 15/12 (commit `ff91779`). Khảo sát không phát sinh yêu cầu mới, chỉ đề xuất nâng `FR-ED-05` lên Must. Đây là làm gối đầu khi thực hiện; mạng kế hoạch vẫn giữ FS.
+- **Trạng thái #11:** lịch dùng Done theo xác nhận của nhóm trưởng. Tại ngày rà, Issue #11 trên GitHub **vẫn mở**; cần đóng Issue để khớp với baseline.
+
+### 4.3. Phần còn lại của #13
+
+- Tài liệu ba luồng giáo viên đã có, đã tự rà soát và gửi Tech Lead duyệt ngày 15/12/2026; Issue đang mở, chưa có góp ý.
+- Giữ **2 giờ** còn lại và D = 1 ngày như baseline. Demand 200,3 giờ không thay đổi.
+- Theo CPM, #13 có TF = 2, FF = 0: phải xong muộn nhất cuối ngày **25/12/2026**. Chậm hơn mức này sẽ đẩy #14 rồi #18 trên đường găng, nên cần Tech Lead duyệt trước hạn đó.
+
+### 4.4. Kiểm tra thời lượng và ngày
+
+Kiểm lại `D = ceil(E / 10,95 × 7)` theo công suất 10,95 giờ tập trung/tuần đã dùng ở bản lịch 22/12:
+
+| WBS | Issue | E (h) | D tính lại | D trong bảng | Gantt lịch sử kết thúc | Issue đóng thực tế |
+|---|---:|---:|---:|---:|---|---|
+| `1.1.2` | #2 | 8,3 | 6 | 6 | 02/12/2026 | 10/12/2026 |
+| `1.1.3` | #6 | 9,2 | 6 | 6 | 08/12/2026 | 10/12/2026 |
+| `1.2.1` | #9 | 9,3 | 6 | 6 | 14/12/2026 | 12/12/2026 |
+| `1.2.2` | #10 | 12,7 | 9 | 9 | 11/12/2026 | 16/12/2026 |
+| `1.2.3` | #11 | 12,3 | 8 | 8 | 22/12/2026 | Đang mở |
+| `1.2.4` | #12 | 6,3 | 5 | 2 | 24/12/2026 | 15/12/2026 |
+| `1.3.1` | #13 | 7,3 | 5 (cả gói) | 1 (phần còn 2h) | 24/12/2026 | Đang mở |
+
+Ngày Gantt kết thúc = ngày bắt đầu + D. #12 dùng D = 2 là mốc trình bày đã nén, không ảnh hưởng CPM vì gói đã Done. Ngày đóng Issue lấy theo giờ Việt Nam; khi nhập Roadmap nên giữ ngày thực tế.
+
+### 4.5. Điểm cần nhóm trưởng chốt
+
+1. **Giờ của Nam:** baseline giả định 26 giờ rảnh/tuần. Con số Nam xác nhận gần nhất (17/12/2026, Task03) là còn 6,0 giờ rảnh, tương đương 4,5 giờ tập trung; trừ 2 giờ của #13 còn khoảng 2,5 giờ. Mức 26 giờ chưa được Nam xác nhận.
+2. **Phân công hỗ trợ:** Task03 giao Nam hỗ trợ #15 (6,0h) và #16 (6,6h), còn file 03 của Task04 không dùng Nam ở #15 mà dùng ở #16, #17. Cần thống nhất một phương án rồi mới cập nhật Assignee.
