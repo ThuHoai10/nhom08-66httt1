@@ -77,3 +77,50 @@ flowchart LR
 ```
 
 #1–#12 là các cổng đầu vào đã hoàn tất. #14 còn tiền nhiệm #11/#12/#13; hai tiền nhiệm đầu đã Done, nên sơ đồ phục hồi chỉ vẽ #13. CPM vượt hạn 3 tháng 7 ngày; chưa chốt biện pháp nén.
+
+## 4. Rà soát PDM kỹ thuật, xác nhận lag SS/FF và kiểm toán CPM (Tech Lead — Dương Việt Anh, 25/12/2026)
+
+### 4.1. Rà soát PDM kỹ thuật WBS `1.3.2–1.4.7` (#14–#23)
+
+| WBS / Issue | Tiền nhiệm trong forecast 3 tháng | Đánh giá kỹ thuật |
+|---|---|---|
+| `1.3.2` (#14) | `1.2.3`, `1.2.4`, `1.3.1` (chỉ còn `#13` chưa Done) | **Hợp lệ:** wireframe cần yêu cầu, ranh giới dữ liệu và luồng giáo viên; có `TF = FF = 16d`, không chặn `#17`. |
+| `1.3.3` (#15) | `1.2.4` (đã Done) | **Hợp lệ:** mô hình chức năng/dữ liệu là đầu vào bắt buộc cho kiến trúc `#16`. |
+| `1.3.4` (#16) | `1.3.3` | **Hợp lệ:** kiến trúc cần mô hình chức năng, dữ liệu và luồng xử lý. |
+| `1.4.1` (#17) | `1.3.4` | **Hợp lệ:** scaffold cần stack và ranh giới tích hợp đã xác nhận; nút găng kỹ thuật (`TF = 0`). |
+| `1.4.2` (#18) | `1.3.2`, `1.4.1` | **Hợp lệ:** UI cần đồng thời wireframe và scaffold; nút găng có `σ_E = 3,0h` cao nhất nhánh xây dựng. |
+| `1.4.3` (#19) | `1.3.1`, `1.4.2` | **Hợp lệ có điều kiện:** dùng API contract/mock schema ổn định để không phải chờ AI thật (`#23`); `TF = FF = 1d`. |
+| `1.4.4` (#20) | `1.3.1`, `1.4.2` | **Hợp lệ có điều kiện (cảnh báo tải):** dùng chung AI client/mock contract; đang trùng người (`VA`) với `#21` trong cùng cửa sổ `[44, 57)`. |
+| `1.4.5` (#21) | `1.3.1`, `1.4.2` | **Hợp lệ có điều kiện (cảnh báo tải):** tương tự `#20`; không thể chạy song song trên cùng 1 người (`VA`) mà không quá tải. |
+| `1.4.6` (#22) | `1.4.3`, `1.4.4`, `1.4.5` | **Hợp lệ:** CRUD cần đủ 3 nhánh tạo bản nháp có contract thống nhất. |
+| `1.4.7` (#23) | `1.4.1`, `1.3.4` | **Hợp lệ (cạnh dư nhẹ):** `#16 → #23` bắc cầu qua `#17`. Chạy song song `#18` chỉ khả thi khi các luồng dùng wrapper/mock và contract ổn định. |
+
+### 4.2. Kiểm toán số học, xác nhận lag `SS+0/FF+0` và đường găng (`D_CP = 98 ngày`)
+
+- **Kiểm toán `D` (15 WBS còn lại):** toàn bộ giá trị `D` ở bảng 01/02 khớp chính xác `ceil(max(E_R / eff_R, E_sup / eff_sup))` với `eff = giờ rảnh/tuần × 0,75 / 7` theo Task03 (`Hoài 8h`, `Nam 10h`, `VA 9,73h`, `Vân 8h`, `Vũ 11,34h`).
+- **Kiểm toán `ES/EF/LS/LF/TF/FF`:** toàn bộ 15 dòng thỏa `EF = ES + D`, `LS = LF − D`, `TF = LS − ES = LF − EF`, `0 ≤ FF ≤ TF`.
+- **Xác nhận lag `SS+0/FF+0` (trả lời yêu cầu PM ở mục 2.1):**
+  - `SS+0` là bất đẳng thức `ES(sau) ≥ ES(trước) + 0`, **không** ép hai gói phải bắt đầu cùng ngày khi ràng buộc `FF+0` kéo muộn để tránh dở dang đầu việc.
+  - `#22 → #24`: `ES(#24) = max(ES(#22)=57, EF(#22)−D(#24)=70−11=59) = 59`, `EF(#24) = 70`. **Không sai lệch**, không cần đổi mô tả thành `SS+2`.
+  - `#26/#27 → #28`: `ES(#28) = max(ES(#26)=70, EF(#27)−D(#28)=98−17=81) = 81`, `EF(#28) = 98`. **Không sai lệch**, không cần đổi mô tả thành `SS+11`.
+  - Điều kiện kỹ thuật: chỉ áp dụng `SS+0/FF+0` khi API contract/mock schema và các đầu ra trung gian được đóng băng trước khi chạy song song; nếu không phải chuyển về `FS` và chạy lại CPM.
+- **Đường găng & hạn 3 tháng:** `D_CP = 98 ngày lịch` (`23/12/2026` → hết ngày `30/03/2027`; nửa mở `EF = 31/03/2027`), vượt hạn `23/03/2027` (`90 ngày`) đúng **7 ngày**. Nhánh găng: `#15 → #16 → #17 → #18 → (#20, #21) → #22 → #24 → #26 → (#27, #28)` (`#19` có `TF = 1`, `#13/#14` có `TF = 16`, `#23` có `TF = 23`; hạn duyệt `#13` theo forecast là ngày thứ 18: hết `09/01/2027` / nửa mở `10/01/2027`).
+- **Độ nhạy cạnh `#23 → #19/#20/#21`:** nếu dùng AI thật thay vì mock, `D_CP` vẫn `98 ngày` (`EF(#23) = 36 < EF(#18) = 44`), nhưng `TF/FF` của `#23` giảm từ `23` xuống `8 ngày` (vẫn không găng).
+- **Cảnh báo 3 xung đột quá tải cá nhân (cần xử lý trước khi chốt thành Schedule Baseline):**
+  1. **Nghiêm trọng — Dương Việt Anh (`#20` + `#21`, `[44, 57)`):** cả hai gói đều chỉ gán cho `VA` (`12,7h + 12,7h = 25,4h`) trong 13 ngày, nhưng quỹ giờ `VA` chỉ có `13,55h` (**187,4% tải, thiếu `11,85h`**). Nếu tách tuần tự `#20 → #21`, `D_CP` tăng từ `98` lên **`111 ngày`** (kết thúc `12/04/2027`, trễ **20 ngày**). Cần chuyển bớt 1 gói hoặc bổ sung người hỗ trợ.
+  2. **Nguyễn Hải Nam (`#13` + `#15`, `[0, 2)`):** `2,0h/ngày` vs capacity `1,07h/ngày` (**186,7%**; tính cả `[0, 6)`: `8,0h` vs `6,43h` = **124,4%**). Ngoài ra Task03 ghi Nam chỉ còn `6h` rảnh toàn kỳ (mâu thuẫn `10h/tuần`).
+  3. **Nguyễn Cẩm Vân (`#22` + `#24`, `[59, 70)`):** `1,08h/ngày` vs capacity `0,86h/ngày` (**125,6%**; tính cả `[57, 70)`: `12,3h` vs `11,14h` = **110,4%**).
+
+### 4.3. Kiểm toán PERT–CPM (`σ_CP`, `Z`) trên đường nối tiếp 8 nút (`ΣD = 98 ngày`)
+
+Đối chiếu đường nối tiếp đại diện `#15 → #16 → #17 → #18 → #20 → #22 → #26 → #27` (không cộng `#24` để tránh đếm trùng cửa sổ chồng lấn với `#22`), hạn `T_s = 90 ngày` (`23/03/2027`):
+
+| Phương pháp quy đổi `σ_D` | `Σσ²_D` | `σ_CP` (ngày) | `Z = (90 − 98) / σ_CP` | `P(T ≤ 90d)` |
+|---|---:|---:|---:|---:|
+| **Tuyến tính theo PM (mục 2.1):** `D_i × σ_Ei / E_i` | `30,81` | `5,55` | `-1,44` | **7,5%** |
+| **Theo tốc độ người quyết định `D` (cận bảo thủ):** `σ_Ei / eff_driver` | `32,25` | `5,68` | `-1,41` | **7,9%** |
+| **Theo tỷ trọng người quyết định `D`:** `σ_Ei × share_driver / eff_driver` | `28,03` | `5,29` | `-1,51` | **6,5%** |
+
+- **Xác nhận mục 2.1:** số liệu `σ_CP ≈ 5,55 ngày`, `Z ≈ -1,44`, `P ≈ 7,5%` của PM tính **chính xác** theo công thức xấp xỉ tuyến tính trên 8 nút nối tiếp.
+- **Kịch bản nếu tách tuần tự `#20 → #21` (`D_CP = 111 ngày`):** cộng thêm phương sai `#21` (`4,19`) cho `Σσ²_D = 35,01` (tính chưa làm tròn trước khi cộng), `σ_CP = 5,92 ngày`, `Z = (90 − 111) / 5,92 = -3,55`, xác suất đạt hạn **≈ 0,02%**.
+- **Kết luận kỹ thuật:** tất cả phương pháp đều xác nhận lịch hiện tại **chưa khả thi đạt hạn `23/03/2027`** nếu chưa xử lý đồng thời quá tải `#20/#21`, `#13/#15`, `#22/#24` và rút tối thiểu 7 ngày trên đường găng (chưa kể phần trễ nếu phát sinh rework từ `SS/FF`).
