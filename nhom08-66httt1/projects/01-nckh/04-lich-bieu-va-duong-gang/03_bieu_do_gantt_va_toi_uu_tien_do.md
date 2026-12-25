@@ -179,4 +179,4 @@ Với các phần tách trên, CPM tính lại kết thúc hết ngày thứ **8
 
 ## 5. Bằng chứng Roadmap
 
-Minh chứng Project cũ nằm trong `images/`: `road_map01.png`, `road_map02.png`, `table.png` và `table1.png`. Do Roadmap vừa được cập nhật ngày 26/12/2026, cần thay các ảnh này bằng ảnh chụp Roadmap/Table mới để minh chứng đúng lịch, Assignee, label và Milestone hiện tại.
+Ảnh minh chứng Roadmap/Table được lưu trong `images/`: `road_map01.png`, `road_map02.png`, `table.png` và `table1.png`. Trạng thái ngày, Assignee, label và Milestone được đối chiếu trực tiếp trên GitHub Project ngày 26/12/2026.
