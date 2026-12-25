@@ -1,6 +1,6 @@
 # 01. Cơ cấu và năng lực nguồn lực
 
-> **Trạng thái:** Báo cáo dùng **12 tuần kế hoạch** làm quy ước xấp xỉ cho yêu cầu hoàn thành trong khoảng 3 tháng; đây chưa phải phép tính theo ngày bắt đầu/kết thúc lịch cụ thể. Với quy ước này, Capacity hiệu dụng kế hoạch của nhóm là **423,63 giờ**, cao hơn Demand PERT **328,5 giờ** 95,13 giờ (khoảng 28,9%). Giờ rảnh/tuần dưới đây là **giả định lập kế hoạch**, chưa phải xác nhận khả dụng thực tế của cả năm thành viên; riêng mức của Việt Anh và Anh Vũ được đặt để Capacity kế hoạch không thấp hơn Demand đang gán. Nhóm đã thống nhất phân công 42,4 giờ hỗ trợ trong 7 WBS; chi tiết ở tệp `03`. Đối chiếu WBS với Task01 và ma trận Task02 tại [`02_bang_anh_xa_wbs_issues.md`](../02-github-projects/02_bang_anh_xa_wbs_issues.md).
+> **Trạng thái:** Báo cáo dùng **12 tuần kế hoạch** làm quy ước xấp xỉ cho yêu cầu hoàn thành trong khoảng 3 tháng; đây chưa phải phép tính theo lịch cụ thể. Capacity hiệu dụng kế hoạch của nhóm là **423,63 giờ**, cao hơn Demand PERT **328,5 giờ** 95,13 giờ. Giờ rảnh/tuần là giả định lập kế hoạch. Phương án Task04 phân công **64,55 giờ hỗ trợ qua 12 WBS**, chia từ E hiện có; chi tiết tại tệp `03`. Đối chiếu WBS với Task01 và ma trận Task02 tại [`02_bang_anh_xa_wbs_issues.md`](../02-github-projects/02_bang_anh_xa_wbs_issues.md).
 
 ## 1. Cơ cấu nguồn lực (RBS)
 
@@ -84,7 +84,7 @@ Thang tham chiếu: 1 = mới làm quen; 2 = cần hướng dẫn; 3 = làm vi�
 | Kiểm thử và đánh giá chất lượng tập trung ở QA/Risk | `1.5.1`–`1.5.3` | Nguyễn Hải Nam (**đã đồng ý**, 15/12/2026) và Nguyễn Lê Anh Vũ (**đã đồng ý**, 17/12/2026) | QA hướng dẫn cách chạy test case; BA/Dev chạy hồi quy theo checklist, Vân giữ quyền tổng hợp và kết luận QA. |
 | Điều phối và quyết định quản lý tập trung ở PM | `1.1.2`, `1.1.7` và các quyết định phạm vi | Nguyễn Hải Nam hỗ trợ ghi biên bản/trạng thái (**đã đồng ý**, 15/12/2026) | Duy trì log quyết định, mốc và người thay thế khi PM bận; vấn đề phạm vi vẫn theo thẩm quyền RACI/Task01. |
 
-Các hướng dự phòng trong ma trận kỹ năng vẫn là đề xuất theo vai trò. Riêng phần hỗ trợ 42,4 giờ qua 7 WBS đã được nhóm thống nhất và trình bày tại tệp `03`; R của mỗi WBS vẫn giữ trách nhiệm chính. PM cần đồng bộ người hỗ trợ vào Project và ghi nhận lịch thực hiện.
+Các hướng dự phòng trong ma trận kỹ năng vẫn là đề xuất theo vai trò. Phương án Task04 phân công 64,55 giờ hỗ trợ qua 12 WBS được trình bày tại tệp `03`; R của mỗi WBS vẫn giữ trách nhiệm nghiệm thu. PM đồng bộ người hỗ trợ và lịch Issue trên Project.
 
 ## 4. Công việc phối hợp và nguồn lực phi nhân lực
 

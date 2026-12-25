@@ -4,15 +4,15 @@
 
 ## 1. Baseline phục hồi
 
-Cửa sổ kế hoạch phục hồi là **23/12/2026–23/03/2027**. #11 và #12 đã Done; #13 còn 2h. Demand còn lại **200,3h**. Capacity kế hoạch kế thừa Task03 là `47,07 giờ rảnh/tuần × 0,75 × 90/7 = 453,89h`; utilization tổng thể trên Demand còn lại là **44,1%**. Đây là Capacity theo kịch bản Task03, chưa phải giờ rảnh thực tế đã xác nhận.
+Cửa sổ kế hoạch là **23/12/2026–23/03/2027**. #11 và #12 đã Done; #13 còn 2h. Demand còn lại **200,3h**. Capacity kế hoạch kế thừa Task03 là `47,07 giờ rảnh/tuần × 0,75 × 90/7 = 453,89h`; việc chia hỗ trợ 64,55h không làm tăng tổng PERT. Đây là Capacity theo kịch bản Task03.
 
-Khi quy đổi Effort theo Capacity từng người R và phần hỗ trợ 42,4h đã thống nhất, CPM dự báo hoàn thành **30/03/2027**, muộn hạn ba tháng **7 ngày**. Tổng Capacity dư không xóa được nút thắt do các công việc nối tiếp và phân công R. Chưa coi đây là baseline khả thi trước khi chốt cách rút ít nhất 7 ngày mà không giảm PERT E.
+Khi quy đổi Effort theo đội hình đã cân bằng, CPM dự báo hoàn thành **18/03/2027**, sớm hạn 23/03 **4 ngày**. Đây là forecast deterministic theo capacity Task03, không giảm PERT E.
 
 Ngày #1–#12 là mốc lịch sử/Project; giữ ngày thực tế nếu Project khác. Ngày #13–#28 là forecast CPM theo quan hệ và Capacity Task03. Gantt dùng ngày lịch, tính cả ngày bắt đầu và kết thúc.
 
 ```mermaid
 gantt
-  title Forecast CPM, three-month target 23/03, forecast finish 30/03/2027
+  title Resource-leveled CPM, three-month target 23/03, forecast finish 18/03/2027
   dateFormat YYYY-MM-DD
   axisFormat %d/%m
   section 1.1 Phạm vi và quản trị
@@ -31,58 +31,58 @@ gantt
   section 1.3 Phân tích thiết kế
   1.3.1 #13 Mô tả luồng giáo viên : active, t13, 2026-12-23, 2d
   1.3.2 #14 Wireframe responsive : t14, 2026-12-25, 8d
-  1.3.3 #15 Sơ đồ chức năng và mô hình dữ liệu : crit, t15, 2026-12-23, 6d
-  1.3.4 #16 Kiến trúc Web, AI và công nghệ : crit, t16, 2026-12-29, 7d
+  1.3.3 #15 Sơ đồ chức năng và mô hình dữ liệu : crit, t15, 2026-12-23, 7d
+  1.3.4 #16 Kiến trúc Web, AI và công nghệ : crit, t16, 2026-12-30, 6d
   1.4.1 #17 Dựng khung ứng dụng : crit, t17, 2027-01-05, 13d
   section 1.4 Prototype AI
-  1.4.2 #18 Giao diện nhập và hiển thị bản nháp : crit, t18, 2027-01-18, 18d
-  1.4.3 #19 Tạo bản nháp kế hoạch bài dạy : t19, 2027-02-05, 12d
-  1.4.4 #20 Tạo nội dung bản nháp bài giảng : crit, t20, 2027-02-05, 13d
-  1.4.5 #21 Gợi ý hoạt động chuyên môn : crit, t21, 2027-02-05, 13d
-  1.4.6 #22 CRUD bản nháp : crit, t22, 2027-02-18, 13d
+  1.4.2 #18 Giao diện nhập và hiển thị bản nháp : crit, t18, 2027-01-18, 15d
+  1.4.3 #19 Tạo bản nháp kế hoạch bài dạy : crit, t19, 2027-02-02, 12d
+  1.4.4 #20 Tạo nội dung bản nháp bài giảng : t20, 2027-02-02, 7d
+  1.4.5 #21 Gợi ý hoạt động chuyên môn : t21, 2027-02-02, 7d
+  1.4.6 #22 CRUD bản nháp : crit, t22, 2027-02-14, 13d
   1.4.7 #23 Tích hợp dịch vụ AI và xử lý lỗi : t23, 2027-01-18, 10d
-  1.5.1 #24 Lập bộ kiểm thử : crit, t24, 2027-02-20, 11d
+  1.5.1 #24 Lập bộ kiểm thử : crit, t24, 2027-02-16, 11d
   section 1.5 Kiểm thử và bàn giao
-  1.5.2 #26 Thực thi kiểm thử : crit, t26, 2027-03-03, 15d
-  1.5.3 #27 Đánh giá chất lượng AI : crit, t27, 2027-03-18, 13d
-  1.5.4 #28 Báo cáo, hướng dẫn, demo và bàn giao : crit, t28, 2027-03-14, 17d
+  1.5.2 #26 Thực thi kiểm thử : crit, t26, 2027-02-27, 11d
+  1.5.3 #27 Đánh giá chất lượng AI : crit, t27, 2027-03-10, 9d
+  1.5.4 #28 Báo cáo, hướng dẫn, demo và bàn giao : crit, t28, 2027-03-02, 17d
 ```
 
-**Đường găng phần còn lại:** #15 → #16 → #17 → #18 → (#20, #21) → #22 → #24 → #26 → #27/#28. Các Issue găng: **#15, #16, #17, #18, #20, #21, #22, #24, #26, #27, #28**. #19 có 1 ngày float; #23 có 23 ngày float. #27 và #28 cùng kết thúc forecast ngày 30/03; #28 soạn báo cáo song song và chờ #27 chốt kết quả (FF+0).
+**Đường găng phần còn lại:** #15 → #16 → #17 → #18 → #19 → #22 → #24 → #26 → #27/#28. Các Issue găng: **#15, #16, #17, #18, #19, #22, #24, #26, #27, #28**. #20/#21 có 5 ngày float; #23 có 19 ngày float. #27 và #28 cùng kết thúc ngày 18/03; #28 làm báo cáo song song và chờ #27 chốt kết quả (FF+0).
 
 ## 2. Đội hình thực hiện để đáp ứng D
 
-Đây là phân công hỗ trợ 42,4h đã được nhóm thống nhất tại Task03. Assignee R giữ trách nhiệm chính; người hỗ trợ cần được đồng bộ lên Project. Capacity theo tuần ở Task03 vẫn là giả định kế hoạch cho tới khi từng thành viên xác nhận lịch cụ thể.
+Đây là phương án cân bằng tải được nhóm trưởng chốt cho Task04 và đồng bộ nội dung Task03. Có **64,55h hỗ trợ qua 12 WBS**; tổng E vẫn 328,5h. R giữ trách nhiệm nghiệm thu; người hỗ trợ làm phần việc tách riêng được.
 
 | Issue | Effort còn lại | Đội hình lập lịch | Ghi chú |
 |---:|---:|---|---|
 | #13 | 2,0h | Nguyễn Hải Nam | Còn 2h review/sửa; không thay PERT E cả gói. |
 | #14 | 12,3h | Nguyễn Lê Anh Vũ + Nguyễn Cẩm Vân (3,3h) | R giữ thiết kế; Vân rà validation/testability. |
-| #15 | 10,2h | Dương Việt Anh + Nguyễn Hải Nam (6h) | Nam làm truy vết yêu cầu/mô hình; Việt Anh chốt thiết kế. |
-| #16 | 10,3h | Dương Việt Anh + Nguyễn Hải Nam (6,6h) | Nam so sánh stack/API; Việt Anh quyết định kiến trúc. |
+| #15 | 10,2h | Dương Việt Anh + Nguyễn Cẩm Vân (6h) | Vân rà checklist truy vết/yêu cầu; Việt Anh chốt thiết kế. |
+| #16 | 10,3h | Dương Việt Anh + Nguyễn Lê Anh Vũ (6,6h) | Vũ so sánh stack/API; Việt Anh quyết định kiến trúc. |
 | #17 | 12,7h | Dương Việt Anh | R thực hiện khung ứng dụng. |
-| #18 | 21,0h | Nguyễn Lê Anh Vũ | R thực hiện giao diện. |
+| #18 | 21,0h | Nguyễn Lê Anh Vũ + Nguyễn Cẩm Vân (3,3h) | Vân rà validation/testability; Vũ thực hiện giao diện. |
 | #19 | 15,7h | Nguyễn Lê Anh Vũ + Nguyễn Cẩm Vân (2h) | Vân chuẩn bị checklist đầu ra. |
-| #20 | 12,7h | Dương Việt Anh | R thực hiện luồng bài giảng. |
-| #21 | 12,7h | Dương Việt Anh | R thực hiện gợi ý hoạt động. |
-| #22 | 18,7h | Nguyễn Lê Anh Vũ + Nguyễn Cẩm Vân (3h) | Vân chuẩn bị ca kiểm thử thao tác CRUD. |
+| #20 | 12,7h | Dương Việt Anh + Nguyễn Cẩm Vân (6h) | Vân rà chất lượng/nội dung; Việt Anh tích hợp và nghiệm thu. |
+| #21 | 12,7h | Dương Việt Anh + Nguyễn Thị Thu Hoài (5,85h) | Hoài lập khung/truy vết mục tiêu; Việt Anh chốt logic. |
+| #22 | 18,7h | Nguyễn Lê Anh Vũ + Nguyễn Thị Thu Hoài (3h) | Hoài chuẩn bị checklist CRUD; Vũ triển khai/tích hợp. |
 | #23 | 16,7h | Dương Việt Anh + Nguyễn Cẩm Vân (7h) | Vân kiểm tra timeout/quota/fallback; Tech Lead giữ tích hợp. |
 | #24 | 9,3h | Nguyễn Cẩm Vân | R lập bộ test. |
-| #26 | 12,7h | Nguyễn Cẩm Vân | R thực thi test. |
-| #27 | 10,3h | Nguyễn Cẩm Vân | R đánh giá chất lượng. |
+| #26 | 12,7h | Nguyễn Cẩm Vân + Nguyễn Lê Anh Vũ (4h) | Vũ chuẩn bị minh chứng; Vân thực thi và kết luận test. |
+| #27 | 10,3h | Nguyễn Cẩm Vân + Nguyễn Lê Anh Vũ (3h) | Vũ tổng hợp lỗi/giới hạn; Vân đánh giá và chốt cải tiến. |
 | #28 | 23,0h | Nguyễn Lê Anh Vũ + Nguyễn Thị Thu Hoài (14,5h) | Hoài soát báo cáo, slide, diễn tập; Vũ giữ demo/hướng dẫn. |
 
-Capacity nhóm là 453,89h trong 90 ngày theo kịch bản Task03. Forecast CPM vượt hạn 3 tháng 7 ngày do chuỗi phụ thuộc và Capacity của các R trên các gói nối tiếp. Chưa có cơ sở ghi nhận crashing đã được nhóm thống nhất.
+Capacity nhóm là 453,89h trong 90 ngày theo kịch bản Task03. Phân công hỗ trợ giúp rút thời lượng lịch theo phần việc song song, không giảm PERT Effort. Forecast CPM sau cân bằng kết thúc 18/03/2027.
 
 ### 2.3 Đánh giá tiến độ theo mục tiêu 3 tháng
 
-Mục tiêu 3 tháng tính từ 23/12/2026 là **23/03/2027**. CPM hiện tại dự báo hoàn thành **30/03/2027**, chậm 7 ngày. Vì vậy đây là forecast cần xử lý, chưa phải baseline khả thi đã được chốt.
+Mục tiêu 3 tháng tính từ 23/12/2026 là **23/03/2027**. CPM sau cân bằng dự báo hoàn thành **18/03/2027**, còn 4 ngày dự phòng theo giả định Capacity và Fast Tracking.
 
 | Phương án | Tác động cần lượng hóa | Trạng thái |
 |---|---|---|
-| Fast Tracking | Cho phép làm song song tại các quan hệ SS/FF đã nêu trong PDM, với đầu ra trung gian và kiểm tra rework cụ thể. | Đã được mô hình hóa ở #22–#24 và #26–#28; lịch hiện tại vẫn kết thúc 30/03. |
-| Crashing | Bổ sung người/giờ cho các công việc găng, giữ nguyên PERT Effort và tính lại duration theo capacity của từng người. | Chưa có phương án giờ/người được xác nhận để ghi nhận số ngày rút. |
-| Kết hợp | Chỉ chốt sau khi nhóm xác nhận năng lực thành viên, điểm bàn giao và số ngày tiết kiệm qua CPM. | Cần xử lý ít nhất 7 ngày trên đường găng để đạt 23/03. |
+| Fast Tracking | Cho phép làm song song tại các quan hệ SS/FF, khóa contract/đầu ra trung gian và kiểm soát rework. | Được mô hình hóa ở #22–#24 và #26–#28; giữ điều kiện nghiệm thu theo từng phần. |
+| Crashing | Chia phần việc độc lập cho người hỗ trợ, giữ nguyên PERT Effort và tính lại Duration theo Capacity. | Đã phân bổ 64,55h hỗ trợ qua 12 WBS; CPM mới kết thúc 18/03. |
+| Kết hợp | Dùng hỗ trợ cho tải cá nhân và Fast Tracking cho phụ thuộc có thể gối đầu. | Lịch còn 4 ngày dự phòng; nếu quan hệ song song không giữ được, tính lại CPM. |
 
 Không lấy lại kịch bản cũ hạn 09/01/2027. Cũng không tự giảm Effort hoặc coi hỗ trợ đã thống nhất ở Task03 là bằng chứng rằng duration chắc chắn giảm; cần xác nhận tải song song và chạy lại CPM.
 
@@ -96,13 +96,13 @@ Không lấy lại kịch bản cũ hạn 09/01/2027. Cũng không tự giảm E
 
 Theo mạng hiện tại, chuỗi găng là:
 
-`#15 → #16 → #17 → #18 → (#20, #21) → #22 → #24 → #26 → #27/#28`
+`#15 → #16 → #17 → #18 → #19 → #22 → #24 → #26 → #27/#28`
 
-Các quan hệ song song được mô hình hóa gồm `#22 → #24` theo SS+0/FF+0, `#26 → #28` theo SS+0 và `#27 → #28` theo FF+0. Những quan hệ này chỉ hợp lệ nếu có thể bàn giao đầu ra từng phần; nếu không, đổi sang FS và chạy lại CPM. Dù đã đưa các quan hệ đó vào mạng, forecast hiện tại vẫn là **30/03/2027**, nên phải xác định và tính được ít nhất 7 ngày nén bổ sung trước khi đặt ngày kết thúc 23/03 làm baseline.
+Các quan hệ song song gồm `#22 → #24` theo SS+0/FF+0, `#26 → #28` theo SS+0 và `#27 → #28` theo FF+0. Chúng chỉ hợp lệ khi bàn giao đầu ra từng phần; nếu không, đổi sang FS và chạy lại CPM. Theo phương án hiện tại, forecast là **18/03/2027**; còn 4 ngày so với hạn.
 
 ## 3. Số liệu nhập vào GitHub Projects Roadmap
 
-Các ngày trong bảng là forecast CPM, kết thúc sau hạn 3 tháng 7 ngày. Theo xác nhận của nhóm trưởng, Roadmap đã đồng bộ trên GitHub Project; ngày/Estimate/Phase/Milestone được giữ theo Project, label `critical-path` đã gắn cho các Issue găng. Ngày #28 và label #15 đã được sửa ngày 24/12/2026 để khớp bảng. Đây vẫn là forecast trễ hạn, chưa phải baseline đạt mục tiêu 23/03. Estimate là PERT Effort, không nhập D thay Estimate; giữ ngày thực tế của Issue Done.
+Các ngày dưới đây là forecast CPM sau cân bằng tải, kết thúc 18/03/2027. Sau khi cập nhật Project, Start/Target Date, Assignee hỗ trợ, Estimate PERT, Phase/Milestone và label `critical-path` cần khớp bảng. Giữ ngày thực tế của Issue Done. Estimate là PERT Effort, không nhập D thay Estimate.
 
 | Issue | WBS | Start date | Target date | Label `critical-path` | Trạng thái tham chiếu |
 |---:|---|---|---|---|---|
@@ -117,21 +117,21 @@ Các ngày trong bảng là forecast CPM, kết thúc sau hạn 3 tháng 7 ngày
 | [#10](https://github.com/ThuHoai10/nhom08-66httt1/issues/10) | `1.2.2` | 2026-12-02 | 2026-12-10 | Không gắn | Done |
 | [#11](https://github.com/ThuHoai10/nhom08-66httt1/issues/11) | `1.2.3` | 2026-12-14 | 2026-12-21 | Không gắn | Done |
 | [#12](https://github.com/ThuHoai10/nhom08-66httt1/issues/12) | `1.2.4` | 2026-12-22 | 2026-12-23 | Không gắn | Done |
-| [#13](https://github.com/ThuHoai10/nhom08-66httt1/issues/13) | `1.3.1` | 2026-12-23 | 2026-12-24 | Không gắn | In Review; còn 2h |
-| [#14](https://github.com/ThuHoai10/nhom08-66httt1/issues/14) | `1.3.2` | 2026-12-25 | 2027-01-01 | Không gắn | Theo trạng thái hiện tại |
-| [#15](https://github.com/ThuHoai10/nhom08-66httt1/issues/15) | `1.3.3` | 2026-12-23 | 2026-12-28 | Gắn `critical-path` | Theo trạng thái hiện tại |
-| [#16](https://github.com/ThuHoai10/nhom08-66httt1/issues/16) | `1.3.4` | 2026-12-29 | 2027-01-04 | Gắn `critical-path` | Theo trạng thái hiện tại |
-| [#17](https://github.com/ThuHoai10/nhom08-66httt1/issues/17) | `1.4.1` | 2027-01-05 | 2027-01-17 | Gắn `critical-path` | Theo trạng thái hiện tại |
-| [#18](https://github.com/ThuHoai10/nhom08-66httt1/issues/18) | `1.4.2` | 2027-01-18 | 2027-02-04 | Gắn `critical-path` | Theo trạng thái hiện tại |
-| [#19](https://github.com/ThuHoai10/nhom08-66httt1/issues/19) | `1.4.3` | 2027-02-05 | 2027-02-16 | Không gắn | Theo trạng thái hiện tại |
-| [#20](https://github.com/ThuHoai10/nhom08-66httt1/issues/20) | `1.4.4` | 2027-02-05 | 2027-02-17 | Gắn `critical-path` | Theo trạng thái hiện tại |
-| [#21](https://github.com/ThuHoai10/nhom08-66httt1/issues/21) | `1.4.5` | 2027-02-05 | 2027-02-17 | Gắn `critical-path` | Theo trạng thái hiện tại |
-| [#22](https://github.com/ThuHoai10/nhom08-66httt1/issues/22) | `1.4.6` | 2027-02-18 | 2027-03-02 | Gắn `critical-path` | Theo trạng thái hiện tại |
-| [#23](https://github.com/ThuHoai10/nhom08-66httt1/issues/23) | `1.4.7` | 2027-01-18 | 2027-01-27 | Không gắn | Theo trạng thái hiện tại |
-| [#24](https://github.com/ThuHoai10/nhom08-66httt1/issues/24) | `1.5.1` | 2027-02-20 | 2027-03-02 | Gắn `critical-path` | Theo trạng thái hiện tại |
-| [#26](https://github.com/ThuHoai10/nhom08-66httt1/issues/26) | `1.5.2` | 2027-03-03 | 2027-03-17 | Gắn `critical-path` | Theo trạng thái hiện tại |
-| [#27](https://github.com/ThuHoai10/nhom08-66httt1/issues/27) | `1.5.3` | 2027-03-18 | 2027-03-30 | Gắn `critical-path` | Theo trạng thái hiện tại |
-| [#28](https://github.com/ThuHoai10/nhom08-66httt1/issues/28) | `1.5.4` | 2027-03-14 | 2027-03-30 | Gắn `critical-path` | Theo trạng thái hiện tại |
+| [#13](https://github.com/ThuHoai10/nhom08-66httt1/issues/13) | `1.3.1` | 2026-12-23 | 2026-12-24 | none | In Review; còn 2h |
+| [#14](https://github.com/ThuHoai10/nhom08-66httt1/issues/14) | `1.3.2` | 2026-12-25 | 2027-01-01 | none | Theo trạng thái hiện tại |
+| [#15](https://github.com/ThuHoai10/nhom08-66httt1/issues/15) | `1.3.3` | 2026-12-23 | 2026-12-29 | critical-path | Theo trạng thái hiện tại |
+| [#16](https://github.com/ThuHoai10/nhom08-66httt1/issues/16) | `1.3.4` | 2026-12-30 | 2027-01-04 | critical-path | Theo trạng thái hiện tại |
+| [#17](https://github.com/ThuHoai10/nhom08-66httt1/issues/17) | `1.4.1` | 2027-01-05 | 2027-01-17 | critical-path | Theo trạng thái hiện tại |
+| [#18](https://github.com/ThuHoai10/nhom08-66httt1/issues/18) | `1.4.2` | 2027-01-18 | 2027-02-01 | critical-path | Theo trạng thái hiện tại |
+| [#19](https://github.com/ThuHoai10/nhom08-66httt1/issues/19) | `1.4.3` | 2027-02-02 | 2027-02-13 | critical-path | Theo trạng thái hiện tại |
+| [#20](https://github.com/ThuHoai10/nhom08-66httt1/issues/20) | `1.4.4` | 2027-02-02 | 2027-02-08 | none | Theo trạng thái hiện tại |
+| [#21](https://github.com/ThuHoai10/nhom08-66httt1/issues/21) | `1.4.5` | 2027-02-02 | 2027-02-08 | none | Theo trạng thái hiện tại |
+| [#22](https://github.com/ThuHoai10/nhom08-66httt1/issues/22) | `1.4.6` | 2027-02-14 | 2027-02-26 | critical-path | Theo trạng thái hiện tại |
+| [#23](https://github.com/ThuHoai10/nhom08-66httt1/issues/23) | `1.4.7` | 2027-01-18 | 2027-01-27 | none | Theo trạng thái hiện tại |
+| [#24](https://github.com/ThuHoai10/nhom08-66httt1/issues/24) | `1.5.1` | 2027-02-16 | 2027-02-26 | critical-path | Theo trạng thái hiện tại |
+| [#26](https://github.com/ThuHoai10/nhom08-66httt1/issues/26) | `1.5.2` | 2027-02-27 | 2027-03-09 | critical-path | Theo trạng thái hiện tại |
+| [#27](https://github.com/ThuHoai10/nhom08-66httt1/issues/27) | `1.5.3` | 2027-03-10 | 2027-03-18 | critical-path | Theo trạng thái hiện tại |
+| [#28](https://github.com/ThuHoai10/nhom08-66httt1/issues/28) | `1.5.4` | 2027-03-02 | 2027-03-18 | critical-path | Theo trạng thái hiện tại |
 
 ### Due date Milestone
 
@@ -140,28 +140,43 @@ Các ngày trong bảng là forecast CPM, kết thúc sau hạn 3 tháng 7 ngày
 | `1.1 Khởi tạo và quản lý phạm vi` | `2026-12-23` |
 | `1.2 Nghiên cứu yêu cầu` | `2026-12-23` |
 | `1.3 Phân tích thiết kế` | `2027-01-04` forecast |
-| `1.4 Prototype AI` | `2027-03-02` forecast |
-| `1.5 Kiểm thử và bàn giao` | `2027-03-30` forecast; hạn mục tiêu `2027-03-23` |
+| `1.4 Prototype AI` | `2027-02-26` forecast |
+| `1.5 Kiểm thử và bàn giao` | `2027-03-18` forecast; hạn mục tiêu `2027-03-23` |
 
 ### 3.2 Điều kiện cập nhật Roadmap theo hạn 3 tháng
 
 | Trạng thái | Due date `1.5 Kiểm thử và bàn giao` | Cách xử lý |
 |---|---|---|
-| Forecast CPM hiện tại | **30/03/2027** | Chậm 7 ngày so với mục tiêu 23/03; Project đang phản ánh forecast này. |
-| Sau khi nhóm chốt nén tối thiểu 7 ngày | Tối đa **23/03/2027** | Chạy lại CPM trước, rồi đồng bộ ngày Issue và milestone. |
-| Nếu chưa có phương án nén khả thi | Chưa chốt | Ghi rõ rủi ro trễ và xin quyết định về nguồn lực/phạm vi/hạn; không tự sửa ngày để khớp mục tiêu. |
+| Forecast CPM sau cân bằng | **18/03/2027** | Còn 4 ngày dự phòng so với hạn 23/03 theo Capacity kế hoạch. |
+| Nếu Fast Tracking không giữ được | Tính lại | Chuyển các cạnh SS/FF sang FS khi thiếu đầu ra trung gian; cập nhật CPM, Issue dates và Milestone. |
+| Khi năng lực thực tế khác giả định | Tính lại | Ghi nhận giờ thực tế và cân bằng tải; không giảm PERT E để ép ngày. |
 
 Khi cập nhật Project, không ghi Duration D vào trường Estimate. Estimate vẫn là PERT Effort; chỉ cập nhật Start date, Target date, trạng thái và quan hệ/rework risk trong ghi chú hoặc Issue.
 
 ## 4. Cách nén tiến độ và điều kiện
 
-- CPM hiện forecast hoàn thành **30/03/2027**, vượt hạn 3 tháng **7 ngày**. Nhóm cần xác nhận biện pháp rút tối thiểu 7 ngày trên đường găng trước khi có thể chốt lịch 23/03.
+- CPM sau cân bằng tải forecast hoàn thành **18/03/2027**, còn 4 ngày dự phòng tới hạn 23/03 theo Capacity kế hoạch.
 
 - **Fast Tracking:** #24 test design bắt đầu khi #19–#21 và #23 ổn định, đồng thời với phần CRUD #22; test case CRUD được chốt cùng #22. Có thể phải sửa test nếu contract đổi.
 - **Fast Tracking:** #28 soạn báo cáo/hướng dẫn trong lúc #26/#27 chạy; bản cuối chờ kết quả #27. Có thể phải cập nhật tài liệu sau test.
-- **Crashing:** phần hỗ trợ 42,4h đã có phân công cụ thể trong Task03. Muốn rút thêm thời lượng cần chỉ rõ WBS, người hỗ trợ, số giờ và ảnh hưởng đến các Issue song song; không giảm PERT E và không tự đổi R.
+- **Crashing:** phân công 64,55h hỗ trợ qua 12 WBS được chia từ PERT Effort hiện có; D được tính lại theo năng lực từng người, không giảm PERT E và không đổi R.
 - Nếu nhóm không thể duy trì capacity/đội hình hoặc không đồng ý overlap, phải tính lại D, CPM, Gantt và Project dates trước khi chốt baseline.
+
+### 4.1. Phương án cân bằng tải và nén lịch
+
+Theo chỉ đạo của nhóm trưởng, phương án dưới đây được dùng làm kế hoạch lập lịch. R chính vẫn giữ trách nhiệm nghiệm thu; các phần hỗ trợ là phần tách ra từ Effort PERT hiện có, không làm tăng tổng Effort.
+
+| Nút thắt | Tình trạng theo CPM hiện tại | Đề xuất xử lý | Điều kiện nghiệm thu và cách tính lại |
+|---|---|---|---|
+| #15 + #16 — giới hạn 6h còn lại của Nam | Nam dùng 2h hoàn tất #13; không đủ capacity để nhận phần hỗ trợ hai WBS. | #15: 6h checklist/truy vết sang Vân. #16: 6,6h so sánh stack/API sang Vũ. | R Việt Anh duyệt/ra quyết định; Duration mới #15=7d, #16=6d.
+| #20 + #21 — Việt Anh | Hai issue dùng chung VA làm R; phần R còn 13,55h trong cửa sổ 13 ngày. | Chuyển 6h rà chất lượng #20 sang Vân và 5,85h lập khung/truy vết #21 sang Hoài. | VA giữ tích hợp/nghiệm thu; hai phần độc lập chạy song song. Mỗi issue D=7 ngày.
+| #22 + #24 — Vân | Ba giờ hỗ trợ #22 cùng lúc với vai trò R của Vân ở #24 tạo xung đột. | Chuyển 3h checklist CRUD #22 sang Hoài; Vân tập trung #24. | Hoài bàn giao checklist trước khi #24 đóng; #22 D=13, #24 D=11.
+| #18, #26, #27 — hỗ trợ xây dựng/kiểm thử | Các gói nối tiếp trên đường găng đang do một R gánh toàn bộ. | Vân hỗ trợ 3,3h validation UI #18; Vũ hỗ trợ 4h lưu minh chứng khi Vân chạy #26 và 3h tổng hợp lỗi/giới hạn khi Vân làm #27. | R Vũ/Vân vẫn nghiệm thu. Duration lần lượt #18=15d, #26=11d, #27=9d; phần hỗ trợ làm song song với phần R.
+
+**Fast Tracking đã có trong mạng:** #24 bắt đầu khi các contract/luồng đầu vào ổn định và hoàn tất cùng #22; #28 soạn khung báo cáo trong khi #26/#27 chạy, chỉ chốt kết quả sau #27. Đây là làm song song theo phần bàn giao, không phải bỏ phụ thuộc. Với #1→#2 và các WBS đầu dự án, lịch lịch sử đã có nhiều gói chạy gối đầu; chỉ giữ quan hệ song song khi đầu ra trung gian đủ dùng, như danh mục mã yêu cầu trước khi MoSCoW được chốt.
+
+Với các phần tách trên, CPM tính lại kết thúc hết ngày thứ **86** kể từ 23/12/2026, tức **18/03/2027** (EF nửa mở là 19/03), sớm hơn hạn 23/03 bốn ngày. Đây là baseline kế hoạch theo phân công nhóm trưởng đã chốt. Tổng E từng WBS giữ nguyên; chỉ chia effort giữa R và hỗ trợ.
 
 ## 5. Bằng chứng Roadmap
 
-Sau khi nhập thủ công Start/Target date, Milestone due date và label, mở Roadmap ở chế độ hiển thị các trường trên rồi lưu ảnh tại `projects/01-nckh/04-lich-bieu-va-duong-gang/images/roadmap_baseline.png`. Ảnh chưa được tạo vì cần chụp trạng thái thật từ GitHub Project.
+Minh chứng trạng thái thật của GitHub Project đã được lưu trong `images/`: `road_map01.png` và `road_map02.png` chụp Roadmap ở hai khoảng thời gian; `table.png` và `table1.png` chụp Table với Issue, Assignee, Status, Start date, Target date, Estimate, Phase và Labels. Hai ảnh Table bao phủ danh sách Issue đến #28; Roadmap được chia đoạn nên không ảnh nào đơn lẻ thể hiện toàn bộ thời hạn. Đây là ảnh chụp Project, không phải ảnh dựng. Khi CPM được cân bằng nguồn lực và ngày Project được cập nhật lại, cần thay/ghi thêm ảnh theo baseline mới.

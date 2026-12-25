@@ -158,7 +158,7 @@ Việc cân bằng nguồn lực nhằm:
 | QA/Risk cần đảm bảo thời gian kiểm thử | Dev hỗ trợ kiểm thử hồi quy; Tech Lead hỗ trợ phân tích lỗi kỹ thuật. QA vẫn giữ vai trò kiểm soát chất lượng. | Tăng khả năng phát hiện và xử lý lỗi. |
 | Theo dõi Capacity theo khoảng 3 tháng (12 tuần) | PM xác nhận giờ rảnh thực tế từng thành viên và cập nhật Capacity nếu lịch thay đổi. | Giữ tải dưới Capacity; chỉ chuyển công việc sau khi nhóm thống nhất. |
 
-> Các hướng hỗ trợ tổng quát được nhóm trưởng duyệt ngày 17/12/2026. Sau đó, nhóm đã thống nhất phân công cụ thể 42,4 giờ qua 7 WBS như mục 4.6. R vẫn chịu trách nhiệm chính; các phần hỗ trợ được chia từ E hiện có, không làm tăng tổng PERT.
+> Các hướng hỗ trợ được nhóm trưởng duyệt ngày 17/12/2026; phương án Task04 sau đó phân công cụ thể **64,55 giờ qua 12 WBS** như mục 4.6. R vẫn chịu trách nhiệm chính; các phần hỗ trợ được chia từ E hiện có, không làm tăng tổng PERT.
 
 ### 4.3. Nguyên tắc điều chỉnh và phân công
 
@@ -179,17 +179,17 @@ Sau khi nhóm thống nhất phương án điều chỉnh, cần:
 - Kiểm tra tiến độ các công việc có nguy cơ trở thành điểm nghẽn.
 - Đánh giá lại phương án nếu một thành viên tiếp tục vượt Capacity.
 
-**Trạng thái hiện tại:** Bảng là baseline **trước leveling**. Chưa có phân công giờ hỗ trợ nên Demand sau điều chỉnh chưa thể tính. Việt Anh và Anh Vũ ở sát 100% Capacity kế hoạch; Hoài và Vân dưới 60%; chênh lệch cực đại là 43,69 điểm phần trăm. Kết quả không đạt tiêu chí cân bằng khuyến nghị ≤20 điểm phần trăm và Capacity còn chưa được các thành viên xác nhận.
+**Trạng thái hiện tại:** Cột Demand baseline ghi tải trước leveling; cột sau điều chỉnh dùng phương án Task04 gồm 64,55h hỗ trợ qua 12 WBS. Tổng Demand không đổi ở 328,5h. Capacity 12 tuần vẫn là giả định lập kế hoạch; không đại diện cho giờ thực tế đã xác nhận.
 
 ### 4.5. Baseline tải trước leveling và dữ liệu cần chốt
 
 | Thành viên | Demand baseline | Capacity kế hoạch* | Mức tải trước leveling | Demand theo phân công đã thống nhất | Mức tải kế hoạch |
 |---|---:|---:|---:|---:|---:|
-| Nguyễn Thị Thu Hoài (PM) | 41,3h | 72h | 57,36% | 55,8h | 77,50% |
-| Nguyễn Hải Nam (BA) | 57,2h | 90h | 63,56% | 69,8h | 77,56% |
-| Dương Việt Anh (Tech Lead) | 87,5h | 87,57h | 99,92% | 67,9h | 77,54% |
-| Nguyễn Cẩm Vân (QA/Risk) | 40,5h | 72h | 56,25% | 55,8h | 77,50% |
-| Nguyễn Lê Anh Vũ (Dev/Docs) | 102,0h | 102,06h | 99,94% | 79,2h | 77,60% |
+| Nguyễn Thị Thu Hoài (PM) | 41,3h | 72h | 57,36% | 64,65h | 89,79% |
+| Nguyễn Hải Nam (BA) | 57,2h | 90h | 63,56% | 57,2h | 63,56% |
+| Dương Việt Anh (Tech Lead) | 87,5h | 87,57h | 99,92% | 56,05h | 64,00% |
+| Nguyễn Cẩm Vân (QA/Risk) | 40,5h | 72h | 56,25% | 61,1h | 84,86% |
+| Nguyễn Lê Anh Vũ (Dev/Docs) | 102,0h | 102,06h | 99,94% | 89,5h | 87,69% |
 | **Tổng** | **328,5h** | **423,63h** | **77,54%** | **328,5h** | **77,54%** |
 
 \* Capacity kế hoạch theo quy ước 12 tuần, chưa được xác nhận theo lịch cá nhân. Phân công hỗ trợ đã thống nhất; cần đồng bộ người hỗ trợ trên Issue/Project và bổ sung lịch theo Milestone để hoàn tất đánh giá theo giai đoạn.
@@ -202,25 +202,30 @@ Bảng dưới đây ghi phần effort đã được nhóm thống nhất chia l
 
 | WBS / Issue | R giữ trách nhiệm | Thành viên hỗ trợ | Giờ effort chuyển | Phần việc hỗ trợ đã thống nhất |
 |---|---|---|---:|---|
-| `1.3.3` / #15 | Dương Việt Anh | Nguyễn Hải Nam | 6,0h | Lập bảng truy vết yêu cầu với mô hình dữ liệu và rà tính nhất quán nghiệp vụ; Tech Lead chốt thiết kế kỹ thuật. |
-| `1.3.4` / #16 | Dương Việt Anh | Nguyễn Hải Nam | 6,6h | Thu thập/so sánh thông tin stack và API theo tiêu chí đã thống nhất; Tech Lead thực hiện spike và quyết định kiến trúc. |
+| `1.3.3` / #15 | Dương Việt Anh | Nguyễn Cẩm Vân | 6,0h | Rà checklist truy vết yêu cầu/mô hình dữ liệu và tính nhất quán nghiệp vụ; Tech Lead chốt thiết kế kỹ thuật. |
+| `1.3.4` / #16 | Dương Việt Anh | Nguyễn Lê Anh Vũ | 6,6h | Thu thập/so sánh thông tin stack và API theo tiêu chí đã thống nhất; Tech Lead thực hiện spike và quyết định kiến trúc. |
 | `1.4.7` / #23 | Dương Việt Anh | Nguyễn Cẩm Vân | 7,0h | Chuẩn bị và chạy ca kiểm tra timeout, khóa sai, quota/fallback; Tech Lead giữ phần tích hợp và sửa mã. |
 | `1.5.4` / #28 | Nguyễn Lê Anh Vũ | Nguyễn Thị Thu Hoài | 14,5h | PM tổng hợp/soát báo cáo, chuẩn bị phần slide và điều phối diễn tập; Dev/Docs giữ phần hướng dẫn chạy, tích hợp nội dung và demo. |
 | `1.3.2` / #14 | Nguyễn Lê Anh Vũ | Nguyễn Cẩm Vân | 3,3h | Rà checklist trạng thái, validation và khả năng kiểm thử wireframe; Dev/Docs giữ thiết kế. |
 | `1.4.3` / #19 | Nguyễn Lê Anh Vũ | Nguyễn Cẩm Vân | 2,0h | Chuẩn bị checklist chấm cấu trúc/đầu ra mẫu; Dev/Docs giữ prompt và tích hợp. |
 | `1.4.6` / #22 | Nguyễn Lê Anh Vũ | Nguyễn Cẩm Vân | 3,0h | Chuẩn bị ca kiểm tra thao tác lưu/sửa/xóa và bằng chứng; Dev/Docs giữ triển khai CRUD. |
-| **Tổng effort chuyển** |  |  | **42,4h** | **Được chuyển giữa thành viên; tổng E dự án vẫn 328,5h.** |
+| `1.4.2` / #18 | Nguyễn Lê Anh Vũ | Nguyễn Cẩm Vân | 3,3h | Rà validation và testability của giao diện; Vũ giữ triển khai UI. |
+| `1.4.4` / #20 | Dương Việt Anh | Nguyễn Cẩm Vân | 6,0h | Rà chất lượng/nội dung theo tiêu chí nghiệp vụ; Việt Anh tích hợp và nghiệm thu đầu ra. |
+| `1.4.5` / #21 | Dương Việt Anh | Nguyễn Thị Thu Hoài | 5,85h | Lập khung hoạt động và truy vết mục tiêu; Việt Anh chốt logic gợi ý. |
+| `1.5.2` / #26 | Nguyễn Cẩm Vân | Nguyễn Lê Anh Vũ | 4,0h | Chuẩn bị/lưu minh chứng chạy test; Vân giữ thực thi và kết luận test. |
+| `1.5.3` / #27 | Nguyễn Cẩm Vân | Nguyễn Lê Anh Vũ | 3,0h | Tổng hợp lỗi và giới hạn AI; Vân đánh giá chất lượng và chốt cải tiến. |
+| **Tổng effort chuyển** |  |  | **64,55h** | **Được chuyển giữa thành viên; tổng E dự án vẫn 328,5h.** |
 
 | Thành viên | Demand trước (h) | Thay đổi (h) | Demand sau phân công (h) | Capacity kế hoạch (h) | Mức tải kế hoạch |
 |---|---:|---:|---:|---:|---:|
-| Nguyễn Thị Thu Hoài | 41,3 | +14,5 | 55,8 | 72 | 77,50% |
-| Nguyễn Hải Nam | 57,2 | +12,6 | 69,8 | 90 | 77,56% |
-| Dương Việt Anh | 87,5 | −19,6 | 67,9 | 87,57 | 77,54% |
-| Nguyễn Cẩm Vân | 40,5 | +15,3 | 55,8 | 72 | 77,50% |
-| Nguyễn Lê Anh Vũ | 102,0 | −22,8 | 79,2 | 102,06 | 77,60% |
+| Nguyễn Thị Thu Hoài | 41,3 | +23,35 | 64,65 | 72 | 89,79% |
+| Nguyễn Hải Nam | 57,2 | 0 | 57,2 | 90 | 63,56% |
+| Dương Việt Anh | 87,5 | −31,45 | 56,05 | 87,57 | 64,00% |
+| Nguyễn Cẩm Vân | 40,5 | +20,6 | 61,1 | 72 | 84,86% |
+| Nguyễn Lê Anh Vũ | 102,0 | −12,5 | 89,5 | 102,06 | 87,69% |
 | **Tổng** | **328,5** | **0** | **328,5** | **423,63** | **77,54%** |
 
-Theo phân công đã thống nhất, chênh lệch tải toàn kỳ còn khoảng **0,10 điểm phần trăm**. Kết quả tính theo Capacity kế hoạch 12 tuần; chưa phải Capacity thực tế theo lịch cá nhân và chưa có phép tính theo từng Milestone. PM cần đồng bộ người hỗ trợ/Assignee trong GitHub Project và ghi ngày thực hiện theo baseline 3 tháng; R vẫn chịu trách nhiệm nghiệm thu.
+Phân công lập lịch Task04 giảm ba xung đột tải trong các cửa sổ quan trọng; tải toàn kỳ theo giả định 12 tuần nằm trong Capacity, chênh lệch lớn nhất còn **26,23 điểm phần trăm**. Đây là lịch theo cửa sổ 90 ngày, không đổi tổng PERT và không đồng nghĩa với xác nhận giờ thực tế đã làm. R vẫn chịu trách nhiệm nghiệm thu.
 
 ### 4.7. Điều kiện áp dụng
 
@@ -257,7 +262,7 @@ Baseline PERT, Capacity và phương án hỗ trợ đã được nhóm trưởn
 
 ### 5.4. Kết luận
 
-Qua đánh giá, tổng Demand PERT baseline được duyệt là **328,5 giờ**; dự phòng 15% là **49,3 giờ**, tổng kế hoạch gồm dự phòng **377,8 giờ**. Capacity nhóm **423,63 giờ** là kịch bản 12 tuần chưa được xác nhận theo lịch từng thành viên. Nhóm đã thống nhất phân công hỗ trợ 42,4 giờ qua 7 WBS; theo kịch bản này, tải toàn kỳ nằm trong khoảng **77,50–77,60%**. Capacity theo từng Milestone và đồng bộ Assignee/Issue vẫn cần hoàn thiện.
+Qua đánh giá, tổng Demand PERT baseline được duyệt là **328,5 giờ**; dự phòng 15% là **49,3 giờ**, tổng kế hoạch gồm dự phòng **377,8 giờ**. Capacity nhóm **423,63 giờ** là kịch bản 12 tuần. Phương án Task04 phân công **64,55 giờ hỗ trợ qua 12 WBS**, không tăng tổng E; Demand theo thành viên sau phân công lần lượt là Hoài 64,65h, Nam 57,2h, Việt Anh 56,05h, Vân 61,1h và Vũ 89,5h. Mức sử dụng tổng thể là **77,54%**, cao nhất 89,79%; tải theo từng Milestone cần tiếp tục theo dõi.
 
 PM theo dõi giờ thực tế và mức độ hỗ trợ so với phương án đã duyệt; nếu capacity thực tế không đạt mục tiêu, báo nhóm trưởng để điều chỉnh lịch hoặc phạm vi và cập nhật các tài liệu liên quan.
 
@@ -333,9 +338,9 @@ Kết quả ước lượng ban đầu cho thấy:
 
 - Tổng Demand PERT: **328,5 giờ**; dự phòng riêng **49,3 giờ**; tổng kế hoạch gồm dự phòng **377,8 giờ**.
 - Capacity kế hoạch theo quy ước 12 tuần: **423,63 giờ**, chưa được xác nhận đầy đủ theo lịch từng thành viên.
-- Tải trước leveling từ **56,25% đến 99,94%**, chênh **43,69 điểm phần trăm**. Theo phân công hỗ trợ nhóm đã thống nhất, tải kế hoạch sau leveling là **77,50–77,60%**, chênh khoảng **0,10 điểm phần trăm**.
+- Tải trước leveling từ **56,25% đến 99,94%**, chênh **43,69 điểm phần trăm**. Theo phương án Task04, tải kế hoạch sau phân công nằm trong **63,56–89,79%**, chênh **26,23 điểm phần trăm**; không còn cân bằng hoàn toàn nhưng không vượt Capacity kế hoạch cá nhân.
 - Capacity còn lại so với Demand PERT là **95,13 giờ**; sau khi dành dự phòng 49,3 giờ, phần chênh của toàn nhóm là **45,83 giờ**, chưa phân bổ theo người.
-- Demand sau phân công hỗ trợ đã thống nhất là **328,5 giờ**; 42,4 giờ được chia từ effort hiện có, không làm tăng tổng E. Capacity theo từng Milestone chưa tính vì chưa có lịch giai đoạn và Available Hours đã xác nhận.
+- Demand sau phân công hỗ trợ là **328,5 giờ**; **64,55 giờ** được chia từ Effort hiện có, không làm tăng tổng E. Capacity theo từng Milestone chưa tính vì lịch giờ rảnh theo giai đoạn chưa được nhập.
 
 Vì vậy, nhóm cần tiếp tục xác nhận thời gian thực tế của từng thành viên và thống nhất phương án cân bằng nguồn lực trước khi triển khai.
 

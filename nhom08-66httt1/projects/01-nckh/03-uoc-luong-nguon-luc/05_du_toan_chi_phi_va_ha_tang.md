@@ -22,7 +22,7 @@ Theo tuyên bố phạm vi (`02_tuyen_bo_pham_vi.md`, Mục 6), dự án tuân t
 
 ## 2. Dự toán nguồn lực nhân sự (Effort & Chi phí quy đổi)
 
-Tổng effort PERT của 26 gói WBS là **328,5 giờ công** (`person-hours`); một số dòng vẫn cần R rà soát. Với quy ước 12 tuần, nhu cầu bình quân phép chia đều là khoảng **5,5 giờ công/người/tuần**. Capacity kế hoạch theo giả định là **423,63 giờ** toàn nhóm, với Focus Factor 0,75; cao hơn Demand 95,13 giờ. Trước leveling, tải cá nhân lệch 56,25–99,94%; phân công hỗ trợ 42,4 giờ đã thống nhất đưa tải kế hoạch toàn kỳ về 77,50–77,60% theo bảng `03`. Capacity theo lịch thực tế/Milestone còn cần đối chiếu.
+Tổng effort PERT của 26 gói WBS là **328,5 giờ công** (`person-hours`). Với quy ước 12 tuần, nhu cầu bình quân phép chia đều là khoảng **5,5 giờ công/người/tuần**. Capacity kế hoạch theo giả định là **423,63 giờ** toàn nhóm, với Focus Factor 0,75; cao hơn Demand 95,13 giờ. Phương án Task04 chia **64,55 giờ** effort hỗ trợ qua 12 WBS; tải sau phân công theo thành viên là 63,56–89,79% Capacity kế hoạch, như bảng `03`. Capacity theo lịch thực tế/Milestone cần theo dõi khi thực hiện.
 
 | STT | Thành viên | Vai trò | Số gói WBS (R) | Tổng giờ PERT $E$ (giờ) | Tỷ trọng (%) | Chi phí tiền mặt (VNĐ) | Chi phí cơ hội tham chiếu* (VNĐ) |
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: | :-: |
