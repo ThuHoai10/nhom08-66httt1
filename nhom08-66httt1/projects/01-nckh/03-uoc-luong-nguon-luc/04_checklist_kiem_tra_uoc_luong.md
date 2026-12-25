@@ -16,14 +16,14 @@
 | C10 | Sau khi cân bằng tải, mức sử dụng nguồn lực không quá tải và chênh lệch giữa thành viên hợp lý. | [ ] | Phương án Task04 phân 64,55h hỗ trợ qua 12 WBS; Demand sau phân công là 63,56–89,79% Capacity kế hoạch. Cần theo dõi Capacity theo Milestone và đối chiếu Assignee trên GitHub Project. |
 | C11 | Có Skill Matrix, nêu Skill Gap/SPOF và phương án hỗ trợ/đào tạo/dự phòng cụ thể. | [ ] | Đã có ma trận khởi tạo, Skill Gap/SPOF và hướng hỗ trợ; điểm tự đánh giá của Hoài, Việt Anh và Vân vẫn cần thành viên xác nhận. Phân công Task04 là phần hỗ trợ cụ thể; các hướng backup khác vẫn là đề xuất. |
 | C12 | Đánh giá tính khả thi dữ liệu, phần cứng/cloud và chi phí; có phương án dự phòng khả thi. | [ ] | Đã có baseline 5 laptop/local, dữ liệu minh họa/ẩn danh, Free Tier, VPS/API dự phòng và dự toán ở `05`. Còn thiếu cấu hình máy thực tế, nguồn/quyền sử dụng/quy mô dữ liệu và nhà cung cấp/quota/giá API được đối chiếu. Bổ sung kết quả kiểm tra hoặc ghi rõ giả định định lượng, giới hạn và tiêu chí chuyển sang phương án dự phòng trước khi đánh dấu đạt. |
-| C13 | Estimate và Start Date/Target Date trên GitHub Projects khớp PERT sau khi nhóm chốt kế hoạch. | [ ] | Baseline PERT đã được nhóm trưởng duyệt; Estimate Issue #8 đã được cập nhật thành 33,0 giờ và ghi chú tại báo cáo Task02. Chưa đối chiếu đủ Estimate, Start Date và Target Date của 26 Issue với baseline và phương án leveling; cần kiểm tra Project trực tiếp rồi lưu bằng chứng. |
+| C13 | Estimate và Start Date/Target Date trên GitHub Projects khớp PERT sau khi nhóm chốt kế hoạch. | [x] | Đã đối chiếu Project #4 ngày 26/12/2026: Estimate của 26 Issue khớp PERT; lịch Task04 cập nhật Start/Target date cho các Issue còn Effort, giữ ngày lịch sử của Issue Done. |
 | C14 | 100% thành viên tham gia ước lượng phần việc và có ít nhất một commit `[task03]` từ tài khoản cá nhân. | [ ] | Lịch sử Git có commit `[task03]` của Hoài (`7dd5124`), Nam (`2a79240`), Dương (`e15cf58`), Vân (`57a972f`) và Vũ (`4bbc317`). Vì vậy phần bằng chứng commit đã có; phần xác nhận ước lượng chưa đủ: các dòng WBS của Dương vẫn ghi “PM duyệt baseline”. Dương cần xác nhận O/M/P và Basis of Estimates cho `1.1.4`, `1.3.3`, `1.3.4`, `1.4.1`, `1.4.4`, `1.4.5`, `1.4.7`; sau đó QA lưu bằng chứng xác nhận của các R khác trong hồ sơ. |
 | C15 | Không commit Task03 vào `main`, không sửa tệp gốc và không đưa tệp rác vào commit. | [x] | Các commit Task03 được ghi nhận trên nhánh `nhom08-66httt1`; không có commit Task03 trên `main`. Các thay đổi tập trung trong thư mục `projects/01-nckh/03-uoc-luong-nguon-luc/` và không có tệp rác trong commit. |
 
 ## Kết quả rà soát
 
-- **Tiêu chí đã xác nhận đáp ứng:** 9/15 (C01–C08, C15).
-- **Tiêu chí còn chờ hoàn thiện/đối chiếu:** 6/15 (C09–C14).
+- **Tiêu chí đã xác nhận đáp ứng:** 10/15 (C01–C08, C13, C15).
+- **Tiêu chí còn chờ hoàn thiện/đối chiếu:** 5/15 (C09–C12, C14).
 - **Rủi ro chính:** Capacity 423,63 giờ là giả định 12 tuần; phương án hỗ trợ 64,55h và lịch 90 ngày cần được theo dõi theo Milestone; cấu hình thiết bị, nguồn/quy mô dữ liệu và quota API còn cần bằng chứng; xác nhận PERT cá nhân của Dương và self-assessment kỹ năng chưa đủ.
 - **Việc tiếp theo:** Chốt ngày và lịch rảnh từng tuần; các R xác nhận O/M/P/Basis of Estimates; nhóm tự xác nhận Skill Matrix; PM lập phương án hỗ trợ có WBS, giờ, người và mốc cụ thể rồi tính lại tải trước/sau theo từng Milestone và toàn kỳ; Tech Lead/BA bổ sung kiểm tra nguồn lực phi nhân sự; PM đồng bộ Project; QA đối chiếu bằng chứng trước khi đóng checklist.
 - **Người rà soát QA/Risk:** Nguyễn Cẩm Vân.

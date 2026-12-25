@@ -102,7 +102,7 @@ Các quan hệ song song gồm `#22 → #24` theo SS+0/FF+0, `#26 → #28` theo 
 
 ## 3. Số liệu nhập vào GitHub Projects Roadmap
 
-Các ngày dưới đây là forecast CPM sau cân bằng tải, kết thúc 18/03/2027. Sau khi cập nhật Project, Start/Target Date, Assignee hỗ trợ, Estimate PERT, Phase/Milestone và label `critical-path` cần khớp bảng. Giữ ngày thực tế của Issue Done. Estimate là PERT Effort, không nhập D thay Estimate.
+Ngày #13–#28 dưới đây là forecast CPM sau cân bằng tải, kết thúc 18/03/2027. Ngày, Assignee hỗ trợ và nhãn `critical-path` đã được cập nhật trên Project ngày 26/12/2026; Estimate PERT và Phase được giữ nguyên. Ngày #1–#12 được giữ theo lịch sử Project. Estimate là PERT Effort, không nhập D thay Estimate.
 
 | Issue | WBS | Start date | Target date | Label `critical-path` | Trạng thái tham chiếu |
 |---:|---|---|---|---|---|
@@ -141,7 +141,7 @@ Các ngày dưới đây là forecast CPM sau cân bằng tải, kết thúc 18/
 | `1.2 Nghiên cứu yêu cầu` | `2026-12-23` |
 | `1.3 Phân tích thiết kế` | `2027-01-04` forecast |
 | `1.4 Prototype AI` | `2027-02-26` forecast |
-| `1.5 Kiểm thử và bàn giao` | `2027-03-18` forecast; hạn mục tiêu `2027-03-23` |
+| `1.5 Kiểm thử và bàn giao` | `2027-03-18` (đã cập nhật ngày 26/12/2026) |
 
 ### 3.2 Điều kiện cập nhật Roadmap theo hạn 3 tháng
 
@@ -179,4 +179,4 @@ Với các phần tách trên, CPM tính lại kết thúc hết ngày thứ **8
 
 ## 5. Bằng chứng Roadmap
 
-Minh chứng trạng thái thật của GitHub Project đã được lưu trong `images/`: `road_map01.png` và `road_map02.png` chụp Roadmap ở hai khoảng thời gian; `table.png` và `table1.png` chụp Table với Issue, Assignee, Status, Start date, Target date, Estimate, Phase và Labels. Hai ảnh Table bao phủ danh sách Issue đến #28; Roadmap được chia đoạn nên không ảnh nào đơn lẻ thể hiện toàn bộ thời hạn. Đây là ảnh chụp Project, không phải ảnh dựng. Khi CPM được cân bằng nguồn lực và ngày Project được cập nhật lại, cần thay/ghi thêm ảnh theo baseline mới.
+Minh chứng Project cũ nằm trong `images/`: `road_map01.png`, `road_map02.png`, `table.png` và `table1.png`. Do Roadmap vừa được cập nhật ngày 26/12/2026, cần thay các ảnh này bằng ảnh chụp Roadmap/Table mới để minh chứng đúng lịch, Assignee, label và Milestone hiện tại.
