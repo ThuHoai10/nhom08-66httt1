@@ -13,15 +13,25 @@ Capacity kế hoạch dùng Task03: **47,07 giờ rảnh/tuần × Focus Factor 
 
 `D` là thời lượng lịch sau khi chia phần effort giữa R và người hỗ trợ, quy đổi theo `giờ hiệu dụng/ngày = giờ rảnh/tuần × 0,75 / 7`; giả định các phần độc lập làm song song. Nếu bàn giao phải tuần tự, cần tăng D và chạy lại CPM. `E` vẫn là PERT Effort toàn WBS. CPM theo phương án cân bằng kết thúc hết ngày **18/03/2027**, còn 4 ngày trước hạn. Các quan hệ dùng FS+0 trừ #22→#24 và #26/#27→#28 có SS/FF.
 
+## 2. Bảng quan hệ phụ thuộc và thời lượng (26 WBS cấp 3)
+
 | WBS | Issue | Gói công việc | R | Người trực tiếp | E (h) | Capacity lập lịch | D (ngày) | Tiền nhiệm | Lý do phụ thuộc |
 |---|---:|---|---|---|---:|---:|---:|---|---|
 | `1.1.1` | [#1](https://github.com/ThuHoai10/nhom08-66httt1/issues/1) | Kiểm tra kho lưu trữ nhóm, danh sách thành viên và quy chuẩn Git | Nguyễn Lê Anh Vũ (R theo RACI Task01) | Nguyễn Thị Thu Hoài (Assignee/thực hiện theo xác nhận PM) | 3,2 | Đã Done | 3 | — (khởi đầu) | Điểm bắt đầu: kiểm tra kho và chuẩn Git mở các việc quản trị; giữ RACI, ghi đúng người thực hiện thực tế. |
 | `1.1.2` | [#2](https://github.com/ThuHoai10/nhom08-66httt1/issues/2) | Chốt bối cảnh, mục tiêu SMART và các bên liên quan | Nguyễn Thị Thu Hoài | Nguyễn Thị Thu Hoài | 8,3 | Đã Done | 6 | `1.1.1` FS+0d | Cần kho và thông tin nhóm đã kiểm tra để chốt bối cảnh. |
 | `1.1.3` | [#6](https://github.com/ThuHoai10/nhom08-66httt1/issues/6) | Lập tuyên bố phạm vi ba luồng AI và tiêu chí nghiệm thu | Nguyễn Hải Nam | Nguyễn Hải Nam | 9,2 | Đã Done | 6 | `1.1.2` FS+0d | Phạm vi dựa trên bối cảnh, mục tiêu và stakeholder. |
+## 2. Bảng quan hệ phụ thuộc và thời lượng (26 WBS cấp 3)
+
 | `1.1.4` | [#5](https://github.com/ThuHoai10/nhom08-66httt1/issues/5) | Phân rã WBS ba cấp và lập từ điển cho 26 gói công việc | Dương Việt Anh | Dương Việt Anh | 12,3 | Đã Done | 8 | `1.1.3` FS+0d | WBS phân rã phạm vi và tiêu chí nghiệm thu đã chốt. |
+## 2. Bảng quan hệ phụ thuộc và thời lượng (26 WBS cấp 3)
+
 | `1.1.5` | [#3](https://github.com/ThuHoai10/nhom08-66httt1/issues/3) | Lập RACI cho 26 gói và quy tắc kiểm soát phạm vi | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | 8,2 | Đã Done | 6 | `1.1.4` FS+0d | RACI cần danh sách WBS cấp cuối ổn định. |
+## 2. Bảng quan hệ phụ thuộc và thời lượng (26 WBS cấp 3)
+
 | `1.1.6` | [#7](https://github.com/ThuHoai10/nhom08-66httt1/issues/7) | Thiết lập quy trình Change Request và sổ theo dõi thay đổi | Nguyễn Lê Anh Vũ | Nguyễn Lê Anh Vũ | 8,2 | Đã Done | 2 | `1.1.5` FS+0d | Quy trình CR cần phạm vi, mã WBS và vai trò RACI. |
-| `1.1.7` | [#8](https://github.com/ThuHoai10/nhom08-66httt1/issues/8) | Lập kế hoạch mốc, phân công, rủi ro và backlog dự án | Nguyễn Thị Thu Hoài | Nguyễn Thị Thu Hoài | 33 | Đã Done | 2 | `1.1.5` FS+0d | Backlog/mốc/phân công cần WBS và RACI; 5 người dự các buổi lập kế hoạch. |
+## 2. Bảng quan hệ phụ thuộc và thời lượng (26 WBS cấp 3)
+
+| `1.1.7` | [#8](https://github.com/ThuHoai10/nhom08-66httt1/issues/8) | Lập kế hoạch mốc, phân công, rủi ro và backlog dự án | Nguyễn Thị Thu Hoài | Nguyễn Thị Thu Hoài | 33,0 | Đã Done | 2 | `1.1.5` FS+0d | Backlog/mốc/phân công cần WBS và RACI; 5 người dự các buổi lập kế hoạch. |
 | `1.2.1` | [#9](https://github.com/ThuHoai10/nhom08-66httt1/issues/9) | Tổng hợp tài liệu nghiên cứu và giải pháp AI hỗ trợ giáo viên | Nguyễn Hải Nam | Nguyễn Hải Nam | 9,3 | Đã Done | 6 | `1.1.3` FS+0d | Nghiên cứu theo vấn đề và phạm vi đã xác định. |
 | `1.2.2` | [#10](https://github.com/ThuHoai10/nhom08-66httt1/issues/10) | Khảo sát nhu cầu và khó khăn của giáo viên phổ thông | Nguyễn Hải Nam | Nguyễn Hải Nam | 12,7 | Đã Done | 9 | `1.1.2` FS+0d | Câu hỏi khảo sát cần bối cảnh, mục tiêu và đối tượng. |
 | `1.2.3` | [#11](https://github.com/ThuHoai10/nhom08-66httt1/issues/11) | Đặc tả yêu cầu chức năng và phi chức năng có truy vết | Nguyễn Hải Nam | Nguyễn Hải Nam | 12,3 | Đã Done | 8 | `1.2.1` FS+0d, `1.2.2` FS+0d | Đặc tả cần kết quả nghiên cứu và khảo sát. |
@@ -83,6 +93,8 @@ Nhánh này không có vòng lặp, không có nút mồ côi và không phải 
 ### 4.4. Kiểm tra thời lượng và ngày
 
 Bảng dưới đây đối chiếu cách tính của bản lịch 22/12 với dữ liệu lịch sử; công thức dùng giả định 10,95 giờ tập trung/tuần và không thay cho duration CPM mới. Riêng #13, CPM hiện tại dùng 2 ngày lịch cho 2 giờ còn lại:
+
+## 2. Bảng quan hệ phụ thuộc và thời lượng (26 WBS cấp 3)
 
 | WBS | Issue | E (h) | D tính lại | D trong bảng | Gantt lịch sử kết thúc | Issue đóng thực tế |
 |---|---:|---:|---:|---:|---|---|
