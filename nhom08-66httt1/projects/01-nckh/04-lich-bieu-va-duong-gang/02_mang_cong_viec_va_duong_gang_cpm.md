@@ -107,3 +107,6 @@ flowchart LR
 ### 4.3. PERT–CPM sau cân bằng tải
 
 CPM sau cân bằng tải kết thúc hết **18/03/2027**, còn 4 ngày đến hạn. Xấp xỉ PERT–CPM cho hai nhánh kết thúc tại #27/#28 lần lượt cho σCP≈5,00/5,27 ngày, Z≈0,80/0,76 và xác suất khoảng 78,8%/77,6%. Đây không phải xác suất toàn dự án; cần theo dõi rework và khả năng giữ Fast Tracking. Không dùng xác suất 7,5% của phương án cũ.
+
+* **Lưu ý nhánh #28 (σ_CP = 5,27 ngày):** Tổng phương sai 8 gói tuần tự #15–#26 (không tính #27) là 22,82 ngày². Suy ngược từ σ_CP = 5,27 thu được σ_D,#28 ≈ √(5,27² − 22,82) ≈ 2,23 ngày.
+* **Quy ước mốc ngày (nửa mở [0, 90)):** Ngày   là 23/12/2026. Với EF = 86, ngày làm việc cuối là hết 18/03/2027 (mốc nửa mở 19/03/2027). Hạn 90 ngày lịch kết thúc hết 22/03/2027 (mốc nửa mở 23/03/2027), nên dự trữ thực tế còn **4 ngày lịch trọn vẹn** (19/03–22/03/2027).
