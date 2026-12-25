@@ -33,16 +33,16 @@ gantt
   1.3.2 #14 Wireframe responsive : t14, 2026-12-25, 8d
   1.3.3 #15 Sơ đồ chức năng và mô hình dữ liệu : crit, t15, 2026-12-23, 7d
   1.3.4 #16 Kiến trúc Web, AI và công nghệ : crit, t16, 2026-12-30, 6d
-  1.4.1 #17 Dựng khung ứng dụng : crit, t17, 2027-01-05, 13d
   section 1.4 Prototype AI
+  1.4.1 #17 Dựng khung ứng dụng : crit, t17, 2027-01-05, 13d
   1.4.2 #18 Giao diện nhập và hiển thị bản nháp : crit, t18, 2027-01-18, 15d
   1.4.3 #19 Tạo bản nháp kế hoạch bài dạy : crit, t19, 2027-02-02, 12d
   1.4.4 #20 Tạo nội dung bản nháp bài giảng : t20, 2027-02-02, 7d
   1.4.5 #21 Gợi ý hoạt động chuyên môn : t21, 2027-02-02, 7d
   1.4.6 #22 CRUD bản nháp : crit, t22, 2027-02-14, 13d
   1.4.7 #23 Tích hợp dịch vụ AI và xử lý lỗi : t23, 2027-01-18, 10d
-  1.5.1 #24 Lập bộ kiểm thử : crit, t24, 2027-02-16, 11d
   section 1.5 Kiểm thử và bàn giao
+  1.5.1 #24 Lập bộ kiểm thử : crit, t24, 2027-02-16, 11d
   1.5.2 #26 Thực thi kiểm thử : crit, t26, 2027-02-27, 11d
   1.5.3 #27 Đánh giá chất lượng AI : crit, t27, 2027-03-10, 9d
   1.5.4 #28 Báo cáo, hướng dẫn, demo và bàn giao : crit, t28, 2027-03-02, 17d
@@ -74,7 +74,7 @@ gantt
 
 Capacity nhóm là 453,89h trong 90 ngày theo kịch bản Task03. Phân công hỗ trợ giúp rút thời lượng lịch theo phần việc song song, không giảm PERT Effort. Forecast CPM sau cân bằng kết thúc 18/03/2027.
 
-### 2.3 Đánh giá tiến độ theo mục tiêu 3 tháng
+### 2.1 Đánh giá tiến độ theo mục tiêu 3 tháng
 
 Mục tiêu 3 tháng tính từ 23/12/2026 là **23/03/2027**. CPM sau cân bằng dự báo hoàn thành **18/03/2027**, còn 4 ngày dự phòng theo giả định Capacity và Fast Tracking.
 
@@ -92,7 +92,7 @@ Không lấy lại kịch bản cũ hạn 09/01/2027. Cũng không tự giảm E
 - **#26 với #28:** báo cáo/demo có thể phải cập nhật theo kết quả kiểm thử; khóa cấu trúc trước, hoàn thiện kết luận và minh chứng sau khi có kết quả.
 - **Crashing:** người hỗ trợ cần đầu việc tách biệt, người review và đầu ra bàn giao rõ để không tạo thêm tải phối hợp cho R chính.
 
-### 2.4 Đường găng và điều kiện đạt hạn
+### 2.2 Đường găng và điều kiện đạt hạn
 
 Theo mạng hiện tại, chuỗi găng là:
 
@@ -117,17 +117,17 @@ Ngày #13–#28 dưới đây là forecast CPM sau cân bằng tải, kết thú
 | [#10](https://github.com/ThuHoai10/nhom08-66httt1/issues/10) | `1.2.2` | 2026-12-02 | 2026-12-10 | Không gắn | Done |
 | [#11](https://github.com/ThuHoai10/nhom08-66httt1/issues/11) | `1.2.3` | 2026-12-14 | 2026-12-21 | Không gắn | Done |
 | [#12](https://github.com/ThuHoai10/nhom08-66httt1/issues/12) | `1.2.4` | 2026-12-22 | 2026-12-23 | Không gắn | Done |
-| [#13](https://github.com/ThuHoai10/nhom08-66httt1/issues/13) | `1.3.1` | 2026-12-23 | 2026-12-24 | none | In Review; còn 2h |
-| [#14](https://github.com/ThuHoai10/nhom08-66httt1/issues/14) | `1.3.2` | 2026-12-25 | 2027-01-01 | none | Theo trạng thái hiện tại |
+| [#13](https://github.com/ThuHoai10/nhom08-66httt1/issues/13) | `1.3.1` | 2026-12-23 | 2026-12-24 | Không gắn | In Review; còn 2h |
+| [#14](https://github.com/ThuHoai10/nhom08-66httt1/issues/14) | `1.3.2` | 2026-12-25 | 2027-01-01 | Không gắn | Theo trạng thái hiện tại |
 | [#15](https://github.com/ThuHoai10/nhom08-66httt1/issues/15) | `1.3.3` | 2026-12-23 | 2026-12-29 | critical-path | Theo trạng thái hiện tại |
 | [#16](https://github.com/ThuHoai10/nhom08-66httt1/issues/16) | `1.3.4` | 2026-12-30 | 2027-01-04 | critical-path | Theo trạng thái hiện tại |
 | [#17](https://github.com/ThuHoai10/nhom08-66httt1/issues/17) | `1.4.1` | 2027-01-05 | 2027-01-17 | critical-path | Theo trạng thái hiện tại |
 | [#18](https://github.com/ThuHoai10/nhom08-66httt1/issues/18) | `1.4.2` | 2027-01-18 | 2027-02-01 | critical-path | Theo trạng thái hiện tại |
 | [#19](https://github.com/ThuHoai10/nhom08-66httt1/issues/19) | `1.4.3` | 2027-02-02 | 2027-02-13 | critical-path | Theo trạng thái hiện tại |
-| [#20](https://github.com/ThuHoai10/nhom08-66httt1/issues/20) | `1.4.4` | 2027-02-02 | 2027-02-08 | none | Theo trạng thái hiện tại |
-| [#21](https://github.com/ThuHoai10/nhom08-66httt1/issues/21) | `1.4.5` | 2027-02-02 | 2027-02-08 | none | Theo trạng thái hiện tại |
+| [#20](https://github.com/ThuHoai10/nhom08-66httt1/issues/20) | `1.4.4` | 2027-02-02 | 2027-02-08 | Không gắn | Theo trạng thái hiện tại |
+| [#21](https://github.com/ThuHoai10/nhom08-66httt1/issues/21) | `1.4.5` | 2027-02-02 | 2027-02-08 | Không gắn | Theo trạng thái hiện tại |
 | [#22](https://github.com/ThuHoai10/nhom08-66httt1/issues/22) | `1.4.6` | 2027-02-14 | 2027-02-26 | critical-path | Theo trạng thái hiện tại |
-| [#23](https://github.com/ThuHoai10/nhom08-66httt1/issues/23) | `1.4.7` | 2027-01-18 | 2027-01-27 | none | Theo trạng thái hiện tại |
+| [#23](https://github.com/ThuHoai10/nhom08-66httt1/issues/23) | `1.4.7` | 2027-01-18 | 2027-01-27 | Không gắn | Theo trạng thái hiện tại |
 | [#24](https://github.com/ThuHoai10/nhom08-66httt1/issues/24) | `1.5.1` | 2027-02-16 | 2027-02-26 | critical-path | Theo trạng thái hiện tại |
 | [#26](https://github.com/ThuHoai10/nhom08-66httt1/issues/26) | `1.5.2` | 2027-02-27 | 2027-03-09 | critical-path | Theo trạng thái hiện tại |
 | [#27](https://github.com/ThuHoai10/nhom08-66httt1/issues/27) | `1.5.3` | 2027-03-10 | 2027-03-18 | critical-path | Theo trạng thái hiện tại |
@@ -169,7 +169,7 @@ Theo chỉ đạo của nhóm trưởng, phương án dưới đây được dù
 | Nút thắt | Tình trạng theo CPM hiện tại | Đề xuất xử lý | Điều kiện nghiệm thu và cách tính lại |
 |---|---|---|---|
 | #15 + #16 — giới hạn 6h còn lại của Nam | Nam dùng 2h hoàn tất #13; không đủ capacity để nhận phần hỗ trợ hai WBS. | #15: 6h checklist/truy vết sang Vân. #16: 6,6h so sánh stack/API sang Vũ. | R Việt Anh duyệt/ra quyết định; Duration mới #15=7d, #16=6d.
-| #20 + #21 — Việt Anh | Hai issue dùng chung VA làm R; phần R còn 13,55h trong cửa sổ 13 ngày. | Chuyển 6h rà chất lượng #20 sang Vân và 5,85h lập khung/truy vết #21 sang Hoài. | VA giữ tích hợp/nghiệm thu; hai phần độc lập chạy song song. Mỗi issue D=7 ngày.
+| #20 + #21 — Việt Anh | Hai issue dùng chung VA làm R; phần R còn 13,55h trong cửa sổ 12 ngày (02/02–13/02/2027, tối đa 12,51h, thiếu 1,04h nếu không san tải ~1,1h sang Hoài/Nam). | Chuyển 6h rà chất lượng #20 sang Vân và 5,85h lập khung/truy vết #21 sang Hoài. | VA giữ tích hợp/nghiệm thu; hai phần độc lập chạy song song. Mỗi issue D=7 ngày.
 | #22 + #24 — Vân | Ba giờ hỗ trợ #22 cùng lúc với vai trò R của Vân ở #24 tạo xung đột. | Chuyển 3h checklist CRUD #22 sang Hoài; Vân tập trung #24. | Hoài bàn giao checklist trước khi #24 đóng; #22 D=13, #24 D=11.
 | #18, #26, #27 — hỗ trợ xây dựng/kiểm thử | Các gói nối tiếp trên đường găng đang do một R gánh toàn bộ. | Vân hỗ trợ 3,3h validation UI #18; Vũ hỗ trợ 4h lưu minh chứng khi Vân chạy #26 và 3h tổng hợp lỗi/giới hạn khi Vân làm #27. | R Vũ/Vân vẫn nghiệm thu. Duration lần lượt #18=15d, #26=11d, #27=9d; phần hỗ trợ làm song song với phần R.
 
