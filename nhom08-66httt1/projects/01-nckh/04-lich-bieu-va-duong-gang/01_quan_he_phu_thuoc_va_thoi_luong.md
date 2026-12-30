@@ -20,17 +20,9 @@ Capacity kế hoạch dùng Task03: **47,07 giờ rảnh/tuần × Focus Factor 
 | `1.1.1` | [#1](https://github.com/ThuHoai10/nhom08-66httt1/issues/1) | Kiểm tra kho lưu trữ nhóm, danh sách thành viên và quy chuẩn Git | Nguyễn Lê Anh Vũ (R theo RACI Task01) | Nguyễn Thị Thu Hoài (Assignee/thực hiện theo xác nhận PM) | 3,2 | Đã Done | 3 | — (khởi đầu) | Điểm bắt đầu: kiểm tra kho và chuẩn Git mở các việc quản trị; giữ RACI, ghi đúng người thực hiện thực tế. |
 | `1.1.2` | [#2](https://github.com/ThuHoai10/nhom08-66httt1/issues/2) | Chốt bối cảnh, mục tiêu SMART và các bên liên quan | Nguyễn Thị Thu Hoài | Nguyễn Thị Thu Hoài | 8,3 | Đã Done | 6 | `1.1.1` FS+0d | Cần kho và thông tin nhóm đã kiểm tra để chốt bối cảnh. |
 | `1.1.3` | [#6](https://github.com/ThuHoai10/nhom08-66httt1/issues/6) | Lập tuyên bố phạm vi ba luồng AI và tiêu chí nghiệm thu | Nguyễn Hải Nam | Nguyễn Hải Nam | 9,2 | Đã Done | 6 | `1.1.2` FS+0d | Phạm vi dựa trên bối cảnh, mục tiêu và stakeholder. |
-## 2. Bảng quan hệ phụ thuộc và thời lượng (26 WBS cấp 3)
-
 | `1.1.4` | [#5](https://github.com/ThuHoai10/nhom08-66httt1/issues/5) | Phân rã WBS ba cấp và lập từ điển cho 26 gói công việc | Dương Việt Anh | Dương Việt Anh | 12,3 | Đã Done | 8 | `1.1.3` FS+0d | WBS phân rã phạm vi và tiêu chí nghiệm thu đã chốt. |
-## 2. Bảng quan hệ phụ thuộc và thời lượng (26 WBS cấp 3)
-
 | `1.1.5` | [#3](https://github.com/ThuHoai10/nhom08-66httt1/issues/3) | Lập RACI cho 26 gói và quy tắc kiểm soát phạm vi | Nguyễn Cẩm Vân | Nguyễn Cẩm Vân | 8,2 | Đã Done | 6 | `1.1.4` FS+0d | RACI cần danh sách WBS cấp cuối ổn định. |
-## 2. Bảng quan hệ phụ thuộc và thời lượng (26 WBS cấp 3)
-
 | `1.1.6` | [#7](https://github.com/ThuHoai10/nhom08-66httt1/issues/7) | Thiết lập quy trình Change Request và sổ theo dõi thay đổi | Nguyễn Lê Anh Vũ | Nguyễn Lê Anh Vũ | 8,2 | Đã Done | 2 | `1.1.5` FS+0d | Quy trình CR cần phạm vi, mã WBS và vai trò RACI. |
-## 2. Bảng quan hệ phụ thuộc và thời lượng (26 WBS cấp 3)
-
 | `1.1.7` | [#8](https://github.com/ThuHoai10/nhom08-66httt1/issues/8) | Lập kế hoạch mốc, phân công, rủi ro và backlog dự án | Nguyễn Thị Thu Hoài | Nguyễn Thị Thu Hoài | 33,0 | Đã Done | 2 | `1.1.5` FS+0d | Backlog/mốc/phân công cần WBS và RACI; 5 người dự các buổi lập kế hoạch. |
 | `1.2.1` | [#9](https://github.com/ThuHoai10/nhom08-66httt1/issues/9) | Tổng hợp tài liệu nghiên cứu và giải pháp AI hỗ trợ giáo viên | Nguyễn Hải Nam | Nguyễn Hải Nam | 9,3 | Đã Done | 6 | `1.1.3` FS+0d | Nghiên cứu theo vấn đề và phạm vi đã xác định. |
 | `1.2.2` | [#10](https://github.com/ThuHoai10/nhom08-66httt1/issues/10) | Khảo sát nhu cầu và khó khăn của giáo viên phổ thông | Nguyễn Hải Nam | Nguyễn Hải Nam | 12,7 | Đã Done | 9 | `1.1.2` FS+0d | Câu hỏi khảo sát cần bối cảnh, mục tiêu và đối tượng. |
@@ -82,19 +74,18 @@ Nhánh này không có vòng lặp, không có nút mồ côi và không phải 
 
 - **Vì sao #12 đóng trước #11:** bản đặc tả đầu tiên của #11 (commit `d7f6e7a`) và tài liệu #12 (commit `575262f`) cùng được đưa lên ngày 10/12/2026. #12 chỉ cần danh mục mã yêu cầu của #11, không cần chờ nhóm xác nhận mức ưu tiên MoSCoW. Vì vậy trạng thái trên Project không mâu thuẫn với cạnh `1.2.3 → 1.2.4`.
 - **Khảo sát về sau bản nháp đặc tả:** #11 được soạn nháp ngày 10/12, còn kết quả khảo sát #10 được tổng hợp và đối chiếu vào đặc tả ngày 15/12 (commit `ff91779`). Khảo sát không phát sinh yêu cầu mới, chỉ đề xuất nâng `FR-ED-05` lên Must. Đây là làm gối đầu khi thực hiện; mạng kế hoạch vẫn giữ FS.
-- **Trạng thái #11:** Issue #11 đang Done trên GitHub Project, khớp xác nhận của nhóm trưởng và trạng thái #12. Cả hai được xem là đầu vào đã hoàn tất; giữ ngày thực tế trên Project.
+- **Trạng thái #11:** Issue #11 được nhóm trưởng đóng ngày 24/12/2026 và đang Done trên GitHub Project. Cả hai được xem là đầu vào đã hoàn tất; giữ ngày thực tế trên Project.
 
 ### 4.3. Phần còn lại của #13
 
 - Theo cập nhật của nhóm trưởng, #13 đang In Review và còn **2 giờ** rà soát/sửa; phần việc chính đã được thực hiện. Giữ nguyên PERT toàn gói, chỉ đưa 2 giờ còn lại vào Demand còn lại.
 - Lịch CPM hiện đặt #13 vào **23–24/12/2026**. Đây là forecast theo năng lực kế hoạch Task03, không phải xác nhận rằng Nam đã dành được đúng số giờ trong hai ngày đó.
 - Rà soát của Nam ghi nhận tại 17/12 còn 6 giờ rảnh toàn kỳ, tương đương 4,5 giờ tập trung; sau 2 giờ cho #13 còn 2,5 giờ. Vì vậy cần kiểm tra lịch khả dụng thực tế của Nam trước khi dùng forecast làm cam kết. Nếu #13 không hoàn tất đúng lịch, dời các việc phụ thuộc và chạy lại CPM.
+- **Cập nhật 30/12/2026:** #13 đã quá ngày dự báo 24/12 vì còn chờ Tech Lead duyệt; Issue vẫn mở. #13 không nằm trên đường găng: TF = 16, LF = 18, tức phải xong muộn nhất hết ngày **09/01/2027**. Trong khoảng này ngày kết thúc 18/03/2027 không đổi, nhưng #14 bị lùi theo và dùng chung phần dự trữ 16 ngày với #13.
 
 ### 4.4. Kiểm tra thời lượng và ngày
 
 Bảng dưới đây đối chiếu cách tính của bản lịch 22/12 với dữ liệu lịch sử; công thức dùng giả định 10,95 giờ tập trung/tuần và không thay cho duration CPM mới. Riêng #13, CPM hiện tại dùng 2 ngày lịch cho 2 giờ còn lại:
-
-## 2. Bảng quan hệ phụ thuộc và thời lượng (26 WBS cấp 3)
 
 | WBS | Issue | E (h) | D tính lại | D trong bảng | Gantt lịch sử kết thúc | Issue đóng thực tế |
 |---|---:|---:|---:|---:|---|---|
@@ -102,11 +93,11 @@ Bảng dưới đây đối chiếu cách tính của bản lịch 22/12 với d
 | `1.1.3` | #6 | 9,2 | 6 | 6 | 08/12/2026 | 10/12/2026 |
 | `1.2.1` | #9 | 9,3 | 6 | 6 | 14/12/2026 | 12/12/2026 |
 | `1.2.2` | #10 | 12,7 | 9 | 9 | 11/12/2026 | 16/12/2026 |
-| `1.2.3` | #11 | 12,3 | 8 | 8 | 22/12/2026 | Done; ngày đóng không ghi trong bảng đối chiếu |
+| `1.2.3` | #11 | 12,3 | 8 | 8 | 22/12/2026 | 24/12/2026 |
 | `1.2.4` | #12 | 6,3 | 5 | 2 | 24/12/2026 | 15/12/2026 |
 | `1.3.1` | #13 | 7,3 | 5 (cả gói) | 2 (phần còn 2h) | 24/12/2026 | Đang mở |
 
-Ngày Gantt ở bảng là đối chiếu lịch sử, không dùng làm ngày đóng Issue. #12 đã Done; D=2 ở lịch cũ chỉ là mốc trình bày. Với #13, lịch CPM mới dùng D=2 cho 2 giờ còn lại. Ngày đóng Issue lấy theo giờ Việt Nam; khi nhập Roadmap nên giữ ngày thực tế.
+Ngày Gantt ở bảng là đối chiếu lịch sử, tính bằng ngày bắt đầu + D (mốc nửa mở) nên muộn hơn Target Date trên Roadmap 1 ngày; không dùng làm ngày đóng Issue. #12 đã Done; D=2 ở lịch cũ chỉ là mốc trình bày. Với #13, lịch CPM mới dùng D=2 cho 2 giờ còn lại. Ngày đóng Issue lấy theo giờ Việt Nam; khi nhập Roadmap nên giữ ngày thực tế.
 
 ### 4.5. Đối chiếu sức chứa và phân công hỗ trợ
 
