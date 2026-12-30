@@ -2,7 +2,7 @@
 
 - **Người phụ trách tệp:** Nguyễn Hải Nam (BA)
 - **Căn cứ WBS:** `01-pham-vi-du-an/03_wbs_phan_ra_cong_viec.md` (26 gói cấp cuối); **R/A:** `04_raci_va_kiem_soat_pham_vi.md`; **Issue:** GitHub Issues #1–#28
-- **Phiên bản:** v0.3 – 14/12/2026
+- **Phiên bản:** v0.6 – 30/12/2026
 
 > **Trạng thái số liệu:** Nhóm trưởng đã duyệt baseline PERT toàn dự án ngày 17/12/2026: tổng E **328,5 giờ**, dự phòng **15% = 49,3 giờ**, tổng kế hoạch gồm dự phòng **377,8 giờ**. Nguyễn Hải Nam và Nguyễn Thị Thu Hoài đã xác nhận các dòng được ghi tại cột người ước lượng. Với các dòng do BA tổng hợp từ khối lượng WBS, phê duyệt này chốt giá trị dùng cho kế hoạch nhóm; không ghi thành xác nhận cá nhân của R nếu R chưa trực tiếp xác nhận. Actual effort Hoài báo cho `1.1.2` và `1.1.7` lần lượt là 12h và 18h, hồi cứu do không có time log.
 
@@ -14,7 +14,7 @@
 - Với mỗi gói, giải trình riêng ba kịch bản: **O** cộng giờ các bước khi điều kiện thuận lợi; **M** cộng giờ theo cách làm thông thường, gồm rà soát và phối hợp dự kiến; **P** cộng thêm thời gian cho rủi ro cụ thể như liên hệ trễ, lỗi tích hợp hoặc vòng sửa. Không dùng một câu mô tả chung để thay cho căn cứ của cả ba số.
 - Tính `E = (O + 4 × M + P) / 6`; `sigma = (P − O) / 6`. Ghi Basis of Estimates bằng khối lượng/đầu ra, giả định về giờ cho từng bước và rủi ro tạo ra chênh lệch O–M–P. Không có căn cứ cho một thành phần thì ghi **chờ R xác nhận/ước lượng**, không suy diễn giờ.
 - Không cộng cùng một person-hour vào nhiều gói: phân biệt người viết mã sửa lỗi với người chạy lại test; phân biệt phần họp với phần chuẩn bị/theo dõi; ghi rõ ở dòng nào nhận effort của từng việc ẩn trong Mục 4.
-- Gói đã hoàn thành (`1.1.1`, `1.1.2`) và gói đã có đầu ra được ghi **PERT hồi cứu**: ước lượng lại dựa trên đầu ra thực tế, vì nhóm không có nhật ký giờ (time log).
+- 11 gói đã Done (`1.1.1`–`1.1.7`, `1.2.1`–`1.2.4`); `1.3.1` đang In Review. Dòng nào ghi **hồi cứu** là ước lượng lại dựa trên đầu ra thực tế, vì nhóm không có nhật ký giờ (time log).
 - Mỗi mã WBS cấp 3 ghép với đúng một GitHub Issue (đã đối chiếu tiêu đề `[WBS x.x.x]` ngày 10/12/2026).
 
 > **Trạng thái giải trình:** Nhóm trưởng đã duyệt dùng các O/M/P/E trong bảng làm baseline kế hoạch ngày 17/12/2026. Các căn cứ được bóc tách theo đầu ra/khối lượng WBS và Issue; phê duyệt baseline không biến số liệu hồi cứu thành time log, cũng không thay cho việc R cập nhật nếu khối lượng thực tế thay đổi trong quá trình làm.
@@ -31,7 +31,7 @@
 | `1.1.6` | Thiết lập quy trình Change Request và sổ theo dõi thay đổi | Nguyễn Lê Anh Vũ | Nguyễn Thị Thu Hoài | 5 | 8 | 12 | 8,2 | 1,2 | O=5h: phác 8 bước (2h), mẫu CR (1,5h), sổ theo dõi (1h), rà liên kết (0,5h). M=8h thêm 3h thử một yêu cầu giả lập và rà vai trò/phê duyệt. P=12h thêm 4h nếu phải sửa luồng phê duyệt hoặc đồng bộ trường dữ liệu. | Đã Done — Anh Vũ & chị Nguyễn Thị Thu Hoài cùng làm (Anh Vũ xác nhận 17/12/2026) | [#7](https://github.com/ThuHoai10/nhom08-66httt1/issues/7) |
 | `1.1.7` | Lập kế hoạch mốc, phân công, rủi ro và backlog dự án | Nguyễn Thị Thu Hoài | Nguyễn Thị Thu Hoài | 28 | 32 | 42 | 33,0 | 2,3 | **PERT bottom-up, Hoài xác nhận O/M/P ngày 16/12/2026; actual effort cá nhân Hoài báo là 18h, không có time log chi tiết.** O=28h: 20h họp nhóm (8 buổi × 0,5h × 5 người; Hoài dự đủ thì 4h cá nhân) + lập/soát 5 milestone 2h + rà 26 gói backlog 3h + ghi 5 rủi ro 2h + tổng hợp quyết định/phân công 1h. M=32h: 20h họp + 3h milestone + 5h rà backlog + 3h risk log + 1h tổng hợp. P=42h: M + 5h cho 2 buổi xử lý rủi ro bổ sung + 5h cập nhật kế hoạch/backlog/risk log. O/M/P là tổng person-hours toàn gói; 18h là actual của Hoài, không phải tổng effort nhóm. | Nguyễn Thị Thu Hoài xác nhận O/M/P; actual cá nhân hồi cứu 18h| [#8](https://github.com/ThuHoai10/nhom08-66httt1/issues/8) |
 | `1.2.1` | Tổng hợp tài liệu nghiên cứu và giải pháp AI hỗ trợ giáo viên | Nguyễn Hải Nam | Nguyễn Hải Nam | 6 | 9 | 14 | 9,3 | 1,3 | Hồi cứu: O=6h cho 9 nguồn (khoảng 40 phút/nguồn tìm/đọc/ghi ý chính). M=9h thêm 3h kiểm tra giới hạn, nhóm chủ đề và trích dẫn (20 phút/nguồn). P=14h thêm tối đa 5h nếu nguồn khó tiếp cận hoặc phải thay nguồn không phù hợp; thời lượng là ước lượng của R, không phải log. | Nguyễn Hải Nam ước lượng | [#9](https://github.com/ThuHoai10/nhom08-66httt1/issues/9) |
-| `1.2.2` | Khảo sát nhu cầu và khó khăn của giáo viên phổ thông | Nguyễn Hải Nam | Nguyễn Hải Nam | 8 | 12 | 20 | 12,7 | 2,0 | O=8h: công cụ 19 câu hỏi/kịch bản 4h + 3 giáo viên × 1h trao đổi + 1h tổng hợp. M=12h: công cụ 4h + 5 giáo viên × 1h + 3h tổng hợp/ẩn danh. P=20h thêm 8h liên hệ lại, lịch hủy hoặc làm sạch câu trả lời; P cao do khó tiếp cận người tham gia. | Nguyễn Hải Nam ước lượng | [#10](https://github.com/ThuHoai10/nhom08-66httt1/issues/10) |
+| `1.2.2` | Khảo sát nhu cầu và khó khăn của giáo viên phổ thông | Nguyễn Hải Nam | Nguyễn Hải Nam | 8 | 12 | 20 | 12,7 | 2,0 | O=8h: công cụ 19 câu hỏi/kịch bản 4h + 3 giáo viên × 1h trao đổi + 1h tổng hợp. M=12h: công cụ 4h + 5 giáo viên × 1h + 3h tổng hợp/ẩn danh. P=20h thêm 8h liên hệ lại, lịch hủy hoặc làm sạch câu trả lời; P cao do khó tiếp cận người tham gia. Thực tế (15/12/2026) có 3 giáo viên trả lời qua Google Forms, đúng số người của kịch bản O; giữ nguyên baseline O/M/P. | Nguyễn Hải Nam ước lượng | [#10](https://github.com/ThuHoai10/nhom08-66httt1/issues/10) |
 | `1.2.3` | Đặc tả yêu cầu chức năng và phi chức năng có truy vết | Nguyễn Hải Nam | Nguyễn Hải Nam | 8 | 12 | 18 | 12,3 | 1,7 | Hồi cứu: O=8h để ghi 42 yêu cầu (khoảng 11 phút/yêu cầu) gồm mã, nguồn, ưu tiên, tiêu chí. M=12h thêm 2h kiểm tra truy vết và 2h họp rà ưu tiên (4 người × 0,5h). P=18h thêm 6h sửa yêu cầu mơ hồ/trùng sau review; giả định đã có nguồn đầu vào. | Nguyễn Hải Nam ước lượng | [#11](https://github.com/ThuHoai10/nhom08-66httt1/issues/11) |
 | `1.2.4` | Chốt yêu cầu đầu vào, đầu ra và ranh giới dữ liệu giáo viên | Nguyễn Hải Nam | Nguyễn Hải Nam | 4 | 6 | 10 | 6,3 | 1,0 | Hồi cứu: O=4h rà 12 trường đầu vào (2h), 3 cấu trúc đầu ra (1h), 7 thao tác và ranh giới dữ liệu (1h). M=6h thêm 2h đối chiếu nhất quán giữa đầu vào/đầu ra. P=10h thêm 4h nếu cần loại trường nhạy cảm hoặc sửa ranh giới theo phản hồi. | Nguyễn Hải Nam ước lượng | [#12](https://github.com/ThuHoai10/nhom08-66httt1/issues/12) |
 | `1.3.1` | Mô tả luồng giáo viên tạo kế hoạch bài dạy, bài giảng và hoạt động | Nguyễn Hải Nam | Dương Việt Anh | 5 | 7 | 11 | 7,3 | 1,0 | Hồi cứu: O=5h cho 3 luồng chính và 4 sơ đồ Mermaid (khoảng 1h/luồng + 2h vẽ/ghi chú). M=7h thêm 1h mô tả 6 nhánh lỗi và 1h Tech Lead rà. P=11h thêm 4h chỉnh sơ đồ/luồng nếu review phát hiện nhánh thiếu hoặc sai thứ tự. | Nguyễn Hải Nam ước lượng | [#13](https://github.com/ThuHoai10/nhom08-66httt1/issues/13) |
@@ -57,7 +57,7 @@
 | WBS / Issue | sigma / P−O | Lý do cần theo dõi | Hành động giảm rủi ro đề xuất |
 |---|---:|---|---|
 | `1.1.7` / #8 | 2,3 / 14 giờ | 20h họp đã xác nhận; phần việc kế hoạch/backlog/rủi ro và số buổi xử lý rủi ro bổ sung còn cần R xác nhận | Đối chiếu lịch sử họp, tránh tính trùng phiên rà yêu cầu ở `1.2.3`; cập nhật O/M/P nếu 8 buổi đã gồm họp rủi ro. |
-| `1.2.2` / #10 | 2,0 / 12 giờ | Khó tiếp cận giáo viên khảo sát | Liên hệ sớm; chuẩn bị phương án thay thế và xin GVHD chấp thuận nếu thiếu mẫu. |
+| `1.2.2` / #10 | 2,0 / 12 giờ | Khó tiếp cận giáo viên khảo sát | Đã khép lại: đủ mẫu tối thiểu 3 giáo viên ngày 15/12/2026, không cần phương án thay thế. |
 | `1.4.1` / #17 | 2,0 / 12 giờ | Khác biệt môi trường phát triển giữa máy thành viên | Dựng khung và kiểm tra chạy sớm trên môi trường nhóm thống nhất. |
 | `1.4.2` / #18 | 3,0 / 18 giờ | Nhiều form/trạng thái giao diện | Duyệt wireframe và làm luồng chính trước; chia sẻ component và rà theo mốc. |
 | `1.4.3` / #19 | 2,3 / 14 giờ | Prompt/đầu ra AI có thể cần nhiều vòng chỉnh | Chốt tiêu chí đầu ra và thử prompt sớm trên dữ liệu giả lập. |
@@ -83,7 +83,7 @@
 
 | Chỉ tiêu | Giá trị | Phép tính |
 |---|---:|---|
-| Tổng E | 328,5 giờ | Cộng E chưa làm tròn của 26 gói; từng dòng hiển thị 1 chữ số thập phân; tăng 8,0h do bóc tách thêm đầu ra ở `1.1.7` |
+| Tổng E | 328,5 giờ | Cộng E chưa làm tròn của 26 gói; nếu cộng các E đã làm tròn 1 chữ số thập phân thì được 328,6 giờ, lệch 0,1 giờ do làm tròn; tăng 8,0h do bóc tách thêm đầu ra ở `1.1.7` |
 | Dự phòng rủi ro **15%** (baseline được nhóm trưởng duyệt) | 49,3 giờ | 328,5 × 15% |
 | **Tổng effort gồm dự phòng** | **377,8 giờ** | 328,5 + 49,3 |
 | Khoảng tin cậy ~95% của tổng E (E ± 2·sigma) | 309,5 – 347,5 giờ | sigma tổng = 9,5 |
@@ -101,10 +101,25 @@ E của gói có nhiều người tham gia được tính trọn cho người R.
 | Dương Việt Anh | `1.1.4`, `1.3.3`, `1.3.4`, `1.4.1`, `1.4.4`, `1.4.5`, `1.4.7` | 7 | 87,5 |
 | Nguyễn Cẩm Vân | `1.1.5`, `1.5.1`, `1.5.2`, `1.5.3` | 4 | 40,5 |
 | Nguyễn Lê Anh Vũ | `1.1.1`, `1.1.6`, `1.3.2`, `1.4.2`, `1.4.3`, `1.4.6`, `1.5.4` | 7 | 102,0 |
-
 | **Tổng** |  | **26** | **328,5** |
 
-> Demand phân theo người R cộng thành 328,5 giờ. Capacity **423,63 giờ** là kịch bản 12 tuần với Focus Factor 0,75, chưa được cả nhóm xác nhận; mức tải cá nhân không đều như bảng `03`. Không kết luận “không cần leveling” chỉ từ tổng Capacity. Bảng `03` cần được cập nhật sau khi chốt lịch, giờ khả dụng từng người và phần hỗ trợ cụ thể.
+> Demand phân theo người R cộng thành 328,5 giờ. Capacity **423,63 giờ** là kịch bản 12 tuần với Focus Factor 0,75, chưa được cả nhóm xác nhận; mức tải cá nhân không đều như bảng `03`. Không kết luận “không cần leveling” chỉ từ tổng Capacity. Phần hỗ trợ cụ thể đã được phân ở Task04 (64,55 giờ qua 12 gói, không làm tăng tổng E); giờ khả dụng từng người vẫn cần xác nhận.
+
+### 3.2. Đối chiếu E với giờ thực tế các gói của Nguyễn Hải Nam
+
+Giờ thực tế là số hồi cứu do Nam xác nhận ngày 17/12/2026, không có time log.
+
+| WBS / Issue | E (giờ) | Thực tế (giờ) | Thực tế − E | Trạng thái |
+|---|---:|---:|---:|---|
+| `1.1.3` / #6 | 9,2 | 4 | −5,2 | Done |
+| `1.2.1` / #9 | 9,3 | 4 | −5,3 | Done |
+| `1.2.2` / #10 | 12,7 | 6 | −6,7 | Done |
+| `1.2.3` / #11 | 12,3 | 5 | −7,3 | Done |
+| `1.2.4` / #12 | 6,3 | 2 | −4,3 | Done |
+| `1.3.1` / #13 | 7,3 | 3 | Chưa kết luận | In Review, dự kiến còn 2 giờ |
+| **Tổng** | **57,2** | **24** |  |  |
+
+Năm gói đã Done dùng 21 giờ, bằng khoảng 42% của tổng E 49,8 giờ. Nguyên nhân chính là có dùng công cụ AI hỗ trợ soạn thảo tài liệu, điều mà ước lượng ban đầu chưa tính đến. Không sửa O/M/P theo số thực tế, để giữ baseline làm mốc so sánh. Mức chênh này chỉ rút ra từ gói tài liệu, không dùng để giảm E của các gói lập trình `1.4.x`.
 
 ## 4. Rà soát sáu nhóm công việc ẩn theo hướng dẫn TH3
 
@@ -126,44 +141,44 @@ Người R bổ sung vào ô Basis of Estimates theo cấu trúc: `O = [các bư
 
 ## 5. Đồng bộ dự kiến với GitHub Projects
 
-> Estimate dùng baseline đã được nhóm trưởng duyệt; ngày Start/Target chỉ điền sau khi đối chiếu lịch Project và mốc kế hoạch. Không tự điền ngày giả định. Issue `#8` đã được cập nhật trên Project thành 33,0 giờ theo thông tin của nhóm trưởng.
+> Estimate dùng baseline đã được nhóm trưởng duyệt. Start/Target Date lấy từ bảng Roadmap ở Task04 (`03_bieu_do_gantt_va_toi_uu_tien_do.md`, Mục 3). Theo checklist Task04 (S09), nhóm trưởng đã đối chiếu Project ngày 26/12/2026: đủ ngày cho 26 Issue và Estimate giữ theo PERT. Ngày của #1–#12 là lịch kế hoạch để trình bày, không phải ngày đóng Issue thực tế; ngày của #13–#28 là dự báo CPM.
 
 | WBS | Issue | Estimate E (giờ) | Start Date | Target Date | Đã đối chiếu Issue ID? | Đã cập nhật Estimate lên Project? |
 |---|---|---:|---|---|:-:|:-:|
-| `1.1.1` | [#1](https://github.com/ThuHoai10/nhom08-66httt1/issues/1) | 3,2 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.1.2` | [#2](https://github.com/ThuHoai10/nhom08-66httt1/issues/2) | 8,3 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.1.3` | [#6](https://github.com/ThuHoai10/nhom08-66httt1/issues/6) | 9,2 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.1.4` | [#5](https://github.com/ThuHoai10/nhom08-66httt1/issues/5) | 12,3 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.1.5` | [#3](https://github.com/ThuHoai10/nhom08-66httt1/issues/3) | 8,2 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.1.6` | [#7](https://github.com/ThuHoai10/nhom08-66httt1/issues/7) | 8,2 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.1.7` | [#8](https://github.com/ThuHoai10/nhom08-66httt1/issues/8) | 33,0 | Chờ đối chiếu | Chờ đối chiếu | [x] | [x] |
-| `1.2.1` | [#9](https://github.com/ThuHoai10/nhom08-66httt1/issues/9) | 9,3 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.2.2` | [#10](https://github.com/ThuHoai10/nhom08-66httt1/issues/10) | 12,7 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.2.3` | [#11](https://github.com/ThuHoai10/nhom08-66httt1/issues/11) | 12,3 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.2.4` | [#12](https://github.com/ThuHoai10/nhom08-66httt1/issues/12) | 6,3 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.3.1` | [#13](https://github.com/ThuHoai10/nhom08-66httt1/issues/13) | 7,3 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.3.2` | [#14](https://github.com/ThuHoai10/nhom08-66httt1/issues/14) | 12,3 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.3.3` | [#15](https://github.com/ThuHoai10/nhom08-66httt1/issues/15) | 10,2 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.3.4` | [#16](https://github.com/ThuHoai10/nhom08-66httt1/issues/16) | 10,3 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.4.1` | [#17](https://github.com/ThuHoai10/nhom08-66httt1/issues/17) | 12,7 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.4.2` | [#18](https://github.com/ThuHoai10/nhom08-66httt1/issues/18) | 21,0 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.4.3` | [#19](https://github.com/ThuHoai10/nhom08-66httt1/issues/19) | 15,7 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.4.4` | [#20](https://github.com/ThuHoai10/nhom08-66httt1/issues/20) | 12,7 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.4.5` | [#21](https://github.com/ThuHoai10/nhom08-66httt1/issues/21) | 12,7 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.4.6` | [#22](https://github.com/ThuHoai10/nhom08-66httt1/issues/22) | 18,7 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.4.7` | [#23](https://github.com/ThuHoai10/nhom08-66httt1/issues/23) | 16,7 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.5.1` | [#24](https://github.com/ThuHoai10/nhom08-66httt1/issues/24) | 9,3 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.5.2` | [#26](https://github.com/ThuHoai10/nhom08-66httt1/issues/26) | 12,7 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.5.3` | [#27](https://github.com/ThuHoai10/nhom08-66httt1/issues/27) | 10,3 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
-| `1.5.4` | [#28](https://github.com/ThuHoai10/nhom08-66httt1/issues/28) | 23,0 | Chờ đối chiếu | Chờ đối chiếu | [x] | [ ] |
+| `1.1.1` | [#1](https://github.com/ThuHoai10/nhom08-66httt1/issues/1) | 3,2 | 23/11/2026 | 25/11/2026 | [x] | [x] |
+| `1.1.2` | [#2](https://github.com/ThuHoai10/nhom08-66httt1/issues/2) | 8,3 | 26/11/2026 | 01/12/2026 | [x] | [x] |
+| `1.1.3` | [#6](https://github.com/ThuHoai10/nhom08-66httt1/issues/6) | 9,2 | 02/12/2026 | 07/12/2026 | [x] | [x] |
+| `1.1.4` | [#5](https://github.com/ThuHoai10/nhom08-66httt1/issues/5) | 12,3 | 08/12/2026 | 15/12/2026 | [x] | [x] |
+| `1.1.5` | [#3](https://github.com/ThuHoai10/nhom08-66httt1/issues/3) | 8,2 | 16/12/2026 | 21/12/2026 | [x] | [x] |
+| `1.1.6` | [#7](https://github.com/ThuHoai10/nhom08-66httt1/issues/7) | 8,2 | 22/12/2026 | 23/12/2026 | [x] | [x] |
+| `1.1.7` | [#8](https://github.com/ThuHoai10/nhom08-66httt1/issues/8) | 33,0 | 22/12/2026 | 23/12/2026 | [x] | [x] |
+| `1.2.1` | [#9](https://github.com/ThuHoai10/nhom08-66httt1/issues/9) | 9,3 | 08/12/2026 | 13/12/2026 | [x] | [x] |
+| `1.2.2` | [#10](https://github.com/ThuHoai10/nhom08-66httt1/issues/10) | 12,7 | 02/12/2026 | 10/12/2026 | [x] | [x] |
+| `1.2.3` | [#11](https://github.com/ThuHoai10/nhom08-66httt1/issues/11) | 12,3 | 14/12/2026 | 21/12/2026 | [x] | [x] |
+| `1.2.4` | [#12](https://github.com/ThuHoai10/nhom08-66httt1/issues/12) | 6,3 | 22/12/2026 | 23/12/2026 | [x] | [x] |
+| `1.3.1` | [#13](https://github.com/ThuHoai10/nhom08-66httt1/issues/13) | 7,3 | 23/12/2026 | 24/12/2026 | [x] | [x] |
+| `1.3.2` | [#14](https://github.com/ThuHoai10/nhom08-66httt1/issues/14) | 12,3 | 25/12/2026 | 01/01/2027 | [x] | [x] |
+| `1.3.3` | [#15](https://github.com/ThuHoai10/nhom08-66httt1/issues/15) | 10,2 | 23/12/2026 | 29/12/2026 | [x] | [x] |
+| `1.3.4` | [#16](https://github.com/ThuHoai10/nhom08-66httt1/issues/16) | 10,3 | 30/12/2026 | 04/01/2027 | [x] | [x] |
+| `1.4.1` | [#17](https://github.com/ThuHoai10/nhom08-66httt1/issues/17) | 12,7 | 05/01/2027 | 17/01/2027 | [x] | [x] |
+| `1.4.2` | [#18](https://github.com/ThuHoai10/nhom08-66httt1/issues/18) | 21,0 | 18/01/2027 | 01/02/2027 | [x] | [x] |
+| `1.4.3` | [#19](https://github.com/ThuHoai10/nhom08-66httt1/issues/19) | 15,7 | 02/02/2027 | 13/02/2027 | [x] | [x] |
+| `1.4.4` | [#20](https://github.com/ThuHoai10/nhom08-66httt1/issues/20) | 12,7 | 02/02/2027 | 08/02/2027 | [x] | [x] |
+| `1.4.5` | [#21](https://github.com/ThuHoai10/nhom08-66httt1/issues/21) | 12,7 | 02/02/2027 | 08/02/2027 | [x] | [x] |
+| `1.4.6` | [#22](https://github.com/ThuHoai10/nhom08-66httt1/issues/22) | 18,7 | 14/02/2027 | 26/02/2027 | [x] | [x] |
+| `1.4.7` | [#23](https://github.com/ThuHoai10/nhom08-66httt1/issues/23) | 16,7 | 18/01/2027 | 27/01/2027 | [x] | [x] |
+| `1.5.1` | [#24](https://github.com/ThuHoai10/nhom08-66httt1/issues/24) | 9,3 | 16/02/2027 | 26/02/2027 | [x] | [x] |
+| `1.5.2` | [#26](https://github.com/ThuHoai10/nhom08-66httt1/issues/26) | 12,7 | 27/02/2027 | 09/03/2027 | [x] | [x] |
+| `1.5.3` | [#27](https://github.com/ThuHoai10/nhom08-66httt1/issues/27) | 10,3 | 10/03/2027 | 18/03/2027 | [x] | [x] |
+| `1.5.4` | [#28](https://github.com/ThuHoai10/nhom08-66httt1/issues/28) | 23,0 | 02/03/2027 | 18/03/2027 | [x] | [x] |
 
 ### 5.1. Hai Issue chênh lệch so với 26 gói WBS
 
-Đối chiếu 28 Issue với 26 mã WBS cho thấy 2 Issue mang mã của **WBS phiên bản cũ**, không khớp từ điển WBS hiện hành:
+Đối chiếu 28 Issue với 26 mã WBS ngày 10/12/2026 cho thấy 2 Issue mang mã của **WBS phiên bản cũ**. Kiểm tra lại ngày 30/12/2026: #4 đã bị xóa khỏi kho, chỉ còn #25 đang mở.
 
 | Issue | Tiêu đề | Lý do chênh | Đề xuất |
 |---|---|---|---|
-| [#4](https://github.com/ThuHoai10/nhom08-66httt1/issues/4) | [WBS 1.1.3] Theo dõi tiến độ và quản lý dự án | Mã `1.1.3` hiện là "Lập tuyên bố phạm vi…" (#6). Việc theo dõi tiến độ nay nằm trong `1.1.7` (#8) | PM xem xét đóng hoặc gộp vào #8; **không** tính thành gói mới |
+| [#4](https://github.com/ThuHoai10/nhom08-66httt1/issues/4) | [WBS 1.1.3] Theo dõi tiến độ và quản lý dự án | Mã `1.1.3` hiện là "Lập tuyên bố phạm vi…" (#6). Việc theo dõi tiến độ nay nằm trong `1.1.7` (#8) | Đã xóa khỏi kho; việc theo dõi tiến độ tính trong #8 |
 | [#25](https://github.com/ThuHoai10/nhom08-66httt1/issues/25) | [WBS 1.6.2] Tổng hợp kết quả đánh giá | WBS hiện hành không còn hạng mục `1.6`. Nội dung nằm trong `1.5.3` (#27) | PM xem xét đóng hoặc gộp vào #27; **không** tính thành gói mới |
 
 Hai Issue này không được cộng vào effort ở Mục 2–3.
@@ -173,8 +188,9 @@ Hai Issue này không được cộng vào effort ở Mục 2–3.
 - [x] Nhóm trưởng duyệt baseline PERT 328,5 giờ ngày 17/12/2026. Người R cập nhật PM nếu có căn cứ thực tế làm thay đổi O/M/P; việc PM duyệt baseline không ghi thay thành xác nhận cá nhân của R.
 - [x] Nhóm trưởng duyệt tỷ lệ dự phòng 15% ngày 17/12/2026; tổng dự phòng 49,3 giờ.
 - [ ] Dương Việt Anh xác nhận O/M/P và Basis of Estimates cho các gói R phụ trách: `1.1.4`, `1.3.3`, `1.3.4`, `1.4.1`, `1.4.4`, `1.4.5`, `1.4.7`. Hiện các dòng này ghi PM duyệt baseline; chưa coi đó là xác nhận cá nhân của R.
-- [ ] PM quyết định xử lý Issue #4 và #25.
-- [ ] Cập nhật Estimate theo baseline đã duyệt cho các Issue còn lại; đối chiếu Start/Target Date trên Project và đồng bộ lại tệp `03`, `05`.
+- [x] Issue #4 (mã WBS cũ) đã được xóa khỏi kho.
+- [ ] PM quyết định đóng hoặc gộp Issue #25 vào #27.
+- [x] Estimate và Start/Target Date đã được nhóm trưởng đối chiếu trên Project ngày 26/12/2026 (Task04, checklist S09).
 
 | Phiên bản | Ngày | Nội dung | Người thực hiện |
 |---|---|---|---|
@@ -183,3 +199,4 @@ Hai Issue này không được cộng vào effort ở Mục 2–3.
 | v0.3 | 14/12/2026 | Cập nhật effort họp 1.1.7 theo xác nhận của R; tính lại E, sigma, tổng và dự phòng; các R khác vẫn chờ xác nhận | Nguyễn Thị Thu Hoài / Nguyễn Hải Nam |
 | v0.4 | 16/12/2026 | Bóc tách cơ sở O/M/P bottom-up cho `1.1.2` và `1.1.7`; ghi rõ giả định/điểm cần R xác nhận; cập nhật tổng sơ bộ | Nguyễn Thị Thu Hoài |
 | v0.5 | 17/12/2026 | Nhóm trưởng duyệt baseline tổng PERT 328,5 giờ, dự phòng 15% và tổng kế hoạch 377,8 giờ; đồng bộ ghi chú trạng thái phê duyệt | Nguyễn Thị Thu Hoài |
+| v0.6 | 30/12/2026 | Rà soát lại: thêm đối chiếu E với giờ thực tế của Nam (Mục 3.2); điền Start/Target Date theo Task04; cập nhật kết quả khảo sát, trạng thái #4/#25; sửa bảng 3.1 bị ngắt dòng. Không đổi O/M/P và tổng E | Nguyễn Hải Nam |
