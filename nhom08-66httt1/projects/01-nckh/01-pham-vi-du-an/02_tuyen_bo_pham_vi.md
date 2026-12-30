@@ -64,7 +64,7 @@ Giáo viên xem lại, chỉnh sửa, lưu hoặc loại bỏ bản nháp. Nội
 - Thẩm định chuyên môn sư phạm hoặc bảo đảm nội dung AI tạo ra đúng hoàn toàn với chương trình giáo dục phổ thông.
 - Tích hợp với hệ thống quản lý trường học, sổ điểm điện tử, hệ thống quản lý học tập (LMS) hoặc tài khoản của Bộ/Sở giáo dục.
 - Thu thập, lưu trữ hoặc xử lý dữ liệu cá nhân của học sinh.
-- Ứng dụng di động (Android/iOS) riêng; chỉ hỗ trợ trình duyệt Web trên máy tính.
+- Ứng dụng di động (Android/iOS) riêng; chỉ hỗ trợ trình duyệt Web trên máy tính. Từ "responsive" ở gói `1.3.2` được hiểu là giao diện co giãn theo các độ rộng màn hình máy tính từ 1280px (`NFR-USE-01`), không cam kết tối ưu cho điện thoại.
 - Chức năng cộng tác thời gian thực (nhiều giáo viên cùng sửa), chia sẻ cộng đồng, chấm điểm hay quản lý lớp học.
 - Xuất bản bài giảng dạng slide/video hoàn chỉnh; tạo hình ảnh, âm thanh bằng AI.
 - Phân quyền nhiều vai trò phức tạp (quản trị trường, tổ trưởng, hiệu trưởng...), thanh toán, gói dịch vụ trả phí.
@@ -74,17 +74,17 @@ Mọi yêu cầu thuộc danh sách trên chỉ được đưa vào dự án th�
 
 ## 5. Giả định (Assumptions)
 
-- Nhóm tiếp cận được tối thiểu 3 giáo viên phổ thông (qua người quen, trường cũ hoặc giảng viên giới thiệu) để phỏng vấn/khảo sát và góp ý prototype.
+- Nhóm tiếp cận được tối thiểu 3 giáo viên phổ thông (qua người quen, trường cũ hoặc giảng viên giới thiệu) để phỏng vấn/khảo sát và góp ý prototype. *Cập nhật 15/12/2026: phần khảo sát đã có trả lời của 3 giáo viên (`05_khao_sat_giao_vien.md`); phần góp ý prototype vẫn là giả định.*
 - Có ít nhất một dịch vụ AI có API dùng được bằng gói miễn phí hoặc chi phí thấp, đủ cho phát triển và demo; dịch vụ ổn định trong thời gian học phần.
 - Các mẫu nội dung (môn học, chủ đề, ví dụ kế hoạch bài dạy) dùng để demo là dữ liệu minh họa do nhóm tự xây dựng hoặc lấy từ nguồn công khai, được phép sử dụng.
-- 5 thành viên duy trì tham gia đầy đủ đến hết học phần; mỗi thành viên dành khoảng 6–8 giờ/tuần cho dự án.
+- 5 thành viên duy trì tham gia đầy đủ đến hết học phần; mức thời gian lập kế hoạch là 8–11,34 giờ rảnh/tuần tùy người theo Task03 (`01_co_cau_va_nang_luc_nguon_luc.md`, thay cho mức 6–8 giờ/tuần ước lượng ban đầu). Đây là giả định kế hoạch, chưa được cả nhóm xác nhận.
 - Các thành viên có máy tính cá nhân cài được Node.js, Python, PostgreSQL và có tài khoản GitHub.
 - Giảng viên chấp nhận sản phẩm ở mức prototype minh họa, không yêu cầu triển khai thực tế.
 - Bộ công nghệ trong `danhsachnhom.md` (React + TypeScript + Vite, FastAPI, PostgreSQL) hiện là phương án đề xuất; Tech Lead và nhóm cần xác nhận phiên bản/công nghệ trước khi triển khai. Không xem công nghệ đề xuất là cam kết nếu chưa được thống nhất.
 
 ## 6. Ràng buộc (Constraints)
 
-- **Thời gian:** Dự án thực hiện trong khuôn khổ một học kỳ của học phần QLDACNTT; các mốc nộp từng nhiệm vụ và hạn nộp đồ án cuối kỳ theo lịch giảng viên công bố. Không gia hạn ngoài lịch học phần.
+- **Thời gian:** Dự án thực hiện trong khuôn khổ một học kỳ của học phần QLDACNTT; các mốc nộp từng nhiệm vụ và hạn nộp đồ án cuối kỳ theo lịch giảng viên công bố. Không gia hạn ngoài lịch học phần. Lịch kế hoạch hiện hành ở Task04 là 23/12/2026–23/03/2027, dự báo xong 18/03/2027; hạn nộp hồ sơ và bảo vệ vẫn theo thông báo của giảng viên.
 - **Nhân lực:** Nhóm gồm 5 thành viên (1 PM, 1 BA, 1 Tech Lead, 1 QA/Risk, 1 Dev/Docs); phân công theo tài liệu `danhsachnhom.md`. Thành viên đồng thời học các học phần khác nên thời gian dành cho dự án có hạn.
 - **Công nghệ:** Frontend dự kiến React + TypeScript + Vite; backend dự kiến Python 3.12+ với FastAPI; cơ sở dữ liệu dự kiến PostgreSQL 16+; AI dự kiến tích hợp qua API bên ngoài. Các lựa chọn và phiên bản phải được Tech Lead/nhóm xác nhận trước khi triển khai. Quản lý mã nguồn bằng Git/GitHub trên nhánh `nhom08-66httt1` của kho Fork. Không commit API key, mật khẩu, tệp `.env` và tệp rác; chỉ thao tác trong thư mục `nhom08-66httt1/`.
 - **Ngân sách:** Không có ngân sách chính thức; ưu tiên công cụ miễn phí, gói miễn phí của dịch vụ AI. Chi phí phát sinh (nếu có) phải được cả nhóm thống nhất trước.
