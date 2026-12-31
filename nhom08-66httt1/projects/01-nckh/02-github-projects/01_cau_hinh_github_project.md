@@ -21,9 +21,9 @@
 
 | Hạng mục quản trị | Đường dẫn truy cập | Trạng thái / nội dung |
 |---|---|---|
-| **GitHub Project (Projects v2)** | [Mở Project #4](https://github.com/users/ThuHoai10/projects/4) | Public; tên hiện tại `TASK02 - Quản lý dự án NCKH nền tảng Web tích hợp AI` |
+| **GitHub Project (Projects v2)** | [Mở Project #4](https://github.com/users/ThuHoai10/projects/4) | Public; tên đã chuẩn hóa `[QLDACNTT] nhom08-66httt1 -  Quản lý dự án NCKH nền tảng Web tích hợp AI` |
 | **Kho lưu trữ của nhóm** | [ThuHoai10/nhom08-66httt1](https://github.com/ThuHoai10/nhom08-66httt1) | Nhánh làm việc `nhom08-66httt1` |
-| **Danh sách GitHub Issues** | [Mở danh sách Issues](https://github.com/ThuHoai10/nhom08-66httt1/issues?q=is%3Aissue) | 28 Issue đã được tạo; 26 Issue khớp WBS hiện hành và 2 Issue có mã WBS cũ |
+| **Danh sách GitHub Issues** | [Mở danh sách Issues](https://github.com/ThuHoai10/nhom08-66httt1/issues?q=is%3Aissue) | 26 Issue khớp WBS hiện hành (`#1–#3`, `#5–#24`, `#26–#28`); `#4` đã xóa, `#25` đã đóng (`not planned`), `#29` là `[CR-01]` |
 | **Danh sách Milestones** | [Mở Milestones](https://github.com/ThuHoai10/nhom08-66httt1/milestones) | Gom công việc theo 5 hạng mục WBS cấp 2 |
 | **Minh chứng ảnh** | Thư mục [`images/`](images/) | Ảnh Table, Board, Roadmap và chi tiết Issue; từng ảnh dưới 2 MB |
 
@@ -31,7 +31,7 @@
 |---|---|---|
 | Chủ sở hữu Project | Tài khoản `ThuHoai10` | Theo URL nhóm trưởng cung cấp |
 | Project number | `4` | Theo URL nhóm trưởng cung cấp |
-| Tên Project hiện tại | `TASK02 - Quản lý dự án NCKH nền tảng Web tích hợp AI` | Cần đổi theo cú pháp đề bài: `[QLDACNTT] nhom08-66httt1 - Nghiên cứu và xây dựng nền tảng Web tích hợp AI hỗ trợ giáo viên phổ thông soạn kế hoạch bài dạy, bài giảng và hoạt động chuyên môn` |
+| Tên Project hiện tại | `[QLDACNTT] nhom08-66httt1 -  Quản lý dự án NCKH nền tảng Web tích hợp AI` | Đã cập nhật đúng cú pháp trên GitHub Project #4 |
 | Repository được liên kết | `ThuHoai10/nhom08-66httt1` | Thấy ở Issue detail và các item trên Project |
 | Visibility | Public | Thấy trên Issue detail |
 | Thành viên/quyền truy cập | Project đặt Public | Nhóm trưởng cần kiểm tra đủ 5 thành viên có quyền Write trong Manage access |

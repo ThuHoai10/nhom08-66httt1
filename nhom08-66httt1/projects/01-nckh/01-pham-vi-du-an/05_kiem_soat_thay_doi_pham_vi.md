@@ -90,17 +90,17 @@ Mọi phiếu yêu cầu thay đổi sử dụng thống nhất **15 trường t
 
 | Mã CR | Ngày | Người đề xuất | Nội dung thay đổi | Ảnh hưởng | Quyết định | Người phê duyệt | Trạng thái |
 |---|---|---|---|---|---|---|---|
-| — | — | — | Chưa ghi nhận CR chính thức tại thời điểm lập tài liệu | — | — | — | Chưa phát sinh |
+| `CR-01` | 31-12-2026 | Giảng viên / Mô phỏng Task 02 | Tích hợp đồng bộ kế hoạch bài dạy với hệ thống LMS của trường ([#29](https://github.com/ThuHoai10/nhom08-66httt1/issues/29)) | Ngoài phạm vi 26 gói WBS; phát sinh API/bảo mật LMS | Từ chối (Out-of-Scope) | Nguyễn Thị Thu Hoài (PM) | Đóng (`not planned`) |
 
 ## 8. Chốt baseline và rà soát đồng bộ
 
 Trước khi xem bộ hồ sơ là baseline thống nhất, PM và người phụ trách các tài liệu đối chiếu:
 
-- [ ] Mục tiêu OBJ tại `01` liên kết với deliverables D1–D7 tại `02`.
-- [ ] Tiêu chí nghiệm thu và ranh giới In-Scope/Out-of-Scope tại `02` được phản ánh trong WBS `03`.
-- [ ] Mỗi gói WBS cấp cuối có tối thiểu một `R` và đúng một `A` trong ma trận `04`.
-- [ ] Thẩm quyền, trạng thái, bước xử lý CR ở `04` và `05` không mâu thuẫn.
-- [ ] Thông tin công nghệ chưa được nhóm xác nhận được ghi là phương án đề xuất.
-- [ ] Change Log chỉ ghi CR thực tế; ví dụ minh họa được đánh dấu giả định.
+- [x] Mục tiêu OBJ tại `01` liên kết với deliverables D1–D7 tại `02`.
+- [x] Tiêu chí nghiệm thu và ranh giới In-Scope/Out-of-Scope tại `02` được phản ánh trong WBS `03`.
+- [x] Mỗi gói WBS cấp cuối có tối thiểu một `R` và đúng một `A` trong ma trận `04`.
+- [x] Thẩm quyền, trạng thái, bước xử lý CR ở `04` và `05` không mâu thuẫn.
+- [x] Thông tin công nghệ chưa được nhóm xác nhận được ghi là phương án đề xuất (được chốt chi tiết ở `1.3.4`).
+- [x] Change Log ghi nhận `[CR-01]` ([#29](https://github.com/ThuHoai10/nhom08-66httt1/issues/29)); các ví dụ minh họa tại mục 6.1 được đánh dấu riêng.
 
 Mỗi lần CR được duyệt, cập nhật các tài liệu bị ảnh hưởng cùng lúc, ghi mã CR, ngày hiệu lực và commit liên quan. Chỉ nâng phiên bản baseline sau khi PM và người phụ trách tài liệu hoàn tất rà soát; việc đánh số phiên bản cụ thể do nhóm thống nhất.

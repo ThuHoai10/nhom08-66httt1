@@ -3,7 +3,7 @@
 - **Người phụ trách:** Dương Việt Anh (Tech Lead)
 - **Căn cứ:** WBS/RACI Task01, PERT Task03 (`02_bang_uoc_luong_pert_wbs.md`) và Capacity kế hoạch toàn kỳ trong `01_co_cau_va_nang_luc_nguon_luc.md`.
 
-> **Trạng thái:** Báo cáo dùng quy ước **12 tuần kế hoạch (84 ngày)** để xấp xỉ 3 tháng; chưa gắn với ngày bắt đầu/kết thúc lịch cụ thể. Giờ rảnh/tuần lần lượt là Hoài 8h, Nam 10h, Việt Anh 9,73h, Vân 8h và Anh Vũ 11,34h; đây là giả định kế hoạch chưa được cả năm thành viên xác nhận. Với Focus Factor 0,75, Capacity kế hoạch là Hoài 72h, Nam 90h, Việt Anh 87,57h, Vân 72h và Anh Vũ 102,06h; tổng **423,63 giờ**. Demand PERT baseline là **328,5 giờ**. Bảng dưới đây là đánh giá trước khi có xác nhận Capacity và trước khi áp dụng leveling; không được hiểu là kết quả cân bằng đã triển khai.
+> **Trạng thái:** Báo cáo dùng quy ước **12 tuần kế hoạch (84 ngày)** để xấp xỉ 3 tháng; chưa gắn với ngày bắt đầu/kết thúc lịch cụ thể. Giờ rảnh/tuần lần lượt là Hoài 8h (**đã xác nhận 31/12/2026**), Nam 10h, Việt Anh 9,73h, Vân 8h và Anh Vũ 11,34h (4 thành viên còn lại vẫn là giả định kế hoạch chưa xác nhận theo lịch cá nhân). Với Focus Factor 0,75, Capacity kế hoạch là Hoài 72h (đã xác nhận), Nam 90h, Việt Anh 87,57h, Vân 72h và Anh Vũ 102,06h; tổng **423,63 giờ**. Demand PERT baseline là **328,5 giờ**. Bảng dưới đây là đánh giá trước khi có xác nhận Capacity của đủ 5 thành viên và trước khi áp dụng leveling.
 
 ## 1. Cơ sở và nguyên tắc đánh giá
 

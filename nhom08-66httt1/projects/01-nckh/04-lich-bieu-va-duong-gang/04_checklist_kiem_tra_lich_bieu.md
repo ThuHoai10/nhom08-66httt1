@@ -2,8 +2,8 @@
 
 **Cửa sổ mục tiêu:** 23/12/2026–23/03/2027 (90 ngày lịch).
 
-**Forecast CPM sau cân bằng tải:** kết thúc hết 18/03/2027, còn 4 ngày dự phòng.
-**Capacity:** 453,89 giờ theo giả định Task03 (47,07 giờ rảnh/tuần × FF 0,75 × 90/7); đây là kịch bản kế hoạch, không phải timesheet thực tế.
+**Schedule Baseline sau cân bằng tải (PM đã chốt):** kết thúc hết 18/03/2027, còn 4 ngày dự phòng.
+**Capacity:** 453,89 giờ theo quy ước 90 ngày (47,07 giờ rảnh/tuần × FF 0,75 × 90/7); trong đó Hoài đã xác nhận `8h/tuần`, các thành viên còn lại dùng theo baseline Task03.
 
 | Mã | Tiêu chí | Kết quả hiện tại | Minh chứng/vị trí |
 |---|---|---|---|

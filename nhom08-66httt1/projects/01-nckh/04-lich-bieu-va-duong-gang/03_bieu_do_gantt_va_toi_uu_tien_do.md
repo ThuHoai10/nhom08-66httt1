@@ -6,7 +6,7 @@
 
 Cửa sổ kế hoạch là **23/12/2026–23/03/2027**. #11 và #12 đã Done; #13 còn 2h. Demand còn lại **200,3h**. Capacity kế hoạch kế thừa Task03 là `47,07 giờ rảnh/tuần × 0,75 × 90/7 = 453,89h`; việc chia hỗ trợ 64,55h không làm tăng tổng PERT. Đây là Capacity theo kịch bản Task03.
 
-Khi quy đổi Effort theo đội hình đã cân bằng, CPM dự báo hoàn thành **18/03/2027**, sớm hạn 23/03 **4 ngày**. Đây là forecast deterministic theo capacity Task03, không giảm PERT E.
+Khi quy đổi Effort theo đội hình đã cân bằng, CPM đạt mốc hoàn thành **18/03/2027**, sớm hạn 23/03 **4 ngày**. Đây là **Schedule Baseline đã được PM (`ThuHoai10`) chốt** cho lộ trình 3 tháng của đề tài NCKH (không giảm PERT E; giữ điều kiện theo dõi Fast Tracking `SS+0/FF+0`).
 
 Ngày #1–#12 là mốc lịch sử/Project; giữ ngày thực tế nếu Project khác. Ngày #13–#28 là forecast CPM theo quan hệ và Capacity Task03. Gantt dùng ngày lịch, tính cả ngày bắt đầu và kết thúc.
 

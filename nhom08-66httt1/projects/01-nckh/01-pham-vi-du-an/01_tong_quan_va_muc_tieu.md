@@ -32,7 +32,7 @@ Trong phạm vi đề tài học phần, sản phẩm hướng đến việc ngh
 
 ## 4. Mục tiêu dự án (SMART)
 
-> Các chỉ số dưới đây là mục tiêu kế hoạch đề xuất để lập phạm vi và WBS, chưa phải kết quả khảo sát hay nghiệm thu. Nhóm cần xác nhận khả năng tiếp cận giáo viên, nguồn lực và lịch học phần trước khi chốt; thời hạn cụ thể căn cứ lịch do giảng viên công bố.
+> **Trạng thái đã chốt (PM xác nhận 31/12/2026):** Các mục tiêu `OBJ-01` đến `OBJ-04` là mục tiêu chính thức của dự án; kết quả khảo sát và kiểm thử thực tế được ghi nhận tại các hồ sơ Task 02–04. Mốc bảo vệ cuối kỳ học phần dự kiến trong vòng 2 tuần sau Tết Dương 2027 (theo Milestone `M_FINAL`).
 
 | Mã | Mục tiêu cụ thể (Specific / Relevant) | Chỉ số đo lường (Measurable) | Cách thực hiện và minh chứng (Achievable) | Thời hạn (Time-bound) |
 |---|---|---|---|---|

@@ -55,7 +55,6 @@ Các owner dưới đây đề xuất theo vai trò hiện có; PM xác nhận v
 |---|---|---|---|
 | R-01 | Thành viên thiếu thời gian do lịch học hoặc công việc cá nhân, làm chậm gói WBS. | Nguyễn Thị Thu Hoài (PM) | R báo sớm khi bị vướng; PM rà backlog/ưu tiên và đề xuất điều chỉnh theo thống nhất nhóm. |
 | R-02 | Estimate chưa chính xác hoặc tải tập trung ở một số thành viên. | R của từng gói; PM theo dõi tổng thể | R xác nhận E; PM rà tổng tải định kỳ và chỉ điều chuyển khi thành viên liên quan thống nhất. |
-| [#14 – WBS 1.3.2](https://github.com/ThuHoai10/nhom08-66httt1/issues/14) | Nguyễn Lê Anh Vũ (`Zenom3224`) | Commit `[task02]` trên nhánh `nhom08-66httt1` (`Refs #14`) | [Bình luận xác nhận #14](https://github.com/ThuHoai10/nhom08-66httt1/issues/14) | Chờ Tech Lead (`VietAnh2301`) duyệt AC sau khi hoàn tất wireframe | Đã nhận việc, chuyển `In Progress`, xác nhận Estimate 12,3 giờ và phụ thuộc `#11, #12, #13` |
 | R-03 | Không tiếp cận đủ giáo viên để khảo sát nhu cầu. | Nguyễn Hải Nam (BA) | Liên hệ sớm qua các kênh phù hợp; nếu không đủ mẫu, xin GVHD chấp thuận phương án thay thế và ghi rõ giới hạn. |
 | R-04 | API AI bị giới hạn/lỗi hoặc lộ khóa truy cập. | Dương Việt Anh (Tech Lead) | Thử tích hợp sớm, xử lý lỗi/timeout, giữ khóa ngoài mã nguồn và giới hạn dữ liệu gửi đi. |
 | R-05 | Yêu cầu phát sinh làm tăng phạm vi hoặc ảnh hưởng thời gian. | Nguyễn Thị Thu Hoài (PM) | Tạo CR, đánh giá tác động WBS/thời gian/nhân lực; không triển khai trước khi được phê duyệt. |
@@ -96,13 +95,13 @@ PM cần đăng nội dung trên thành Issue thật, gắn `type:change-request
 
 | Trường thông tin | Kết quả |
 |---|---|
-| Link Issue `[CR-01]` | Nhóm trưởng tạo Issue mới trên kho nhóm, gắn `type:change-request`, rồi chèn link tại đây |
-| Nguồn phát sinh và yêu cầu mới | Ghi rõ người đề xuất, lý do, đầu ra mong muốn và phần nằm ngoài baseline Task01 |
-| Tác động tới WBS, tiến độ, nhân lực | R và PM đánh giá các gói bị ảnh hưởng, Estimate/Target Date và tải thành viên |
-| Phương án đề xuất | Chấp nhận và cập nhật baseline, hoặc từ chối/hoãn; ghi căn cứ quyết định |
-| Quyết định PM | PM ghi quyết định thật trong Issue/comment; nếu từ chối, thêm `out-of-scope` và đóng `not planned` |
+| Link Issue `[CR-01]` | [#29 – `[CR-01] Tích hợp đồng bộ kế hoạch bài dạy với hệ thống LMS của trường`](https://github.com/ThuHoai10/nhom08-66httt1/issues/29) |
+| Nguồn phát sinh và yêu cầu mới | Tình huống mô phỏng Task 02: đề xuất gửi kế hoạch bài dạy trực tiếp sang LMS trường bằng tài khoản trường (ngoài 26 gói WBS Task 01). |
+| Tác động tới WBS, tiến độ, nhân lực | Phát sinh khảo sát API LMS, thiết kế, tích hợp, bảo mật và kiểm thử — có nguy cơ ảnh hưởng đường găng. |
+| Phương án đề xuất | Từ chối đưa vào prototype hiện tại; lưu làm hướng phát triển sau học phần. |
+| Quyết định PM | Đã ghi quyết định trực tiếp trên [#29](https://github.com/ThuHoai10/nhom08-66httt1/issues/29), gắn nhãn `type:change-request`, `out-of-scope` và đóng Issue với lý do `not planned`. |
 
-**Tình trạng:** hồ sơ local hiện chưa có link hoặc kết quả mô phỏng CR-01; không ghi là đã hoàn thành trước khi Issue tồn tại và quyết định được lưu trên GitHub.
+**Tình trạng:** Đã tạo và đóng Issue `#29` (`[CR-01]`) trên GitHub với quyết định chính thức của PM (`ThuHoai10`). Issue `#4` đã xóa và `#25` đã đóng (`not planned`).
 
 ## D. Theo dõi đóng góp cá nhân
 

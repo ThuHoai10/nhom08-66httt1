@@ -25,7 +25,7 @@ Ma trận dưới đây ánh xạ với 26 gói công việc cấp cuối đã �
 
 | Mã WBS / công việc | Nguyễn Thị Thu Hoài | Nguyễn Hải Nam | Dương Việt Anh | Nguyễn Cẩm Vân | Nguyễn Lê Anh Vũ |
 |---|---|---|---|---|---|
-| 1.1.1 Kiểm tra kho lưu trữ nhóm, danh sách thành viên và quy chuẩn Git | A | I | C | I | R |
+| 1.1.1 Kiểm tra kho lưu trữ nhóm, danh sách thành viên và quy chuẩn Git | A/R | I | C | I | C |
 | 1.1.2 Chốt bối cảnh, mục tiêu SMART và các bên liên quan | A/R | C | C | C | I |
 | 1.1.3 Lập tuyên bố phạm vi ba luồng AI và tiêu chí nghiệm thu | A | R | C | C | C |
 | 1.1.4 Phân rã WBS ba cấp và lập từ điển cho 26 gói công việc | C | C | A/R | C | I |

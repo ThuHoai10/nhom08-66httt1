@@ -48,7 +48,7 @@ Bảng dưới đây mô tả **Capacity kế hoạch cho quy ước 12 tuần**
 
 | Thành viên | Vai trò | Số tuần kế hoạch | Giờ rảnh/tuần (giả định kế hoạch) | Focus Factor | Capacity kế hoạch (giờ) |
 |---|---|---:|---:|---:|---:|
-| Nguyễn Thị Thu Hoài | PM | 12 | 8 | 0,75 | 72 |
+| Nguyễn Thị Thu Hoài | PM | 12 | 8 (đã xác nhận) | 0,75 | 72 (đã xác nhận) |
 | Nguyễn Hải Nam | BA | 12 | 10 | 0,75 | 90 |
 | Dương Việt Anh | Tech Lead | 12 | 9,73 | 0,75 | 87,57 |
 | Nguyễn Cẩm Vân | QA/Risk | 12 | 8 | 0,75 | 72 |
@@ -66,13 +66,13 @@ Thang tham chiếu: 1 = mới làm quen; 2 = cần hướng dẫn; 3 = làm vi�
 
 | Thành viên | PM/điều phối | BA/nghiên cứu | Kiến trúc/backend | Frontend | AI/prompt | QA/rủi ro | Tài liệu/demo |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Nguyễn Thị Thu Hoài (PM) | 3 | 2 | 1 | 1 | 1 | 2 | 3 |
+| Nguyễn Thị Thu Hoài (PM) ✔ | 3 | 2 | 1 | 1 | 1 | 2 | 3 |
 | Nguyễn Hải Nam (BA) ✔ | 2 | 3 | 1 | 1 | 2 | 2 | 3 |
 | Dương Việt Anh (Tech Lead) | 2 | 2 | 3 | 2 | 2 | 2 | 2 |
 | Nguyễn Cẩm Vân (QA/Risk) | 2 | 2 | 1 | 1 | 2 | 3 | 2 |
 | Nguyễn Lê Anh Vũ (Dev/Docs) ✔ | 2 | 2 | 2 | 3 | 2 | 2 | 3 |
 
-Điểm chưa có dấu ✔ là điểm khởi tạo theo vai trò, cần người đó tự xác nhận. ✔ = thành viên đã tự xác nhận giữ nguyên điểm: Nguyễn Hải Nam (15/12/2026) và Nguyễn Lê Anh Vũ (17/12/2026). Ma trận vì vậy **chưa phải self-assessment đủ 5/5 thành viên**.
+Điểm chưa có dấu ✔ là điểm khởi tạo theo vai trò, cần người đó tự xác nhận. ✔ = thành viên đã tự xác nhận giữ nguyên điểm: Nguyễn Hải Nam (15/12/2026), Nguyễn Lê Anh Vũ (17/12/2026) và Nguyễn Thị Thu Hoài (31/12/2026). Ma trận vì vậy **cần thêm xác nhận của Dương Việt Anh và Nguyễn Cẩm Vân**.
 
 ### Khoảng trống kỹ năng và điểm nghẽn cần theo dõi
 

@@ -4,7 +4,7 @@
 
 | WBS | Tên gói công việc | Issue | Labels (type + priority) | Priority field | Milestone | Phase | R (RACI) | Assignee hiện trên Issue | Estimate (giờ) | Start Date | Target Date | Depends on | Status trên Project |
 |---|---|---|---|---|---|---|---|---|---:|---|---|---|---|
-| `1.1.1` | Kiểm tra kho lưu trữ nhóm, danh sách thành viên và quy chuẩn Git | [#1](https://github.com/ThuHoai10/nhom08-66httt1/issues/1) | `type:docs`, `priority:high` | `High` | 1.1 Khởi tạo và quản lý phạm vi | 1.1 Khởi tạo và quản lý phạm vi | `Zenom3224` | `Zenom3224` (đã đồng bộ từ `ThuHoai10`) | 3,2 | 2026-12-07 | 2026-12-10 | Không có | Done |
+| `1.1.1` | Kiểm tra kho lưu trữ nhóm, danh sách thành viên và quy chuẩn Git | [#1](https://github.com/ThuHoai10/nhom08-66httt1/issues/1) | `type:docs`, `priority:high` | `High` | 1.1 Khởi tạo và quản lý phạm vi | 1.1 Khởi tạo và quản lý phạm vi | `ThuHoai10` | `ThuHoai10` | 3,2 | 2026-11-23 | 2026-11-25 | Không có | Done |
 | `1.1.2` | Chốt bối cảnh, mục tiêu SMART và các bên liên quan | [#2](https://github.com/ThuHoai10/nhom08-66httt1/issues/2) | `type:docs`, `priority:high` | `High` | 1.1 Khởi tạo và quản lý phạm vi | 1.1 Khởi tạo và quản lý phạm vi | `ThuHoai10` | Kiểm tra Assignee trên Project | 8,3 | Cần đồng bộ từ Project | Cần đồng bộ từ Project | R xác nhận nếu có; không có thì ghi “Không có” | Cập nhật từ Project trước khi nộp |
 | `1.1.3` | Lập tuyên bố phạm vi ba luồng AI và tiêu chí nghiệm thu | [#6](https://github.com/ThuHoai10/nhom08-66httt1/issues/6) | `type:docs`, `priority:high` | `High` | 1.1 Khởi tạo và quản lý phạm vi | 1.1 Khởi tạo và quản lý phạm vi | `NguyenHNam241` | Kiểm tra Assignee trên Project | 9,2 | Cần đồng bộ từ Project | Cần đồng bộ từ Project | R xác nhận nếu có; không có thì ghi “Không có” | Cập nhật từ Project trước khi nộp |
 | `1.1.4` | Phân rã WBS ba cấp và lập từ điển cho 26 gói công việc | [#5](https://github.com/ThuHoai10/nhom08-66httt1/issues/5) | `type:docs`, `priority:high` | `High` | 1.1 Khởi tạo và quản lý phạm vi | 1.1 Khởi tạo và quản lý phạm vi | `VietAnh2301` | Kiểm tra Assignee trên Project | 12,3 | Cần đồng bộ từ Project | Cần đồng bộ từ Project | R xác nhận nếu có; không có thì ghi “Không có” | Cập nhật từ Project trước khi nộp |
@@ -36,8 +36,8 @@
 - Estimate ghi theo person-hours; cột E trong PERT hiện còn chờ R xác nhận.
 - Start Date, Target Date và Status phải lấy từ GitHub Project. Không suy ngược trạng thái Task02 từ các cập nhật sau mốc báo cáo.
 - Task01 chưa khai báo dependency cho từng WBS. R xác nhận quan hệ thực tế; không có thì ghi `Không có`.
-- Issue #1 hiện được gán cho Nguyễn Thị Thu Hoài (`ThuHoai10`); R theo RACI Task01 là Nguyễn Lê Anh Vũ (`Zenom3224`). Báo cáo giữ riêng Assignee thực tế và RACI để không nhập nhằng. Phiếu Task02 yêu cầu Assignee là R, nên nhóm cần cập nhật RACI hoặc thống nhất lại phân công trên Project trước khi nộp.
+- Issue `#1` (`1.1.1`) đã được thống nhất thuộc về Nguyễn Thị Thu Hoài (`ThuHoai10`) cả trên RACI lẫn GitHub Issue/Assignee.
 
-**Tổng:** 26 gói WBS hiện hành. Issue #4 và #25 cần PM quyết định gộp/đóng riêng.
+**Tổng:** 26 gói WBS hiện hành. Issue `#4` đã được xóa và Issue `#25` đã đóng (`not planned`) trên GitHub.
 
 > **Ghi chú cập nhật sau Task02:** Estimate của Issue `#8` tại mốc báo cáo Task02 được ghi là **24,7 giờ**. Sau đó, nhóm trưởng đã cập nhật Estimate trên GitHub Project thành **33,0 giờ** theo bảng PERT Task03 (`O=28`, `M=32`, `P=42`, `E=33`), ngày 17/12/2026. Vì vậy, 24,7 giờ trong bảng là số liệu tại mốc Task02; 33,0 giờ là Estimate hiện hành trên Project.
